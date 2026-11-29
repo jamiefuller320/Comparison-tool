@@ -1,8 +1,8 @@
-# Qualitative source spot-check — 2026-11-28T19:46:09.784528+00:00
+# Qualitative source spot-check — 2026-11-29T20:11:27.523038+00:00
 
 - Mode: `spotcheck`
 - Sample size: `7` (requested `7`)
-- Seed: `1275945340`
+- Seed: `2248187075`
 - Max pages / school: `3`
 - Verdicts: pass `0` · warn `6` · fail `0` · fetch_error `1` · skip `0`
 - Automated fail bar: chrome / PDF junk in offerings, or overclaim with chrome-heavy cells
@@ -12,22 +12,23 @@
 
 ## Schools
 
-- **Thames Christian School** (`132237`, Wandsworth) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — ethos: Headteacher Dr Stephen Holsgrove, ethos: Material Change Inspection Report, ethos: Chair Mrs Marie-Louise Wells, ethos: ethos
-- **Clifton Lodge School** (`101955`, Ealing) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: football, enrichment: netball, enrichment: rugby, enrichment: rugby clubs
-- **Manor Green College** (`126157`, West Sussex) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: drama, send: Employers, send: drama
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our vision
-- **Havant Academy** (`136156`, Hampshire) — `fetch_error`
+- **St John and St James CofE Primary School** (`132137`, Hackney) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: democracy (school council), curriculum: Chinese New YearSt Valentine’s Day, curriculum: Remembrance DayAnti-Bullying WeekRoad Safety Week, ethos: Democracy
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — church of england
+- **Gayhurst Community School** (`130303`, Hackney) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: geography, enrichment: music, enrichment: choir, enrichment: & choir
+- **The Buckinghamshire Primary Pupil Referral Unit** (`136684`, Buckinghamshire) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: swimming, enrichment: Sport Premium
+- **Froxfield Church of England Primary and Pre-School** (`116289`, Hampshire) — `fetch_error`
   - `warn` `fetch_failed`: Could not fetch live school pages for source comparison
-- **The Laurels Primary School, Worthing** (`143386`, West Sussex) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Fractions, Decimals and, curriculum: Multiplication and Division, curriculum: Position and Direction, curriculum: News Stories
+- **Cherbourg Primary School** (`115887`, Hampshire) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: music, ethos: vision, ethos: RE, Values & Beliefs, ethos: responsibility
+- **St Andrew's Church of England Infant School** (`144330`, Surrey) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: orchestra, curriculum: Articles, ethos: Articles
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our ethos
+- **Lift St James the Great** (`138074`, Kent) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — behaviour: BEAT Eating DisordersVisit, behaviour: Beyond WordsVisit, behaviour: Bipolar UKVisit, behaviour: ChildlineVisit
   - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our mission
-- **Durrington Infant School** (`125862`, West Sussex) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: swimming, curriculum: Declarations, enrichment: after school club, enrichment: breakfast club
-- **Glenleigh Park Primary Academy** (`138392`, East Sussex) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: mathematics, curriculum: Literacy., enrichment: after school club, enrichment: wrap around care
 
 ## Notes
 
