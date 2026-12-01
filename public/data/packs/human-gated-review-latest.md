@@ -1,8 +1,8 @@
-# Human-gated review digest — 2026-11-24T01:29:56+00:00
+# Human-gated review digest — 2026-12-01T04:27:31+00:00
 
 - Mode: `collate`
-- Open items: **21** (queue total `48` · done `12` · ignored `15`)
-- New / refreshed this run: `4`
+- Open items: **26** (queue total `53` · done `12` · ignored `15`)
+- New / refreshed this run: `5`
 - Auto-closed (already learned): `0`
 - Ethos rows closed (already in the published cell): `0`
 
@@ -19,7 +19,7 @@
 
 ## Open by kind
 
-- `ethos_underclaim`: 11
+- `ethos_underclaim`: 16
 - `unsupported_offerings`: 10
 
 ## Items
@@ -101,6 +101,41 @@
   - review:
     - `npm run enrich:qualitative -- --urn 125914`
     - `npm run review:human-gated -- --mark-done 9c8a13408b2e3c4b`
+- **ethos_underclaim** `42b86f2f97da5dfd` Beechwood School (URN `118949`)
+  - area `ethos`; flag `possible_underclaim`; source `qualitative-spotcheck-latest`
+  - Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells
+  - excerpts: jewish
+  - review:
+    - `npm run enrich:qualitative -- --urn 118949`
+    - `npm run review:human-gated -- --mark-done 42b86f2f97da5dfd`
+- **ethos_underclaim** `44ee50f999a35971` Busbridge CofE Aided Junior School (URN `125186`)
+  - area `ethos`; flag `possible_underclaim`; source `qualitative-spotcheck-latest`
+  - Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells
+  - excerpts: church of england, our values
+  - review:
+    - `npm run enrich:qualitative -- --urn 125186`
+    - `npm run review:human-gated -- --mark-done 44ee50f999a35971`
+- **ethos_underclaim** `7afb489b2ed64c9b` Upminster Junior School (URN `138944`)
+  - area `ethos`; flag `possible_underclaim`; source `qualitative-spotcheck-latest`
+  - Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells
+  - excerpts: rights respecting
+  - review:
+    - `npm run enrich:qualitative -- --urn 138944`
+    - `npm run review:human-gated -- --mark-done 7afb489b2ed64c9b`
+- **ethos_underclaim** `8e90600cb3884ebc` Blackboys Church of England Primary School (URN `114547`)
+  - area `ethos`; flag `possible_underclaim`; source `qualitative-spotcheck-latest`
+  - Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells
+  - excerpts: be the best you can be, church of england, our vision
+  - review:
+    - `npm run enrich:qualitative -- --urn 114547`
+    - `npm run review:human-gated -- --mark-done 8e90600cb3884ebc`
+- **ethos_underclaim** `a98310b42944d839` Our Lady Queen of Heaven Catholic Primary School (URN `149294`)
+  - area `ethos`; flag `possible_underclaim`; source `qualitative-spotcheck-latest`
+  - Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells
+  - excerpts: catholic
+  - review:
+    - `npm run enrich:qualitative -- --urn 149294`
+    - `npm run review:human-gated -- --mark-done a98310b42944d839`
 - **unsupported_offerings** `45b485a1d8d12e8d` Platanos College (URN `136450`)
   - flag `unsupported_offerings`; source `qualitative-spotcheck-latest`
   - Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)
