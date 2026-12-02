@@ -1,43 +1,44 @@
 # Qualitative capture loop
 
-- Ran at: `2026-11-30T20:10:46.076603+00:00`
-- Ingest policy / phase: `auto` / `maintenance`
+- Ran at: `2026-12-02T04:21:08.268112+00:00`
+- Ingest policy / phase: `auto` / `se_tail`
 - Scope: `parallel`
-- LA: `Hampshire, Lambeth, Tower Hamlets`
-- Index: `public/data/schools-index.json`
-- Remaining with website (pre-capture): `0`
-- Batch limit (per stream): `15`
-- Sidecar records before → after: `8027` → `8027`
+- LA: `Camden, Kent, Merton`
+- Index: `public/data/packs/kent/schools-index.json`
+- Remaining with website (pre-capture): `2`
+- Batch limit (per stream): `60`
+- Sidecar records before → after: `8027` → `8031`
 - Parallel streams: `3`
 - Synthesize provider: `none`
 - QA provider: `none`
-- QA reviewed / changed: `16` / `0`
+- QA reviewed / changed: `16` / `1`
 - Learned terms: `500`
 - Learned QA phrases: `0`
 - Dry run: `False`
 
 ## Streams
 
-- `Hampshire`: status=ok added=0 remaining=0 index=`public/data/schools-index.json`
-- `Lambeth`: status=ok added=0 remaining=0 index=`public/data/packs/lambeth/schools-index.json`
-- `Tower Hamlets`: status=ok added=0 remaining=0 index=`public/data/packs/tower-hamlets/schools-index.json`
+- `Camden`: status=ok added=1 remaining=1 index=`public/data/packs/camden/schools-index.json`
+- `Kent`: status=ok added=2 remaining=2 index=`public/data/packs/kent/schools-index.json`
+- `Merton`: status=ok added=1 remaining=1 index=`public/data/packs/merton/schools-index.json`
 
 ## Notes
 
 - Hydrated working sidecar from 8027 published URN shards (prior=0 → 8027).
-- Ingest policy=auto phase=maintenance (non-London remaining=0, London remaining=0, pending London packs=0).
-- Maintenance phase: core region website ingest complete — prioritise stale re-screens, qualitative-quality-loop, and pack-quality / selective Cursor polish; expand into adjacent LAs only when ready packs exist and maintenance budgets allow (see PROGRESSIVE_NATIONAL_PACK_BUILD_ORDER).
-- Stream preferred=Hampshire exhausted (remaining=0); no replacement LA with website work.
-- Stream preferred=Lambeth exhausted (remaining=0); no replacement LA with website work.
-- Stream preferred=Tower Hamlets exhausted (remaining=0); no replacement LA with website work.
+- Ingest policy=auto phase=se_tail (non-London remaining=5, London remaining=1, pending London packs=0).
+- Stream preferred=Hampshire exhausted (remaining=0); advanced to Kent (remaining=2).
+- Stream preferred=Dorset exhausted (remaining=0); advanced to Merton (remaining=1).
+- Stream preferred=East Sussex exhausted (remaining=0); advanced to Milton Keynes (remaining=1).
 - Enriched schoolWebsite from GIAS (seed + ready packs).
-- Stream LA=Hampshire index=public/data/schools-index.json remainingWithWebsite=0.
-- Stream LA=Lambeth index=public/data/packs/lambeth/schools-index.json remainingWithWebsite=0.
-- Stream LA=Tower Hamlets index=public/data/packs/tower-hamlets/schools-index.json remainingWithWebsite=0.
-- Running 3 capture streams in parallel (limit 15 each).
-- Merged 3 partial sidecar(s) → 8027 records (union size 8027).
-- Captured batch (sidecar 8027 → 8027); learned terms now 504.
-- No new captures — website pools exhausted for selected streams (allow-empty no-op); still running synth/QA/refresh budget.
+- Stream preferred=Dorset exhausted (remaining=0); advanced to Camden (remaining=1).
+- Stream preferred=East Sussex exhausted (remaining=0); advanced to Merton (remaining=1).
+- Stream LA=Kent index=public/data/packs/kent/schools-index.json remainingWithWebsite=2.
+- Stream LA=Camden index=public/data/packs/camden/schools-index.json remainingWithWebsite=1.
+- Stream LA=Merton index=public/data/packs/merton/schools-index.json remainingWithWebsite=1.
+- Running 3 capture streams in parallel (limit 60 each).
+- Merged 3 partial sidecar(s) → 8031 records (union size 8031).
+- Captured batch (sidecar 8027 → 8031); learned terms now 502.
 - Merged sidecar into 3 schools-index file(s).
 - Selective synth provider=none; learned terms after citation merge=500.
-- QA provider=none: reviewed 16, changed 0, learned phrases +0.
+- QA provider=none: reviewed 16, changed 1, learned phrases +0.
+- Re-merged affected schools-index files after QA fixes.
