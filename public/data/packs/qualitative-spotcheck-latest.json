@@ -1,18 +1,18 @@
 {
-  "ranAt": "2026-12-02T10:29:34.552667+00:00",
+  "ranAt": "2026-12-03T14:49:52.727720+00:00",
   "dryRun": false,
-  "seed": 2880643353,
+  "seed": 1056852977,
   "rotatedAnchors": [],
   "activeAnchors": [],
   "requestedSampleSize": 7,
   "sampleSize": 7,
   "maxPages": 3,
   "verdictCounts": {
-    "warn": 6,
-    "fetch_error": 1
+    "fetch_error": 2,
+    "warn": 5
   },
   "failCount": 0,
-  "warnCount": 6,
+  "warnCount": 5,
   "candidatesWritten": 0,
   "autoLearnedCount": 0,
   "gatedCount": 0,
@@ -23,11 +23,33 @@
   "strict": false,
   "schools": [
     {
-      "urn": "133707",
-      "name": "The Mulberry Primary School",
-      "la": "Haringey",
-      "website": "https://www.themulberryprimaryschool.co.uk/",
-      "assessedAt": "2026-10-09",
+      "urn": "101128",
+      "name": "St Edward's Catholic Primary School",
+      "la": "Westminster",
+      "website": "https://www.stedwardsprimary.org",
+      "assessedAt": "2026-10-01",
+      "verdict": "fetch_error",
+      "pagesFetched": 0,
+      "offeringsChecked": 0,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "fetch_failed",
+          "severity": "warn",
+          "detail": "Could not fetch live school pages for source comparison"
+        }
+      ],
+      "notes": [
+        "Homepage fetch failed for https://www.stedwardsprimary.org"
+      ]
+    },
+    {
+      "urn": "102710",
+      "name": "Avenue Primary School",
+      "la": "Newham",
+      "website": "http://www.avenue.newham.sch.uk/",
+      "assessedAt": "2026-09-27",
       "verdict": "warn",
       "pagesFetched": 3,
       "offeringsChecked": 0,
@@ -40,81 +62,22 @@
           "area": "ethos",
           "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
           "excerpts": [
-            "our values",
-            "our vision"
+            "our mission",
+            "our values"
           ]
         }
       ],
       "notes": []
     },
     {
-      "urn": "138386",
-      "name": "Park View Academy",
-      "la": "Bexley",
-      "website": "https://www.parkviewacademy.co.uk",
-      "assessedAt": "2026-10-09",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 21,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: drama",
-            "curriculum: drama workshops",
-            "curriculum: mathematics",
-            "curriculum: has deep links with mathematics",
-            "curriculum: computing",
-            "curriculum: Challenge for ALL",
-            "curriculum: Language & Communication",
-            "enrichment: drama",
-            "enrichment: drama workshops",
-            "ethos: british values"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "147429",
-      "name": "St Polycarp's Catholic Primary School",
-      "la": "Surrey",
-      "website": "https://www.stpolycarps.surrey.sch.uk/",
-      "assessedAt": "2026-09-10",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 11,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "our ethos",
-            "our mission"
-          ]
-        }
-      ],
-      "notes": [
-        "Merged PDF evidence from 3 document(s)"
-      ]
-    },
-    {
-      "urn": "118551",
-      "name": "Sevenoaks Primary School",
-      "la": "Kent",
-      "website": "https://www.sevenoaks.kent.sch.uk",
-      "assessedAt": "2026-09-09",
+      "urn": "125976",
+      "name": "Chidham Parochial Primary School",
+      "la": "West Sussex",
+      "website": "https://www.chidhamschool.org.uk/",
+      "assessedAt": "2026-09-03",
       "verdict": "fetch_error",
       "pagesFetched": 0,
-      "offeringsChecked": 36,
+      "offeringsChecked": 34,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -125,41 +88,18 @@
         }
       ],
       "notes": [
-        "Homepage fetch failed for https://www.sevenoaks.kent.sch.uk"
+        "Homepage fetch failed for https://www.chidhamschool.org.uk/"
       ]
     },
     {
-      "urn": "119050",
-      "name": "Nexus Foundation Special School",
-      "la": "Kent",
-      "website": "http://www.nexusschool.org.uk/",
-      "assessedAt": "2026-09-07",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 14,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "behaviour: Wellbeing"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "143120",
-      "name": "Breakwater Academy",
-      "la": "East Sussex",
-      "website": "https://breakwateracademy.org/",
+      "urn": "116413",
+      "name": "The Hamble School",
+      "la": "Hampshire",
+      "website": "http://www.thehambleschool.co.uk/",
       "assessedAt": "2026-08-25",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 12,
+      "offeringsChecked": 57,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -168,10 +108,16 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
+            "curriculum: childcare",
+            "curriculum: Course/Apprenticeship of Interest",
+            "curriculum: Higher Education Roadmap",
+            "curriculum: Technical & Vocational",
             "curriculum: mathematics",
-            "enrichment: after school club",
-            "enrichment: after school club lasting until 5:00pm",
-            "behaviour: Sensory Circuits"
+            "enrichment: Chukwuma O",
+            "enrichment: Izaak M",
+            "enrichment: Myles F",
+            "enrichment: music",
+            "enrichment: interests sailing"
           ]
         },
         {
@@ -180,22 +126,23 @@
           "area": "ethos",
           "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
           "excerpts": [
-            "our values",
-            "rights respecting"
+            "our ethos"
           ]
         }
       ],
-      "notes": []
+      "notes": [
+        "Merged PDF evidence from 3 document(s)"
+      ]
     },
     {
-      "urn": "148632",
-      "name": "MEPA ACADEMY",
-      "la": "Kent",
-      "website": "https://www.mepaacademy.com/",
-      "assessedAt": "2026-09-07",
+      "urn": "142690",
+      "name": "Bridport Primary School",
+      "la": "Dorset",
+      "website": "https://www.bridportprimary.org",
+      "assessedAt": "2026-11-25",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 30,
+      "offeringsChecked": 13,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -204,20 +151,98 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: mathematics",
-            "curriculum: computing",
-            "curriculum: science & engineering",
-            "curriculum: photography",
-            "curriculum: fine art",
-            "curriculum: photography as both combined",
-            "curriculum: geography",
-            "enrichment: photography",
-            "enrichment: fine art",
-            "enrichment: photography as both combined"
+            "enrichment: netball",
+            "enrichment: choir",
+            "enrichment: rugby",
+            "enrichment: tag rugby",
+            "enrichment: breakfast club",
+            "ethos: ethos",
+            "ethos: rights respecting",
+            "ethos: responsibility",
+            "ethos: respect"
           ]
         }
       ],
       "notes": []
+    },
+    {
+      "urn": "109794",
+      "name": "Emmer Green Primary School",
+      "la": "Reading",
+      "website": "https://www.emmergreenprimary.com",
+      "assessedAt": "2026-09-15",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 23,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: geography",
+            "enrichment: orchestra",
+            "enrichment: choir"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "our mission"
+          ]
+        }
+      ],
+      "notes": [
+        "Merged PDF evidence from 1 document(s)"
+      ]
+    },
+    {
+      "urn": "148163",
+      "name": "Ferndown Middle School",
+      "la": "Dorset",
+      "website": "http://fernmid.dorset.sch.uk/",
+      "assessedAt": "2026-08-25",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 37,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: March, April and May",
+            "curriculum: Dear Parents and Carers",
+            "curriculum: Sarah J Middleton",
+            "curriculum: School Crossing Patrol",
+            "curriculum: music",
+            "enrichment: music",
+            "enrichment: ‘music.’",
+            "enrichment: cricket",
+            "enrichment: swimming",
+            "enrichment: athletics"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "our values"
+          ]
+        }
+      ],
+      "notes": [
+        "Merged PDF evidence from 1 document(s)"
+      ]
     }
   ],
   "notes": [
