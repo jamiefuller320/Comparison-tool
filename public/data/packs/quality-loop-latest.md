@@ -1,4 +1,4 @@
-# Pack quality loop — 2026-11-30T18:56:55Z
+# Pack quality loop — 2026-12-03T06:42:15Z
 
 - Mode: `polish`
 - Max packs: 6
@@ -13,23 +13,23 @@
 
 | LA | Tier | Missing | Stall | Before indie% | After indie% | Before ISI | After ISI |
 |---|---|---:|---:|---:|---:|---|---|
-| West Sussex | sitemap | 17 | 1 | 81.6 | 81.6 | 30/49 | 30/49 |
-| Kingston upon Thames | sitemap | 9 | 0 | 54.5 | 54.5 | 8/11 | 8/11 |
-| Lambeth | sitemap | 40 | 0 | 37.5 | 37.5 | 5/8 | 5/8 |
-| Camden | sitemap | 32 | 0 | 61.3 | 61.3 | 22/31 | 22/31 |
-| Westminster | sitemap | 33 | 0 | 59.4 | 59.4 | 28/32 | 28/32 |
-| Haringey | sitemap | 37 | 0 | 27.3 | 27.3 | 4/11 | 4/11 |
+| West Sussex | sitemap | 17 | 2 | 81.6 | 81.6 | 30/49 | 30/49 |
+| Kingston upon Thames | sitemap | 5 | 1 | 54.5 | 54.5 | 8/11 | 8/11 |
+| Lambeth | sitemap | 7 | 1 | 37.5 | 37.5 | 5/8 | 5/8 |
+| Camden | sitemap | 13 | 1 | 61.3 | 61.3 | 22/31 | 22/31 |
+| Westminster | sitemap | 14 | 1 | 59.4 | 59.4 | 28/32 | 28/32 |
+| Haringey | sitemap | 10 | 1 | 27.3 | 27.3 | 4/11 | 4/11 |
 
 ## Top interest signals
 
-- `gloucestershire`: score 2.832 (boost 11.3%)
-- `somerset`: score 2.828 (boost 11.3%)
-- `wiltshire`: score 2.03 (boost 8.1%)
-- `barking-and-dagenham`: score 0.354 (boost 1.4%)
-- `barnet`: score 0.354 (boost 1.4%)
-- `bexley`: score 0.354 (boost 1.4%)
-- `brent`: score 0.354 (boost 1.4%)
-- `bromley`: score 0.354 (boost 1.4%)
+- `gloucestershire`: score 2.725 (boost 10.9%)
+- `somerset`: score 2.721 (boost 10.9%)
+- `wiltshire`: score 1.953 (boost 7.8%)
+- `barking-and-dagenham`: score 0.341 (boost 1.4%)
+- `barnet`: score 0.341 (boost 1.4%)
+- `bexley`: score 0.341 (boost 1.4%)
+- `brent`: score 0.341 (boost 1.4%)
+- `bromley`: score 0.341 (boost 1.4%)
 
 ## Weakest packs (after)
 
@@ -42,6 +42,11 @@
 ## No précis/ISI movement
 
 - West Sussex
+- Kingston upon Thames
+- Lambeth
+- Camden
+- Westminster
+- Haringey
 
 ## Rotated (no movement for 2 runs)
 
@@ -56,11 +61,16 @@
 - `hackney`: 2
 - `richmond-upon-thames`: 2
 - `tower-hamlets`: 2
+- `west-sussex`: 2
 - `bexley`: 1
+- `camden`: 1
+- `haringey`: 1
 - `harrow`: 1
 - `havering`: 1
 - `hillingdon`: 1
 - `islington`: 1
+- `kingston-upon-thames`: 1
+- `lambeth`: 1
 - `redbridge`: 1
 - `waltham-forest`: 1
-- `west-sussex`: 1
+- `westminster`: 1
