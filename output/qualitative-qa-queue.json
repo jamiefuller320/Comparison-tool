@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-03",
   "dryRun": false,
   "count": 16,
   "schools": [
@@ -339,26 +339,25 @@
       "status": "no_change"
     },
     {
-      "urn": "100074",
-      "name": "Alleyns Hampstead Senior School",
+      "urn": "109748",
+      "name": "Blagdon Nursery School",
       "score": 3.0,
       "flags": [
-        "chrome"
+        "admissions"
       ],
       "findings": [
         {
-          "area": "send",
+          "area": "curriculum",
           "action": "strip",
-          "reason": "Signals are site chrome or nav chrome labels.",
-          "junkClass": "chrome",
+          "reason": "Admissions / settling-in marketing is not enrichment evidence.",
+          "junkClass": "admissions",
           "offendingExcerpts": [
-            "We provide additional wellbeing support for pupils who need it and our Special Educational Needs Coordinator (SENCo) work in close partnership to support children\u2019s emotional wellbeing, mental health and any specific learning needs."
+            "The school website lists Federation Charter, Federation SEND Charter, Governors' Committees, Letters Home, New Starters Information, REYS Governing Board and 1 more. Information ap"
           ],
           "source": "heuristic"
         }
       ],
-      "status": "auto_fixed",
-      "changes": 1
+      "status": "no_change"
     }
   ]
 }
