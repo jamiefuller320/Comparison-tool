@@ -1,10 +1,10 @@
-# Qualitative source spot-check — 2026-12-03T14:49:52.727720+00:00
+# Qualitative source spot-check — 2026-12-04T20:32:17.693953+00:00
 
 - Mode: `spotcheck`
 - Sample size: `7` (requested `7`)
-- Seed: `1056852977`
+- Seed: `3909907426`
 - Max pages / school: `3`
-- Verdicts: pass `0` · warn `5` · fail `0` · fetch_error `2` · skip `0`
+- Verdicts: pass `0` · warn `4` · fail `0` · fetch_error `3` · skip `0`
 - Automated fail bar: chrome / PDF junk in offerings, or overclaim with chrome-heavy cells
 - Learning candidates written: `0` (auto `0` · gated `0`)
 - Auto-learned into learned store: `False`
@@ -12,23 +12,21 @@
 
 ## Schools
 
-- **St Edward's Catholic Primary School** (`101128`, Westminster) — `fetch_error`
+- **The Rosary Catholic Primary School** (`135261`, Hounslow) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: chess, ethos: Caritas Ambassador Project, ethos: Dignity of Workers, ethos: Solidarity & Peace
+- **St Augustines Federated Schools: CofE Primary School** (`101125`, Westminster) — `fetch_error`
   - `warn` `fetch_failed`: Could not fetch live school pages for source comparison
-- **Avenue Primary School** (`102710`, Newham) — `warn`
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our mission, our values
-- **Chidham Parochial Primary School** (`125976`, West Sussex) — `fetch_error`
+- **Beachborough School** (`110550`, Buckinghamshire) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: drama, community: Brain Tumour Research, community: Lumos Ukraine Appeal, community: St Augustine’s Church, Westbury
+- **The Howard School** (`141466`, Medway) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: basketball, curriculum: tennis, enrichment: football, enrichment: cricket
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — rights respecting
+- **St Crispin's School** (`145286`, Wokingham) — `fetch_error`
   - `warn` `fetch_failed`: Could not fetch live school pages for source comparison
-- **The Hamble School** (`116413`, Hampshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: childcare, curriculum: Course/Apprenticeship of Interest, curriculum: Higher Education Roadmap, curriculum: Technical & Vocational
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our ethos
-- **Bridport Primary School** (`142690`, Dorset) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: netball, enrichment: choir, enrichment: rugby, enrichment: tag rugby
-- **Emmer Green Primary School** (`109794`, Reading) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: geography, enrichment: orchestra, enrichment: choir
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our mission
-- **Ferndown Middle School** (`148163`, Dorset) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: March, April and May, curriculum: Dear Parents and Carers, curriculum: Sarah J Middleton, curriculum: School Crossing Patrol
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our values
+- **Stephenson Academy** (`138253`, Milton Keynes) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: chemistry, curriculum: quantitative chemistry, curriculum: mathematics, curriculum: Teamwork
+- **Leigh Academy Hundred of Hoo** (`137119`, Medway) — `fetch_error`
+  - `warn` `fetch_failed`: Could not fetch live school pages for source comparison
 
 ## Notes
 
