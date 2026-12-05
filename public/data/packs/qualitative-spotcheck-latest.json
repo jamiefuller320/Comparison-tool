@@ -1,18 +1,18 @@
 {
-  "ranAt": "2026-12-04T20:32:17.693953+00:00",
+  "ranAt": "2026-12-05T20:07:48.960297+00:00",
   "dryRun": false,
-  "seed": 3909907426,
+  "seed": 1599299034,
   "rotatedAnchors": [],
   "activeAnchors": [],
   "requestedSampleSize": 7,
   "sampleSize": 7,
   "maxPages": 3,
   "verdictCounts": {
-    "warn": 4,
-    "fetch_error": 3
+    "warn": 6,
+    "pass": 1
   },
   "failCount": 0,
-  "warnCount": 4,
+  "warnCount": 6,
   "candidatesWritten": 0,
   "autoLearnedCount": 0,
   "gatedCount": 0,
@@ -23,113 +23,17 @@
   "strict": false,
   "schools": [
     {
-      "urn": "135261",
-      "name": "The Rosary Catholic Primary School",
-      "la": "Hounslow",
-      "website": "https://www.rosary.hounslow.sch.uk/",
-      "assessedAt": "2026-10-10",
+      "urn": "100312",
+      "name": "Ickburgh School",
+      "la": "Hackney",
+      "website": "http://www.ickburgh.hackney.sch.uk/web",
+      "assessedAt": "2026-10-02",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 39,
+      "offeringsChecked": 7,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "enrichment: chess",
-            "ethos: Caritas Ambassador Project",
-            "ethos: Dignity of Workers",
-            "ethos: Solidarity & Peace",
-            "ethos: Solidarity and Peace",
-            "ethos: ethos"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "101125",
-      "name": "St Augustines Federated Schools: CofE Primary School",
-      "la": "Westminster",
-      "website": "https://www.st-augustines-primary.co.uk/",
-      "assessedAt": "2026-10-01",
-      "verdict": "fetch_error",
-      "pagesFetched": 0,
-      "offeringsChecked": 0,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "fetch_failed",
-          "severity": "warn",
-          "detail": "Could not fetch live school pages for source comparison"
-        }
-      ],
-      "notes": [
-        "Homepage fetch failed for https://www.st-augustines-primary.co.uk/"
-      ]
-    },
-    {
-      "urn": "110550",
-      "name": "Beachborough School",
-      "la": "Buckinghamshire",
-      "website": "https://www.beachborough.com",
-      "assessedAt": "2026-09-05",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 22,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "enrichment: drama",
-            "community: Brain Tumour Research",
-            "community: Lumos Ukraine Appeal",
-            "community: St Augustine’s Church, Westbury",
-            "community: Yellow Wellies",
-            "community: Mary’s Meals International,"
-          ]
-        }
-      ],
-      "notes": [
-        "Merged PDF evidence from 3 document(s)"
-      ]
-    },
-    {
-      "urn": "141466",
-      "name": "The Howard School",
-      "la": "Medway",
-      "website": "https://www.thehoward-that.org.uk/",
-      "assessedAt": "2026-09-17",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 37,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: basketball",
-            "curriculum: tennis",
-            "enrichment: football",
-            "enrichment: cricket",
-            "enrichment: rugby",
-            "enrichment: chess",
-            "enrichment: chess club",
-            "enrichment: basketball",
-            "enrichment: tennis"
-          ]
-        },
         {
           "code": "possible_underclaim",
           "severity": "warn",
@@ -140,41 +44,17 @@
           ]
         }
       ],
-      "notes": [
-        "Merged PDF evidence from 1 document(s)"
-      ]
+      "notes": []
     },
     {
-      "urn": "145286",
-      "name": "St Crispin's School",
-      "la": "Wokingham",
-      "website": "http://www.crispins.co.uk/",
-      "assessedAt": "2026-09-14",
-      "verdict": "fetch_error",
-      "pagesFetched": 0,
-      "offeringsChecked": 0,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "fetch_failed",
-          "severity": "warn",
-          "detail": "Could not fetch live school pages for source comparison"
-        }
-      ],
-      "notes": [
-        "Homepage fetch failed for http://www.crispins.co.uk/"
-      ]
-    },
-    {
-      "urn": "138253",
-      "name": "Stephenson Academy",
-      "la": "Milton Keynes",
-      "website": "https://www.stephensonacademy.org.uk",
-      "assessedAt": "2026-09-16",
+      "urn": "144382",
+      "name": "Park Hill Junior School",
+      "la": "Croydon",
+      "website": "https://www.parkhilljunior.co.uk",
+      "assessedAt": "2026-09-30",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 25,
+      "offeringsChecked": 32,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -183,15 +63,84 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: chemistry",
-            "curriculum: quantitative chemistry",
-            "curriculum: mathematics",
-            "curriculum: Teamwork",
-            "curriculum: Illustration",
-            "curriculum: Egypt and Ancient Greece.",
-            "curriculum: Geometry and Measure Probability Statistics",
-            "curriculum: Understand Pythagoras Theorem",
-            "curriculum: geography"
+            "curriculum: Phonics, Reading and Writing",
+            "curriculum: Reading Tips",
+            "curriculum: Reading for Pleasure",
+            "curriculum: Sooper Books",
+            "curriculum: Explorify",
+            "enrichment: swimming",
+            "ethos: ethos"
+          ]
+        }
+      ],
+      "notes": [
+        "Merged PDF evidence from 2 document(s)"
+      ]
+    },
+    {
+      "urn": "141021",
+      "name": "Ark Blacklands Primary Academy",
+      "la": "East Sussex",
+      "website": "https://www.arkblacklandsprimary.org",
+      "assessedAt": "2026-08-25",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 29,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: computing",
+            "curriculum: Hunderwasser",
+            "curriculum: Jackson Pollock",
+            "curriculum: Larson, Zao Wou-Ki"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "jewish",
+            "our mission"
+          ]
+        }
+      ],
+      "notes": [
+        "Merged PDF evidence from 3 document(s)"
+      ]
+    },
+    {
+      "urn": "144137",
+      "name": "Monkston Primary School",
+      "la": "Milton Keynes",
+      "website": "http://www.monkston.org",
+      "assessedAt": "2026-09-16",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 19,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "enrichment: Income-based Jobseeker’s Allowance",
+            "enrichment: Income-related Employment and Support Allowance",
+            "enrichment: football",
+            "enrichment: include cooking",
+            "enrichment: homework club",
+            "enrichment: ing homework clubs",
+            "enrichment: athletics",
+            "enrichment: after school club",
+            "enrichment: after-school club"
           ]
         }
       ],
@@ -200,25 +149,77 @@
       ]
     },
     {
-      "urn": "137119",
-      "name": "Leigh Academy Hundred of Hoo",
-      "la": "Medway",
-      "website": "https://www.hundredofhooacademy.org.uk/",
-      "assessedAt": "2026-09-12",
-      "verdict": "fetch_error",
-      "pagesFetched": 0,
-      "offeringsChecked": 0,
+      "urn": "141843",
+      "name": "The Ridgeway School",
+      "la": "Surrey",
+      "website": "https://www.ridgeway.surrey.sch.uk/",
+      "assessedAt": "2026-09-14",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 45,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
         {
-          "code": "fetch_failed",
+          "code": "unsupported_offerings",
           "severity": "warn",
-          "detail": "Could not fetch live school pages for source comparison"
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: Engagement",
+            "curriculum: High Expectations",
+            "ethos: Facilities",
+            "ethos: Leadership Team",
+            "send: Behaviour",
+            "send: Deputy DSL",
+            "send: Financial Management",
+            "send: Performance Management",
+            "send: Personnel Management & HR",
+            "send: Recruitment"
+          ]
         }
       ],
+      "notes": []
+    },
+    {
+      "urn": "116013",
+      "name": "Bishopswood Junior School",
+      "la": "Hampshire",
+      "website": "https://www.bishopswoodschools.co.uk/",
+      "assessedAt": "2026-08-06",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 7,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "send: SEN and Inclusion",
+            "community: Bramley CofE Primary School",
+            "community: Silchester CofE Primary School",
+            "community: Whitewater CofE Primary School"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "149890",
+      "name": "Courtlands Independent Special School",
+      "la": "West Sussex",
+      "website": "https://www.courtlands-school.co.uk",
+      "assessedAt": "2026-09-06",
+      "verdict": "pass",
+      "pagesFetched": 3,
+      "offeringsChecked": 17,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [],
       "notes": [
-        "Homepage fetch failed for https://www.hundredofhooacademy.org.uk/"
+        "Merged PDF evidence from 1 document(s)"
       ]
     }
   ],
