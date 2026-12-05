@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-04T15:52:08.711496+00:00",
+  "ranAt": "2026-12-05T16:17:48.657496+00:00",
   "ingestPolicy": "auto",
   "ingestPhase": "maintenance",
   "ingestAssessment": {
@@ -9,9 +9,9 @@
     "pendingLondonPacks": 0
   },
   "scope": "parallel",
-  "la": "Hampshire",
-  "index": "public/data/schools-index.json",
-  "remainingWithWebsite": 0,
+  "la": "Greenwich",
+  "index": "public/data/packs/greenwich/schools-index.json",
+  "remainingWithWebsite": 1,
   "limit": 15,
   "offset": 0,
   "skipExisting": true,
@@ -19,17 +19,17 @@
   "refreshLimit": 30,
   "advanceStreams": true,
   "sidecarBefore": 8034,
-  "sidecarAfter": 8034,
+  "sidecarAfter": 8035,
   "streams": [
     {
-      "la": "Hampshire",
-      "index": "public/data/schools-index.json",
-      "remainingWithWebsite": 0,
-      "partial": "output/qualitative-partials/hampshire.json",
-      "progress": "output/qualitative-progress-hampshire.json",
+      "la": "Greenwich",
+      "index": "public/data/packs/greenwich/schools-index.json",
+      "remainingWithWebsite": 1,
+      "partial": "output/qualitative-partials/greenwich.json",
+      "progress": "output/qualitative-progress-greenwich.json",
       "before": 8034,
-      "after": 8034,
-      "added": 0,
+      "after": 8035,
+      "added": 1,
       "status": "ok",
       "error": null
     },
@@ -71,7 +71,7 @@
   "learnedTerms": {
     "termCount": 500,
     "boostTermCount": 500,
-    "schoolCount": 8034,
+    "schoolCount": 8035,
     "rebuilt": true,
     "fromCapture": 500,
     "citationLearning": true
@@ -85,13 +85,13 @@
     "Stream preferred=Lambeth exhausted (remaining=0); no replacement LA with website work.",
     "Stream preferred=Tower Hamlets exhausted (remaining=0); no replacement LA with website work.",
     "Enriched schoolWebsite from GIAS (seed + ready packs).",
-    "Stream LA=Hampshire index=public/data/schools-index.json remainingWithWebsite=0.",
+    "Stream preferred=Hampshire exhausted (remaining=0); advanced to Greenwich (remaining=1).",
+    "Stream LA=Greenwich index=public/data/packs/greenwich/schools-index.json remainingWithWebsite=1.",
     "Stream LA=Lambeth index=public/data/packs/lambeth/schools-index.json remainingWithWebsite=0.",
     "Stream LA=Tower Hamlets index=public/data/packs/tower-hamlets/schools-index.json remainingWithWebsite=0.",
     "Running 3 capture streams in parallel (limit 15 each).",
-    "Merged 3 partial sidecar(s) \u2192 8034 records (union size 8034).",
-    "Captured batch (sidecar 8034 \u2192 8034); learned terms now 500.",
-    "No new captures \u2014 website pools exhausted for selected streams (allow-empty no-op); still running synth/QA/refresh budget.",
+    "Merged 3 partial sidecar(s) \u2192 8035 records (union size 8035).",
+    "Captured batch (sidecar 8034 \u2192 8035); learned terms now 500.",
     "Merged sidecar into 3 schools-index file(s).",
     "Selective synth provider=none; learned terms after citation merge=500.",
     "QA provider=none: reviewed 16, changed 0, learned phrases +0."
