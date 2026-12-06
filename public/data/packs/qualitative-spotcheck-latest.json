@@ -1,18 +1,17 @@
 {
-  "ranAt": "2026-12-05T20:07:48.960297+00:00",
+  "ranAt": "2026-12-06T20:07:31.414513+00:00",
   "dryRun": false,
-  "seed": 1599299034,
+  "seed": 2057858999,
   "rotatedAnchors": [],
   "activeAnchors": [],
   "requestedSampleSize": 7,
   "sampleSize": 7,
   "maxPages": 3,
   "verdictCounts": {
-    "warn": 6,
-    "pass": 1
+    "warn": 7
   },
   "failCount": 0,
-  "warnCount": 6,
+  "warnCount": 7,
   "candidatesWritten": 0,
   "autoLearnedCount": 0,
   "gatedCount": 0,
@@ -23,14 +22,14 @@
   "strict": false,
   "schools": [
     {
-      "urn": "100312",
-      "name": "Ickburgh School",
-      "la": "Hackney",
-      "website": "http://www.ickburgh.hackney.sch.uk/web",
-      "assessedAt": "2026-10-02",
+      "urn": "103036",
+      "name": "Whitehall Primary School",
+      "la": "Waltham Forest",
+      "website": "https://www.whitehallprimary.com",
+      "assessedAt": "2026-10-12",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 7,
+      "offeringsChecked": 9,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -44,17 +43,19 @@
           ]
         }
       ],
-      "notes": []
+      "notes": [
+        "Merged PDF evidence from 3 document(s)"
+      ]
     },
     {
-      "urn": "144382",
-      "name": "Park Hill Junior School",
-      "la": "Croydon",
-      "website": "https://www.parkhilljunior.co.uk",
-      "assessedAt": "2026-09-30",
+      "urn": "131426",
+      "name": "The Mawney Foundation School",
+      "la": "Havering",
+      "website": "http://www.learningandachievingfederation.co.uk",
+      "assessedAt": "2026-10-10",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 32,
+      "offeringsChecked": 8,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -63,29 +64,78 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: Phonics, Reading and Writing",
-            "curriculum: Reading Tips",
-            "curriculum: Reading for Pleasure",
-            "curriculum: Sooper Books",
-            "curriculum: Explorify",
-            "enrichment: swimming",
-            "ethos: ethos"
+            "enrichment: music",
+            "enrichment: breakfast club",
+            "ethos: Crime and Punishment",
+            "ethos: Early Islamic Civilisation",
+            "ethos: Rome and Roman Britain",
+            "ethos: british values"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "150004",
+      "name": "South Lake Primary School",
+      "la": "Wokingham",
+      "website": "https://www.southlakeprimary.co.uk",
+      "assessedAt": "2026-09-14",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 23,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: Enabling Environments",
+            "curriculum: Literacy",
+            "curriculum: computing",
+            "ethos: computing"
           ]
         }
       ],
       "notes": [
-        "Merged PDF evidence from 2 document(s)"
+        "Merged PDF evidence from 1 document(s)"
       ]
     },
     {
-      "urn": "141021",
-      "name": "Ark Blacklands Primary Academy",
-      "la": "East Sussex",
-      "website": "https://www.arkblacklandsprimary.org",
+      "urn": "115953",
+      "name": "Titchfield Primary School",
+      "la": "Hampshire",
+      "website": "https://www.titchfieldprimary.co.uk",
       "assessedAt": "2026-08-25",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 29,
+      "offeringsChecked": 5,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "enrichment: music",
+            "behaviour: Personal Development and Wellbeing"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "123006",
+      "name": "Five Acres Primary School",
+      "la": "Oxfordshire",
+      "website": "https://www.fiveacres.org.uk",
+      "assessedAt": "2026-09-04",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 47,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -95,9 +145,15 @@
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
             "curriculum: computing",
-            "curriculum: Hunderwasser",
-            "curriculum: Jackson Pollock",
-            "curriculum: Larson, Zao Wou-Ki"
+            "curriculum: mathematics",
+            "enrichment: computing",
+            "behaviour: Anti‑Bullying Week",
+            "behaviour: Emotions",
+            "behaviour: Family Support Services",
+            "behaviour: Friendships",
+            "behaviour: Healthy Living Week",
+            "behaviour: Lego Therapy",
+            "behaviour: Speech and Language Therapists"
           ]
         },
         {
@@ -106,7 +162,6 @@
           "area": "ethos",
           "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
           "excerpts": [
-            "jewish",
             "our mission"
           ]
         }
@@ -116,14 +171,14 @@
       ]
     },
     {
-      "urn": "144137",
-      "name": "Monkston Primary School",
-      "la": "Milton Keynes",
-      "website": "http://www.monkston.org",
-      "assessedAt": "2026-09-16",
+      "urn": "115903",
+      "name": "Oakwood Infant School",
+      "la": "Hampshire",
+      "website": "https://www.greenoaks.org.uk",
+      "assessedAt": "2026-08-21",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 19,
+      "offeringsChecked": 28,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -132,15 +187,13 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "enrichment: Income-based Jobseeker’s Allowance",
-            "enrichment: Income-related Employment and Support Allowance",
-            "enrichment: football",
-            "enrichment: include cooking",
-            "enrichment: homework club",
-            "enrichment: ing homework clubs",
-            "enrichment: athletics",
-            "enrichment: after school club",
-            "enrichment: after-school club"
+            "enrichment: Percussion",
+            "enrichment: rugby",
+            "enrichment: for example in tag rugby",
+            "enrichment: swimming",
+            "ethos: Equality",
+            "ethos: Excellence",
+            "ethos: Perseverance"
           ]
         }
       ],
@@ -149,77 +202,47 @@
       ]
     },
     {
-      "urn": "141843",
-      "name": "The Ridgeway School",
-      "la": "Surrey",
-      "website": "https://www.ridgeway.surrey.sch.uk/",
-      "assessedAt": "2026-09-14",
+      "urn": "138879",
+      "name": "Desborough College",
+      "la": "Windsor and Maidenhead",
+      "website": "http://www.desborough.org.uk/",
+      "assessedAt": "2026-09-15",
       "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 45,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: Engagement",
-            "curriculum: High Expectations",
-            "ethos: Facilities",
-            "ethos: Leadership Team",
-            "send: Behaviour",
-            "send: Deputy DSL",
-            "send: Financial Management",
-            "send: Performance Management",
-            "send: Personnel Management & HR",
-            "send: Recruitment"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "116013",
-      "name": "Bishopswood Junior School",
-      "la": "Hampshire",
-      "website": "https://www.bishopswoodschools.co.uk/",
-      "assessedAt": "2026-08-06",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 7,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "send: SEN and Inclusion",
-            "community: Bramley CofE Primary School",
-            "community: Silchester CofE Primary School",
-            "community: Whitewater CofE Primary School"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "149890",
-      "name": "Courtlands Independent Special School",
-      "la": "West Sussex",
-      "website": "https://www.courtlands-school.co.uk",
-      "assessedAt": "2026-09-06",
-      "verdict": "pass",
       "pagesFetched": 3,
       "offeringsChecked": 17,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
-      "flags": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: Covid-19",
+            "enrichment: dance",
+            "enrichment: basketball",
+            "enrichment: football",
+            "enrichment: netball",
+            "enrichment: tennis",
+            "ethos: Covid-19",
+            "community: Covid-19",
+            "community: Claire Murray Parent",
+            "community: Jo Faulkner Parent"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "our mission"
+          ]
+        }
+      ],
       "notes": [
-        "Merged PDF evidence from 1 document(s)"
+        "Signal page fetch failed: https://www.desborough.org.uk/our-academic-curriculum.html",
+        "Merged PDF evidence from 2 document(s)"
       ]
     }
   ],
