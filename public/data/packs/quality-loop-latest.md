@@ -1,4 +1,4 @@
-# Pack quality loop — 2026-12-03T06:42:15Z
+# Pack quality loop — 2026-12-07T18:43:36Z
 
 - Mode: `polish`
 - Max packs: 6
@@ -13,23 +13,23 @@
 
 | LA | Tier | Missing | Stall | Before indie% | After indie% | Before ISI | After ISI |
 |---|---|---:|---:|---:|---:|---|---|
-| West Sussex | sitemap | 17 | 2 | 81.6 | 81.6 | 30/49 | 30/49 |
-| Kingston upon Thames | sitemap | 5 | 1 | 54.5 | 54.5 | 8/11 | 8/11 |
-| Lambeth | sitemap | 7 | 1 | 37.5 | 37.5 | 5/8 | 5/8 |
-| Camden | sitemap | 13 | 1 | 61.3 | 61.3 | 22/31 | 22/31 |
-| Westminster | sitemap | 14 | 1 | 59.4 | 59.4 | 28/32 | 28/32 |
-| Haringey | sitemap | 10 | 1 | 27.3 | 27.3 | 4/11 | 4/11 |
+| Merton | sitemap | 18 | 0 | 43.8 | 50.0 | 10/16 | 10/16 |
+| Harrow | sitemap | 5 | 2 | 58.3 | 58.3 | 9/12 | 9/12 |
+| Lewisham | sitemap | 37 | 0 | 37.5 | 37.5 | 3/8 | 4/8 |
+| Croydon | sitemap | 18 | 1 | 40.0 | 40.0 | 12/25 | 12/25 |
+| Hounslow | sitemap | 12 | 1 | 25.0 | 25.0 | 4/12 | 4/12 |
+| Newham | sitemap | 8 | 1 | 0.0 | 0.0 | 2/7 | 2/7 |
 
 ## Top interest signals
 
-- `gloucestershire`: score 2.725 (boost 10.9%)
-- `somerset`: score 2.721 (boost 10.9%)
-- `wiltshire`: score 1.953 (boost 7.8%)
-- `barking-and-dagenham`: score 0.341 (boost 1.4%)
-- `barnet`: score 0.341 (boost 1.4%)
-- `bexley`: score 0.341 (boost 1.4%)
-- `brent`: score 0.341 (boost 1.4%)
-- `bromley`: score 0.341 (boost 1.4%)
+- `gloucestershire`: score 2.542 (boost 10.2%)
+- `somerset`: score 2.539 (boost 10.2%)
+- `wiltshire`: score 1.822 (boost 7.3%)
+- `barking-and-dagenham`: score 0.318 (boost 1.3%)
+- `barnet`: score 0.318 (boost 1.3%)
+- `bexley`: score 0.318 (boost 1.3%)
+- `brent`: score 0.318 (boost 1.3%)
+- `bromley`: score 0.318 (boost 1.3%)
 
 ## Weakest packs (after)
 
@@ -41,16 +41,15 @@
 
 ## No précis/ISI movement
 
-- West Sussex
-- Kingston upon Thames
-- Lambeth
-- Camden
-- Westminster
-- Haringey
+- Harrow
+- Croydon
+- Hounslow
+- Newham
 
 ## Rotated (no movement for 2 runs)
 
 - Richmond upon Thames
+- West Sussex
 - Hackney
 - Tower Hamlets
 - Greenwich
@@ -59,18 +58,21 @@
 
 - `greenwich`: 2
 - `hackney`: 2
+- `harrow`: 2
 - `richmond-upon-thames`: 2
 - `tower-hamlets`: 2
 - `west-sussex`: 2
 - `bexley`: 1
 - `camden`: 1
+- `croydon`: 1
 - `haringey`: 1
-- `harrow`: 1
 - `havering`: 1
 - `hillingdon`: 1
+- `hounslow`: 1
 - `islington`: 1
 - `kingston-upon-thames`: 1
 - `lambeth`: 1
+- `newham`: 1
 - `redbridge`: 1
 - `waltham-forest`: 1
 - `westminster`: 1
