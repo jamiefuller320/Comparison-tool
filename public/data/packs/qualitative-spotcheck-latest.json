@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-08T01:38:08.028345+00:00",
+  "ranAt": "2026-12-08T23:20:45.185488+00:00",
   "dryRun": false,
   "seed": 2210897887,
   "rotatedAnchors": [],
@@ -8,10 +8,11 @@
   "sampleSize": 7,
   "maxPages": 3,
   "verdictCounts": {
-    "warn": 7
+    "warn": 5,
+    "fetch_error": 2
   },
   "failCount": 0,
-  "warnCount": 7,
+  "warnCount": 5,
   "candidatesWritten": 0,
   "autoLearnedCount": 0,
   "gatedCount": 0,
@@ -96,14 +97,14 @@
       ]
     },
     {
-      "urn": "147524",
-      "name": "The Park School",
-      "la": "Surrey",
-      "website": "https://www.thepark.surrey.sch.uk",
-      "assessedAt": "2026-09-14",
+      "urn": "115883",
+      "name": "Wildground Junior School",
+      "la": "Hampshire",
+      "website": "https://www.wildground.hants.sch.uk/",
+      "assessedAt": "2026-08-26",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 32,
+      "offeringsChecked": 22,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -112,121 +113,77 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: Results Day",
-            "ethos: First Aiders",
-            "ethos: Provision",
-            "send: Mentoring",
-            "community: Attendance",
-            "community: School Forms",
-            "community: School Uniform"
-          ]
-        },
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "our mission",
-            "our values",
-            "our vision"
+            "enrichment: PE & Sport Premium",
+            "enrichment: Infant PE plan 2025-26.pptx PPTX File",
+            "enrichment: Junior PE plan 2025-6.pptx PPTX File",
+            "community: Exec HT Performance Panel",
+            "community: Hampshire Forum Representative",
+            "community: Head of School Infants",
+            "community: Head of School Juniors",
+            "community: Leadership, Governance and Achievement Link",
+            "community: Staff Pay Panel",
+            "community: Supporting Governors"
           ]
         }
       ],
       "notes": []
     },
     {
-      "urn": "123310",
-      "name": "Oxford High School GDST",
-      "la": "Oxfordshire",
-      "website": "http://oxfordhigh.gdst.net/",
-      "assessedAt": "2026-09-09",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 35,
+      "urn": "146820",
+      "name": "Lynch Hill Enterprise Academy",
+      "la": "Slough",
+      "website": "https://lhea.org.uk",
+      "assessedAt": "2026-09-16",
+      "verdict": "fetch_error",
+      "pagesFetched": 0,
+      "offeringsChecked": 3,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
         {
-          "code": "unsupported_offerings",
+          "code": "fetch_failed",
           "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: citizenship",
-            "curriculum: Listening;",
-            "curriculum: Speaking;",
-            "curriculum: Writing.",
-            "curriculum: Term Three: Hinduism",
-            "enrichment: tennis",
-            "enrichment: have excelled at tennis"
-          ]
+          "detail": "Could not fetch live school pages for source comparison"
         }
       ],
       "notes": [
-        "Merged PDF evidence from 2 document(s)"
+        "Homepage fetch failed for https://lhea.org.uk"
       ]
     },
     {
-      "urn": "118647",
-      "name": "Hernhill Church of England Primary School",
-      "la": "Kent",
-      "website": "https://www.hernhill.kent.sch.uk",
-      "assessedAt": "2026-09-05",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 10,
+      "urn": "144505",
+      "name": "King's Academy Ringmer",
+      "la": "East Sussex",
+      "website": "https://www.kgaringmer.uk",
+      "assessedAt": "2026-08-26",
+      "verdict": "fetch_error",
+      "pagesFetched": 0,
+      "offeringsChecked": 22,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
         {
-          "code": "unsupported_offerings",
+          "code": "fetch_failed",
           "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: swimming",
-            "curriculum: Declarations",
-            "curriculum: provide or improve opportunities in PE,",
-            "enrichment: Action Plan and Budget Tracking",
-            "enrichment: music"
-          ]
-        },
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "church of england"
-          ]
+          "detail": "Could not fetch live school pages for source comparison"
         }
       ],
-      "notes": []
+      "notes": [
+        "Homepage fetch failed for https://www.kgaringmer.uk"
+      ]
     },
     {
-      "urn": "123211",
-      "name": "St Barnabas' Church of England Aided Primary School",
-      "la": "Oxfordshire",
-      "website": "http://www.st-barnabas.oxon.sch.uk",
-      "assessedAt": "2026-09-09",
+      "urn": "114514",
+      "name": "Netherfield CofE Primary School",
+      "la": "East Sussex",
+      "website": "http://www.netherfield.e-sussex.sch.uk",
+      "assessedAt": "2026-08-26",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 13,
+      "offeringsChecked": 7,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: Expressive Arts and Design",
-            "enrichment: gymnastics",
-            "enrichment: drama",
-            "ethos: Reduced Fat Butterpak Spreadable",
-            "ethos: Soreen Banana Lunchbox Loaves*",
-            "ethos: Soreen Strawberry Lunchbox"
-          ]
-        },
         {
           "code": "possible_underclaim",
           "severity": "warn",
@@ -234,21 +191,23 @@
           "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
           "excerpts": [
             "church of england",
-            "our values"
+            "our vision"
           ]
         }
       ],
-      "notes": []
+      "notes": [
+        "Merged PDF evidence from 3 document(s)"
+      ]
     },
     {
-      "urn": "110450",
-      "name": "St Peter's Church of England Primary School",
-      "la": "Buckinghamshire",
-      "website": "https://www.stpeterscofe.org",
-      "assessedAt": "2026-09-13",
+      "urn": "139861",
+      "name": "Loughton School",
+      "la": "Milton Keynes",
+      "website": "http://www.loughton.milton-keynes.sch.uk",
+      "assessedAt": "2026-09-11",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 26,
+      "offeringsChecked": 15,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -257,16 +216,16 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: Buckinghamshire Family Learning Online Courses",
-            "curriculum: Implementation",
-            "curriculum: Superhero Tables Practice Y5",
-            "curriculum: Phonics and Early Reading",
-            "curriculum: Preparing for Reading",
-            "curriculum: mathematics",
-            "enrichment: Implementation",
-            "ethos: Implementation",
-            "send: Sensory Sleep Strategies for Children",
-            "community: Child Sexual Abuse & Exploitation"
+            "ethos: economic (pshe) education"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "our vision"
           ]
         }
       ],
