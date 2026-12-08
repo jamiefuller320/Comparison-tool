@@ -1,6 +1,6 @@
 # Pack data refresh
 
-- Generated: `2026-12-07T15:21:32Z`
+- Generated: `2026-12-08T15:33:33Z`
 - Rota: daily `15 4 * * *` (04:15 UTC), 2 packs per run, 28 days for 56 ready packs.
 - Ofsted state-schools MI: **31 October 2026**
 - Schools moved onto that MI date: **0**
@@ -12,4 +12,4 @@
 
 ## Depth refreshed this run
 
-wokingham, gloucestershire
+barking-and-dagenham, barnet
