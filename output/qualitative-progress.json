@@ -1,13 +1,13 @@
 {
-  "la": "Hampshire, Lambeth, Tower Hamlets",
+  "la": "Lambeth, Slough, Tower Hamlets",
   "las": [
-    "Hampshire",
     "Lambeth",
+    "Slough",
     "Tower Hamlets"
   ],
-  "updatedAt": "2026-12-07",
-  "sidecarRecords": 8035,
-  "lastBatchSize": 0,
+  "updatedAt": "2026-12-08",
+  "sidecarRecords": 8036,
+  "lastBatchSize": 1,
   "failures": 0,
   "processedUrns": [
     "100000",
@@ -6502,6 +6502,7 @@
     "144465",
     "144470",
     "144473",
+    "144501",
     "144502",
     "144503",
     "144504",
@@ -8046,20 +8047,8 @@
     "152868",
     "152926"
   ],
-  "processedCount": 8035,
+  "processedCount": 8036,
   "streams": [
-    {
-      "la": "Hampshire",
-      "index": "public/data/schools-index.json",
-      "remainingWithWebsite": 0,
-      "partial": "output/qualitative-partials/hampshire.json",
-      "progress": "output/qualitative-progress-hampshire.json",
-      "before": 8035,
-      "after": 8035,
-      "added": 0,
-      "status": "ok",
-      "error": null
-    },
     {
       "la": "Lambeth",
       "index": "public/data/packs/lambeth/schools-index.json",
@@ -8069,6 +8058,18 @@
       "before": 8035,
       "after": 8035,
       "added": 0,
+      "status": "ok",
+      "error": null
+    },
+    {
+      "la": "Slough",
+      "index": "public/data/packs/slough/schools-index.json",
+      "remainingWithWebsite": 1,
+      "partial": "output/qualitative-partials/slough.json",
+      "progress": "output/qualitative-progress-slough.json",
+      "before": 8035,
+      "after": 8036,
+      "added": 1,
       "status": "ok",
       "error": null
     },
