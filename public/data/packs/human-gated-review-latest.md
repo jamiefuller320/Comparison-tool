@@ -1,8 +1,8 @@
-# Human-gated review digest — 2026-12-01T04:27:31+00:00
+# Human-gated review digest — 2026-12-08T03:22:28+00:00
 
 - Mode: `collate`
-- Open items: **26** (queue total `53` · done `12` · ignored `15`)
-- New / refreshed this run: `5`
+- Open items: **30** (queue total `57` · done `12` · ignored `15`)
+- New / refreshed this run: `4`
 - Auto-closed (already learned): `0`
 - Ethos rows closed (already in the published cell): `0`
 
@@ -19,7 +19,7 @@
 
 ## Open by kind
 
-- `ethos_underclaim`: 16
+- `ethos_underclaim`: 20
 - `unsupported_offerings`: 10
 
 ## Items
@@ -136,6 +136,34 @@
   - review:
     - `npm run enrich:qualitative -- --urn 149294`
     - `npm run review:human-gated -- --mark-done a98310b42944d839`
+- **ethos_underclaim** `28336bc26774e6ea` St Barnabas' Church of England Aided Primary School (URN `123211`)
+  - area `ethos`; flag `possible_underclaim`; source `qualitative-spotcheck-latest`
+  - Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells
+  - excerpts: church of england, our values
+  - review:
+    - `npm run enrich:qualitative -- --urn 123211`
+    - `npm run review:human-gated -- --mark-done 28336bc26774e6ea`
+- **ethos_underclaim** `8eecb97396741586` The Park School (URN `147524`)
+  - area `ethos`; flag `possible_underclaim`; source `qualitative-spotcheck-latest`
+  - Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells
+  - excerpts: our mission, our values, our vision
+  - review:
+    - `npm run enrich:qualitative -- --urn 147524`
+    - `npm run review:human-gated -- --mark-done 8eecb97396741586`
+- **ethos_underclaim** `b51c2acea09ce87b` Hernhill Church of England Primary School (URN `118647`)
+  - area `ethos`; flag `possible_underclaim`; source `qualitative-spotcheck-latest`
+  - Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells
+  - excerpts: church of england
+  - review:
+    - `npm run enrich:qualitative -- --urn 118647`
+    - `npm run review:human-gated -- --mark-done b51c2acea09ce87b`
+- **ethos_underclaim** `bb12f7dddf6c7020` Rokesly Junior School (URN `102106`)
+  - area `ethos`; flag `possible_underclaim`; source `qualitative-spotcheck-latest`
+  - Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells
+  - excerpts: our vision
+  - review:
+    - `npm run enrich:qualitative -- --urn 102106`
+    - `npm run review:human-gated -- --mark-done bb12f7dddf6c7020`
 - **unsupported_offerings** `45b485a1d8d12e8d` Platanos College (URN `136450`)
   - flag `unsupported_offerings`; source `qualitative-spotcheck-latest`
   - Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)
