@@ -1,9 +1,9 @@
 {
-  "ranAt": "2026-12-08T19:30:55.805211+00:00",
+  "ranAt": "2026-12-09T22:19:56.774163+00:00",
   "dryRun": false,
   "reviewed": 16,
-  "changedSchools": 0,
-  "findingsApplied": 0,
+  "changedSchools": 1,
+  "findingsApplied": 2,
   "learningAdded": 0,
   "suspects": [
     {
@@ -61,6 +61,36 @@
           "junkClass": "admissions",
           "offendingExcerpts": [
             "The school website lists Absence & Attendance, Celebrating Success, Celebration Assembly, Free Stay and Play, Inset Days, Lettings and 9 more."
+          ],
+          "source": "heuristic"
+        }
+      ]
+    },
+    {
+      "urn": "150125",
+      "name": "Widden Primary School",
+      "score": 6.0,
+      "flags": [
+        "chrome"
+      ],
+      "findings": [
+        {
+          "area": "curriculum",
+          "action": "strip",
+          "reason": "Signals are site chrome or nav chrome labels.",
+          "junkClass": "chrome",
+          "offendingExcerpts": [
+            "Through supportive teaching and a positive learning environment, children are encouraged to try new things, embrace challenges, and feel proud of their progress, no matter how small."
+          ],
+          "source": "heuristic"
+        },
+        {
+          "area": "ethos",
+          "action": "strip",
+          "reason": "Signals are site chrome or nav chrome labels.",
+          "junkClass": "chrome",
+          "offendingExcerpts": [
+            "Through supportive teaching and a positive learning environment, children are encouraged to try new things, embrace challenges, and feel proud of their progress, no matter how small."
           ],
           "source": "heuristic"
         }
@@ -325,29 +355,11 @@
           "source": "heuristic"
         }
       ]
-    },
-    {
-      "urn": "109748",
-      "name": "Blagdon Nursery School",
-      "score": 3.0,
-      "flags": [
-        "admissions"
-      ],
-      "findings": [
-        {
-          "area": "curriculum",
-          "action": "strip",
-          "reason": "Admissions / settling-in marketing is not enrichment evidence.",
-          "junkClass": "admissions",
-          "offendingExcerpts": [
-            "The school website lists Federation Charter, Federation SEND Charter, Governors' Committees, Letters Home, New Starters Information, REYS Governing Board and 1 more. Information ap"
-          ],
-          "source": "heuristic"
-        }
-      ]
     }
   ],
   "notes": [
+    "Applied QA fixes to 1 school(s) (2 area finding(s)).",
+    "Learned 0 new junk phrase(s) (store size 900).",
     "Reviewed top 16 suspect(s); provider=none."
   ],
   "provider": "none"
