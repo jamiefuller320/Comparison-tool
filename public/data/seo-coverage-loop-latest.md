@@ -93,16 +93,15 @@
 | Gloucestershire | 329 | 9 | 92.7 | 0.0 |
 | Somerset | 301 | 13 | 92.0 | 0.0 |
 
-
 <!-- search-console:start -->
 ## Search Console
 
 - Status: **ok**
 - Property: `sc-domain:schoolcompass.uk`
-- Window: 2026-10-07 → 2026-12-01 (includes the 7 Oct 2026 meta deploy)
-- Fetched: `2026-12-04T06:44:45Z`
-- Clicks / impressions / CTR / position: **76** / **23189** / **0.33%** / **31.8**
-- Pages: **3523** (per-page rows are in the JSON digest)
+- Window: 2026-10-07 → 2026-12-07 (includes the 7 Oct 2026 meta deploy)
+- Fetched: `2026-12-10T23:18:45Z`
+- Clicks / impressions / CTR / position: **80** / **24804** / **0.32%** / **31.3**
+- Pages: **3605** (per-page rows are in the JSON digest)
 
 School-page rows are grouped by area, town, and school type (phase). Town hubs, area hubs, and stage landings stay in the page-kind table and are not mixed into those CTR figures.
 
@@ -110,286 +109,288 @@ School-page rows are grouped by area, town, and school type (phase). Town hubs, 
 
 | Page kind | Clicks | Impressions | CTR | Position |
 | --- | ---: | ---: | ---: | ---: |
-| school | 56 | 20507 | 0.27% | 32.1 |
-| town | 9 | 1629 | 0.55% | 35.2 |
-| home | 5 | 428 | 1.17% | 13.5 |
-| area | 3 | 311 | 0.96% | 24.4 |
-| guide | 0 | 75 | 0.00% | 27.7 |
-| stage:primary | 3 | 59 | 5.08% | 38.9 |
-| stage:childminders | 0 | 57 | 0.00% | 12.4 |
+| school | 60 | 21760 | 0.28% | 31.6 |
+| town | 9 | 1701 | 0.53% | 35.0 |
+| home | 5 | 526 | 0.95% | 13.0 |
+| area | 3 | 450 | 0.67% | 26.4 |
+| guide | 0 | 100 | 0.00% | 31.8 |
+| stage:childminders | 0 | 64 | 0.00% | 11.9 |
+| stage:primary | 3 | 61 | 4.92% | 39.0 |
 | towns-index | 0 | 42 | 0.00% | 28.3 |
-| stage:secondary | 0 | 34 | 0.00% | 48.8 |
-| stage:early-years | 0 | 22 | 0.00% | 27.9 |
-| areas-index | 0 | 20 | 0.00% | 16.9 |
+| stage:secondary | 0 | 39 | 0.00% | 51.2 |
+| areas-index | 0 | 33 | 0.00% | 17.5 |
+| stage:early-years | 0 | 23 | 0.00% | 27.2 |
 | stage:ks1 | 0 | 5 | 0.00% | 5.8 |
 
 ### London vs South East
 
 | Segment | Clicks | Impressions | CTR | Position |
 | --- | ---: | ---: | ---: | ---: |
-| london school | 38 | 14763 | 0.26% | 33.6 |
-| south-east school | 18 | 5413 | 0.33% | 28.2 |
-| london town | 4 | 889 | 0.45% | 42.2 |
-| south-east town | 5 | 740 | 0.68% | 26.9 |
-| south-east area | 1 | 235 | 0.43% | 22.6 |
-| london area | 1 | 32 | 3.12% | 26.9 |
+| london school | 39 | 15343 | 0.25% | 33.3 |
+| south-east school | 21 | 6060 | 0.35% | 27.6 |
+| london town | 4 | 915 | 0.44% | 42.0 |
+| south-east town | 5 | 786 | 0.64% | 26.7 |
+| south-east area | 1 | 333 | 0.30% | 24.6 |
+| london area | 1 | 52 | 1.92% | 29.3 |
 
 ### By area (school pages)
 
 | Area | Region | Clicks | Impressions | CTR | Position |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| West Sussex | south-east | 5 | 2731 | 0.18% | 35.4 |
-| Wandsworth | london | 1 | 967 | 0.10% | 41.7 |
-| Hampshire | south-east | 2 | 793 | 0.25% | 20.0 |
-| Tower Hamlets | london | 1 | 764 | 0.13% | 32.5 |
-| Croydon | london | 1 | 723 | 0.14% | 35.2 |
-| Barnet | london | 1 | 643 | 0.16% | 34.9 |
-| Southwark | london | 5 | 593 | 0.84% | 37.4 |
-| Greenwich | london | 2 | 578 | 0.35% | 23.0 |
-| Brent | london | 1 | 560 | 0.18% | 28.6 |
-| Richmond upon Thames | london | 1 | 526 | 0.19% | 30.3 |
-| Buckinghamshire | south-east | 0 | 522 | 0.00% | 17.0 |
-| Hillingdon | london | 0 | 511 | 0.00% | 32.5 |
-| Ealing | london | 1 | 509 | 0.20% | 37.3 |
-| Bromley | london | 2 | 493 | 0.41% | 39.6 |
-| Southampton | south-east | 4 | 482 | 0.83% | 27.9 |
-| Havering | london | 1 | 478 | 0.21% | 32.8 |
-| Hounslow | london | 1 | 476 | 0.21% | 31.1 |
-| Hackney | london | 1 | 460 | 0.22% | 32.5 |
-| Enfield | london | 0 | 451 | 0.00% | 31.3 |
-| Redbridge | london | 0 | 411 | 0.00% | 30.4 |
-| Hammersmith and Fulham | london | 1 | 407 | 0.25% | 38.4 |
-| Newham | london | 4 | 407 | 0.98% | 32.3 |
-| Lewisham | london | 1 | 406 | 0.25% | 36.5 |
-| Sutton | london | 1 | 384 | 0.26% | 33.2 |
-| Barking and Dagenham | london | 0 | 374 | 0.00% | 35.7 |
-| Bexley | london | 1 | 360 | 0.28% | 27.8 |
-| Waltham Forest | london | 0 | 359 | 0.00% | 32.8 |
-| Westminster | london | 0 | 355 | 0.00% | 37.7 |
-| Kensington and Chelsea | london | 0 | 354 | 0.00% | 42.6 |
-| Merton | london | 3 | 343 | 0.87% | 36.4 |
-| Kingston upon Thames | london | 4 | 342 | 1.17% | 26.0 |
-| Haringey | london | 1 | 325 | 0.31% | 32.7 |
-| Lambeth | london | 0 | 320 | 0.00% | 35.7 |
-| Camden | london | 0 | 309 | 0.00% | 31.5 |
-| Harrow | london | 0 | 304 | 0.00% | 25.9 |
-| Dorset | south-east | 2 | 251 | 0.80% | 13.1 |
-| Islington | london | 3 | 227 | 1.32% | 26.3 |
-| Windsor and Maidenhead | south-east | 1 | 194 | 0.52% | 41.1 |
-| Medway | south-east | 0 | 143 | 0.00% | 15.1 |
-| Slough | south-east | 0 | 94 | 0.00% | 18.8 |
-| Portsmouth | south-east | 2 | 78 | 2.56% | 16.2 |
-| Isle of Wight | south-east | 2 | 77 | 2.60% | 7.6 |
-| Bracknell Forest | south-east | 0 | 48 | 0.00% | 19.1 |
-| City of London | london | 0 | 44 | 0.00% | 34.1 |
+| West Sussex | south-east | 5 | 3098 | 0.16% | 34.0 |
+| Wandsworth | london | 1 | 1032 | 0.10% | 39.9 |
+| Hampshire | south-east | 2 | 859 | 0.23% | 19.8 |
+| Tower Hamlets | london | 1 | 790 | 0.13% | 32.3 |
+| Croydon | london | 2 | 747 | 0.27% | 35.1 |
+| Barnet | london | 1 | 671 | 0.15% | 34.5 |
+| Southwark | london | 5 | 615 | 0.81% | 37.1 |
+| Greenwich | london | 2 | 589 | 0.34% | 22.9 |
+| Southampton | south-east | 5 | 587 | 0.85% | 27.6 |
+| Buckinghamshire | south-east | 1 | 568 | 0.18% | 17.2 |
+| Brent | london | 1 | 565 | 0.18% | 28.5 |
+| Richmond upon Thames | london | 1 | 559 | 0.18% | 30.2 |
+| Ealing | london | 1 | 530 | 0.19% | 37.4 |
+| Hillingdon | london | 0 | 526 | 0.00% | 32.7 |
+| Bromley | london | 2 | 501 | 0.40% | 39.5 |
+| Havering | london | 1 | 490 | 0.20% | 32.9 |
+| Hounslow | london | 1 | 487 | 0.21% | 31.1 |
+| Hackney | london | 1 | 474 | 0.21% | 32.8 |
+| Enfield | london | 0 | 462 | 0.00% | 31.1 |
+| Newham | london | 4 | 424 | 0.94% | 32.1 |
+| Lewisham | london | 1 | 422 | 0.24% | 36.2 |
+| Sutton | london | 1 | 422 | 0.24% | 33.1 |
+| Redbridge | london | 0 | 418 | 0.00% | 30.4 |
+| Hammersmith and Fulham | london | 1 | 411 | 0.24% | 38.3 |
+| Merton | london | 3 | 400 | 0.75% | 33.5 |
+| Barking and Dagenham | london | 0 | 383 | 0.00% | 35.2 |
+| Bexley | london | 1 | 381 | 0.26% | 27.9 |
+| Waltham Forest | london | 0 | 380 | 0.00% | 32.6 |
+| Westminster | london | 0 | 371 | 0.00% | 36.8 |
+| Kensington and Chelsea | london | 0 | 365 | 0.00% | 41.9 |
+| Kingston upon Thames | london | 4 | 352 | 1.14% | 25.8 |
+| Haringey | london | 1 | 342 | 0.29% | 32.4 |
+| Lambeth | london | 0 | 332 | 0.00% | 35.4 |
+| Camden | london | 0 | 311 | 0.00% | 31.3 |
+| Harrow | london | 0 | 311 | 0.00% | 25.4 |
+| Dorset | south-east | 2 | 267 | 0.75% | 13.7 |
+| Islington | london | 3 | 230 | 1.30% | 26.1 |
+| Windsor and Maidenhead | south-east | 1 | 203 | 0.49% | 40.3 |
+| Medway | south-east | 0 | 159 | 0.00% | 14.5 |
+| Slough | south-east | 0 | 100 | 0.00% | 18.6 |
+| Isle of Wight | south-east | 3 | 86 | 3.49% | 8.0 |
+| Portsmouth | south-east | 2 | 83 | 2.41% | 15.7 |
+| Bracknell Forest | south-east | 0 | 50 | 0.00% | 18.6 |
+| City of London | london | 0 | 50 | 0.00% | 36.4 |
 
 ### By town (school pages)
 
 | Town | Area | Clicks | Impressions | CTR | Position |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| London | Wandsworth | 1 | 963 | 0.10% | 41.8 |
-| London | Tower Hamlets | 1 | 760 | 0.13% | 32.6 |
-| London | Southwark | 5 | 593 | 0.84% | 37.4 |
-| London | Greenwich | 2 | 546 | 0.37% | 22.2 |
-| Southampton | Southampton | 3 | 470 | 0.64% | 27.9 |
-| London | Hackney | 1 | 451 | 0.22% | 32.9 |
-| London | Barnet | 0 | 434 | 0.00% | 37.7 |
-| Horsham | West Sussex | 0 | 425 | 0.00% | 32.6 |
-| London | Newham | 4 | 398 | 1.00% | 31.9 |
-| Croydon | Croydon | 1 | 395 | 0.25% | 39.4 |
-| London | Waltham Forest | 0 | 356 | 0.00% | 33.0 |
-| London | Hammersmith and Fulham | 1 | 355 | 0.28% | 36.8 |
-| Crawley | West Sussex | 2 | 348 | 0.57% | 34.6 |
-| London | Kensington and Chelsea | 0 | 346 | 0.00% | 43.0 |
-| London | Brent | 1 | 321 | 0.31% | 27.6 |
-| London | Lewisham | 1 | 314 | 0.32% | 34.1 |
-| London | Haringey | 1 | 313 | 0.32% | 33.6 |
-| London | Westminster | 0 | 311 | 0.00% | 39.1 |
-| London | Camden | 0 | 302 | 0.00% | 31.3 |
-| London | Lambeth | 0 | 300 | 0.00% | 34.6 |
-| Worthing | West Sussex | 0 | 287 | 0.00% | 30.9 |
-| Ilford | Redbridge | 0 | 283 | 0.00% | 28.3 |
-| Chichester | West Sussex | 0 | 278 | 0.00% | 40.7 |
-| London | Ealing | 0 | 266 | 0.00% | 43.9 |
-| London | Merton | 2 | 243 | 0.82% | 43.9 |
-| Uxbridge | Hillingdon | 0 | 231 | 0.00% | 38.6 |
-| Romford | Havering | 1 | 223 | 0.45% | 32.7 |
-| Littlehampton | West Sussex | 1 | 223 | 0.45% | 58.2 |
-| London | Islington | 2 | 221 | 0.91% | 26.6 |
-| Dagenham | Barking and Dagenham | 0 | 220 | 0.00% | 29.9 |
+| London | Wandsworth | 1 | 1028 | 0.10% | 40.0 |
+| London | Tower Hamlets | 1 | 786 | 0.13% | 32.4 |
+| London | Southwark | 5 | 615 | 0.81% | 37.1 |
+| Southampton | Southampton | 3 | 572 | 0.52% | 27.8 |
+| London | Greenwich | 2 | 557 | 0.36% | 22.1 |
+| Horsham | West Sussex | 0 | 466 | 0.00% | 32.8 |
+| London | Hackney | 1 | 462 | 0.22% | 33.1 |
+| London | Barnet | 0 | 449 | 0.00% | 37.2 |
+| London | Newham | 4 | 415 | 0.96% | 31.7 |
+| Croydon | Croydon | 1 | 409 | 0.24% | 39.2 |
+| Crawley | West Sussex | 2 | 380 | 0.53% | 34.5 |
+| London | Waltham Forest | 0 | 377 | 0.00% | 32.8 |
+| London | Hammersmith and Fulham | 1 | 359 | 0.28% | 36.6 |
+| London | Kensington and Chelsea | 0 | 357 | 0.00% | 42.3 |
+| London | Haringey | 1 | 330 | 0.30% | 33.2 |
+| London | Lewisham | 1 | 327 | 0.31% | 34.0 |
+| London | Westminster | 0 | 327 | 0.00% | 38.0 |
+| London | Brent | 1 | 323 | 0.31% | 27.4 |
+| Worthing | West Sussex | 0 | 316 | 0.00% | 31.5 |
+| London | Lambeth | 0 | 311 | 0.00% | 34.5 |
+| Chichester | West Sussex | 0 | 310 | 0.00% | 39.0 |
+| London | Camden | 0 | 304 | 0.00% | 31.2 |
+| London | Merton | 2 | 300 | 0.67% | 38.5 |
+| Ilford | Redbridge | 0 | 287 | 0.00% | 28.2 |
+| London | Ealing | 0 | 270 | 0.00% | 43.9 |
+| Uxbridge | Hillingdon | 0 | 239 | 0.00% | 39.3 |
+| Romford | Havering | 1 | 233 | 0.43% | 33.0 |
+| Littlehampton | West Sussex | 1 | 230 | 0.43% | 56.7 |
+| Dagenham | Barking and Dagenham | 0 | 228 | 0.00% | 29.4 |
+| Sutton | Sutton | 1 | 225 | 0.44% | 34.6 |
+| London | Islington | 2 | 224 | 0.89% | 26.4 |
+| Enfield | Enfield | 0 | 219 | 0.00% | 31.8 |
 | London | Enfield | 0 | 210 | 0.00% | 29.8 |
-| Enfield | Enfield | 0 | 208 | 0.00% | 32.4 |
-| Sutton | Sutton | 1 | 196 | 0.51% | 34.7 |
-| Harrow | Harrow | 0 | 194 | 0.00% | 24.6 |
-| Hounslow | Hounslow | 0 | 192 | 0.00% | 35.5 |
-| Twickenham | Richmond upon Thames | 0 | 186 | 0.00% | 25.9 |
-| Haywards Heath | West Sussex | 0 | 169 | 0.00% | 44.2 |
-| Kingston upon Thames | Kingston upon Thames | 0 | 160 | 0.00% | 24.0 |
-| Wembley | Brent | 0 | 158 | 0.00% | 32.4 |
-| Burgess Hill | West Sussex | 1 | 154 | 0.65% | 36.8 |
-| Bromley | Bromley | 2 | 141 | 1.42% | 44.6 |
-| Richmond | Richmond upon Thames | 0 | 130 | 0.00% | 34.8 |
-| Hayes | Hillingdon | 0 | 124 | 0.00% | 19.2 |
-| Feltham | Hounslow | 0 | 122 | 0.00% | 30.8 |
-| Aylesbury | Buckinghamshire | 0 | 119 | 0.00% | 11.1 |
-| Hornchurch | Havering | 0 | 116 | 0.00% | 35.2 |
-| Welling | Bexley | 0 | 114 | 0.00% | 30.3 |
-| Southall | Ealing | 1 | 107 | 0.93% | 30.1 |
-| Windsor | Windsor and Maidenhead | 0 | 107 | 0.00% | 62.0 |
-| London | Richmond upon Thames | 1 | 104 | 0.96% | 29.6 |
-| Bognor Regis | West Sussex | 0 | 101 | 0.00% | 31.0 |
-| Orpington | Bromley | 0 | 99 | 0.00% | 29.1 |
+| Harrow | Harrow | 0 | 198 | 0.00% | 24.3 |
+| Hounslow | Hounslow | 0 | 197 | 0.00% | 35.8 |
+| Twickenham | Richmond upon Thames | 0 | 196 | 0.00% | 25.1 |
+| Haywards Heath | West Sussex | 0 | 194 | 0.00% | 43.9 |
+| Kingston upon Thames | Kingston upon Thames | 0 | 164 | 0.00% | 23.7 |
+| Burgess Hill | West Sussex | 1 | 164 | 0.61% | 36.0 |
+| Wembley | Brent | 0 | 161 | 0.00% | 32.1 |
+| Richmond | Richmond upon Thames | 0 | 144 | 0.00% | 35.1 |
+| Bromley | Bromley | 2 | 142 | 1.41% | 44.6 |
+| Aylesbury | Buckinghamshire | 1 | 128 | 0.78% | 10.9 |
+| Hayes | Hillingdon | 0 | 125 | 0.00% | 19.1 |
+| Feltham | Hounslow | 0 | 124 | 0.00% | 30.4 |
+| Southall | Ealing | 1 | 122 | 0.82% | 31.6 |
+| Welling | Bexley | 0 | 120 | 0.00% | 30.7 |
+| Hornchurch | Havering | 0 | 118 | 0.00% | 35.1 |
+| High Wycombe | Buckinghamshire | 0 | 111 | 0.00% | 10.9 |
+| Bognor Regis | West Sussex | 0 | 111 | 0.00% | 31.2 |
+| Basingstoke | Hampshire | 0 | 110 | 0.00% | 19.1 |
+| Windsor | Windsor and Maidenhead | 0 | 109 | 0.00% | 61.3 |
+| London | Richmond upon Thames | 1 | 106 | 0.94% | 30.1 |
+| Edgware | Barnet | 0 | 102 | 0.00% | 29.6 |
+| Orpington | Bromley | 0 | 100 | 0.00% | 28.9 |
+| Barnet | Barnet | 1 | 98 | 1.02% | 29.2 |
 | Upminster | Havering | 0 | 98 | 0.00% | 35.8 |
-| Barnet | Barnet | 1 | 95 | 1.05% | 29.3 |
-| High Wycombe | Buckinghamshire | 0 | 95 | 0.00% | 11.0 |
+| Beckenham | Bromley | 0 | 93 | 0.00% | 49.8 |
+| Slough | Slough | 0 | 93 | 0.00% | 19.3 |
 | Barking | Barking and Dagenham | 0 | 92 | 0.00% | 42.1 |
-| Edgware | Barnet | 0 | 92 | 0.00% | 29.3 |
 | Winchester | Hampshire | 0 | 92 | 0.00% | 16.2 |
-| Beckenham | Bromley | 0 | 90 | 0.00% | 50.4 |
-| Basingstoke | Hampshire | 0 | 89 | 0.00% | 19.7 |
-| Slough | Slough | 0 | 87 | 0.00% | 19.6 |
-| Wallington | Sutton | 0 | 84 | 0.00% | 32.4 |
-| Chislehurst | Bromley | 0 | 83 | 0.00% | 34.7 |
-| London | Croydon | 0 | 83 | 0.00% | 22.1 |
-| Aldershot | Hampshire | 1 | 80 | 1.25% | 47.5 |
-| Northwood | Hillingdon | 0 | 79 | 0.00% | 39.0 |
-| Surbiton | Kingston upon Thames | 1 | 77 | 1.30% | 29.2 |
-| Thornton Heath | Croydon | 0 | 74 | 0.00% | 31.8 |
-| Bexleyheath | Bexley | 0 | 72 | 0.00% | 30.6 |
-| Sidcup | Bexley | 1 | 70 | 1.43% | 33.8 |
-| Southampton | Hampshire | 0 | 69 | 0.00% | 22.0 |
-| Lancing | West Sussex | 0 | 67 | 0.00% | 37.2 |
-| Shoreham-by-Sea | West Sussex | 0 | 67 | 0.00% | 37.2 |
+| Wallington | Sutton | 0 | 87 | 0.00% | 32.5 |
+| Chislehurst | Bromley | 0 | 85 | 0.00% | 34.9 |
+| London | Croydon | 0 | 84 | 0.00% | 22.0 |
+| Aldershot | Hampshire | 1 | 83 | 1.20% | 46.9 |
+| Surbiton | Kingston upon Thames | 1 | 83 | 1.20% | 28.7 |
+| Northwood | Hillingdon | 0 | 81 | 0.00% | 38.2 |
+| Southampton | Hampshire | 0 | 79 | 0.00% | 22.0 |
+| Bexleyheath | Bexley | 0 | 78 | 0.00% | 29.6 |
+| Lancing | West Sussex | 0 | 78 | 0.00% | 37.6 |
+| Sidcup | Bexley | 1 | 76 | 1.32% | 34.5 |
+| Thornton Heath | Croydon | 0 | 76 | 0.00% | 31.9 |
+| Chatham | Medway | 0 | 74 | 0.00% | 14.8 |
+| Shoreham-by-Sea | West Sussex | 0 | 74 | 0.00% | 35.9 |
+| East Grinstead | West Sussex | 0 | 70 | 0.00% | 31.4 |
+| Hassocks | West Sussex | 1 | 67 | 1.49% | 32.2 |
 | Greenford | Ealing | 0 | 66 | 0.00% | 30.6 |
-| East Grinstead | West Sussex | 0 | 66 | 0.00% | 31.6 |
-| Hassocks | West Sussex | 1 | 64 | 1.56% | 32.4 |
-| Chatham | Medway | 0 | 63 | 0.00% | 15.3 |
-| Woodford Green | Redbridge | 0 | 62 | 0.00% | 37.2 |
-| Pinner | Harrow | 0 | 58 | 0.00% | 27.6 |
-| Maidenhead | Windsor and Maidenhead | 1 | 57 | 1.75% | 16.8 |
-| Alton | Hampshire | 0 | 56 | 0.00% | 14.4 |
-| Erith | Bexley | 0 | 55 | 0.00% | 17.1 |
-| South Croydon | Croydon | 0 | 55 | 0.00% | 39.0 |
+| Woodford Green | Redbridge | 0 | 65 | 0.00% | 37.6 |
+| Maidenhead | Windsor and Maidenhead | 1 | 62 | 1.61% | 17.6 |
+| Pinner | Harrow | 0 | 60 | 0.00% | 26.9 |
+| South Croydon | Croydon | 0 | 58 | 0.00% | 38.2 |
+| Alton | Hampshire | 0 | 58 | 0.00% | 14.2 |
+| Portsmouth | Portsmouth | 2 | 58 | 3.45% | 12.6 |
+| Pulborough | West Sussex | 0 | 58 | 0.00% | 21.7 |
+| Erith | Bexley | 0 | 57 | 0.00% | 16.8 |
+| Carshalton | Sutton | 0 | 57 | 0.00% | 29.1 |
+| Teddington | Richmond upon Thames | 0 | 56 | 0.00% | 32.0 |
+| Brentford | Hounslow | 0 | 55 | 0.00% | 25.5 |
 | New Malden | Kingston upon Thames | 3 | 55 | 5.45% | 25.8 |
-| Portsmouth | Portsmouth | 2 | 55 | 3.64% | 12.9 |
-| Amersham | Buckinghamshire | 0 | 53 | 0.00% | 30.3 |
-| Teddington | Richmond upon Thames | 0 | 53 | 0.00% | 33.2 |
-| Northolt | Ealing | 0 | 52 | 0.00% | 28.9 |
-| Brentford | Hounslow | 0 | 52 | 0.00% | 25.3 |
-| London | Hounslow | 1 | 52 | 1.92% | 21.9 |
-| Carshalton | Sutton | 0 | 51 | 0.00% | 30.4 |
+| Amersham | Buckinghamshire | 0 | 54 | 0.00% | 30.3 |
+| Great Missenden | Buckinghamshire | 0 | 54 | 0.00% | 32.4 |
+| Northolt | Ealing | 0 | 53 | 0.00% | 28.6 |
+| London | Hounslow | 1 | 53 | 1.89% | 21.7 |
+| Hampton | Richmond upon Thames | 0 | 51 | 0.00% | 37.3 |
+| City of London | City of London | 0 | 50 | 0.00% | 36.4 |
+| Blandford Forum | Dorset | 0 | 50 | 0.00% | 19.8 |
+| Bromley | Lewisham | 0 | 50 | 0.00% | 33.0 |
+| Gillingham | Medway | 0 | 50 | 0.00% | 13.6 |
 | Mitcham | Merton | 0 | 50 | 0.00% | 18.5 |
-| Pulborough | West Sussex | 0 | 50 | 0.00% | 22.0 |
+| Dorchester | Dorset | 0 | 49 | 0.00% | 10.9 |
 | Isleworth | Hounslow | 0 | 49 | 0.00% | 32.0 |
 | Romford | Redbridge | 0 | 49 | 0.00% | 37.3 |
-| Gillingham | Medway | 0 | 48 | 0.00% | 13.9 |
-| Bromley | Lewisham | 0 | 47 | 0.00% | 33.9 |
-| Hampton | Richmond upon Thames | 0 | 47 | 0.00% | 37.2 |
+| Lymington | Hampshire | 0 | 48 | 0.00% | 22.2 |
+| Midhurst | West Sussex | 0 | 48 | 0.00% | 29.2 |
 | Romford | Barking and Dagenham | 0 | 46 | 0.00% | 57.7 |
-| Great Missenden | Buckinghamshire | 0 | 46 | 0.00% | 29.1 |
-| Dorchester | Dorset | 0 | 46 | 0.00% | 10.9 |
-| Midhurst | West Sussex | 0 | 46 | 0.00% | 29.5 |
-| City of London | City of London | 0 | 44 | 0.00% | 34.1 |
-| Blandford Forum | Dorset | 0 | 43 | 0.00% | 16.8 |
-| Farnborough | Hampshire | 1 | 43 | 2.33% | 12.9 |
+| Billingshurst | West Sussex | 0 | 46 | 0.00% | 28.0 |
+| Farnborough | Hampshire | 1 | 44 | 2.27% | 12.8 |
+| Eastleigh | Hampshire | 0 | 43 | 0.00% | 14.7 |
 | West Wickham | Bromley | 0 | 42 | 0.00% | 45.1 |
-| Eastleigh | Hampshire | 0 | 42 | 0.00% | 14.9 |
-| Billingshurst | West Sussex | 0 | 42 | 0.00% | 29.5 |
-| Andover | Hampshire | 0 | 41 | 0.00% | 24.4 |
+| Andover | Hampshire | 0 | 42 | 0.00% | 24.0 |
 | Wimborne | Dorset | 0 | 39 | 0.00% | 20.9 |
 | Rainham | Havering | 0 | 39 | 0.00% | 18.3 |
-| Lymington | Hampshire | 0 | 38 | 0.00% | 20.3 |
-| Bracknell | Bracknell Forest | 0 | 35 | 0.00% | 20.4 |
+| Fareham | Hampshire | 0 | 37 | 0.00% | 17.2 |
+| Bracknell | Bracknell Forest | 0 | 36 | 0.00% | 20.1 |
 | Coulsdon | Croydon | 0 | 35 | 0.00% | 37.3 |
+| Arundel | West Sussex | 0 | 35 | 0.00% | 36.3 |
+| Emsworth | West Sussex | 0 | 35 | 0.00% | 29.9 |
+| Chesham | Buckinghamshire | 0 | 33 | 0.00% | 14.2 |
 | Harrow | Brent | 0 | 32 | 0.00% | 13.6 |
-| Chesham | Buckinghamshire | 0 | 32 | 0.00% | 14.3 |
-| Fareham | Hampshire | 0 | 32 | 0.00% | 18.7 |
 | Morden | Merton | 0 | 32 | 0.00% | 15.1 |
-| Emsworth | West Sussex | 0 | 32 | 0.00% | 32.0 |
-| Arundel | West Sussex | 0 | 31 | 0.00% | 36.9 |
-| Purley | Croydon | 0 | 29 | 0.00% | 15.3 |
+| Slough | Buckinghamshire | 0 | 31 | 0.00% | 11.1 |
+| Purley | Croydon | 1 | 30 | 3.33% | 14.9 |
+| Rochester | Medway | 0 | 30 | 0.00% | 17.0 |
 | Ruislip | Hillingdon | 0 | 29 | 0.00% | 30.9 |
-| Slough | Buckinghamshire | 0 | 28 | 0.00% | 11.2 |
-| Rochester | Medway | 0 | 27 | 0.00% | 18.2 |
-| Newport | Isle of Wight | 1 | 26 | 3.85% | 8.0 |
-| Leighton Buzzard | Buckinghamshire | 0 | 25 | 0.00% | 27.4 |
+| Newport | Isle of Wight | 1 | 29 | 3.45% | 8.0 |
+| Leighton Buzzard | Buckinghamshire | 0 | 28 | 0.00% | 27.6 |
+| Milton Keynes | Buckinghamshire | 0 | 26 | 0.00% | 28.7 |
+| Henfield | West Sussex | 0 | 26 | 0.00% | 18.5 |
+| Southsea | Portsmouth | 0 | 25 | 0.00% | 22.7 |
 | Belvedere | Bexley | 0 | 24 | 0.00% | 20.8 |
-| Milton Keynes | Buckinghamshire | 0 | 24 | 0.00% | 30.5 |
-| Buckingham | Buckinghamshire | 0 | 23 | 0.00% | 22.4 |
+| Buckingham | Buckinghamshire | 0 | 24 | 0.00% | 21.9 |
+| Stanmore | Harrow | 0 | 24 | 0.00% | 23.7 |
+| Sherborne | Dorset | 0 | 23 | 0.00% | 8.8 |
 | Weymouth | Dorset | 1 | 23 | 4.35% | 8.8 |
-| Stanmore | Harrow | 0 | 23 | 0.00% | 24.4 |
-| Southsea | Portsmouth | 0 | 23 | 0.00% | 24.0 |
-| Henfield | West Sussex | 0 | 23 | 0.00% | 19.9 |
+| Cowes | Isle of Wight | 0 | 23 | 0.00% | 7.9 |
 | London | Bromley | 0 | 22 | 0.00% | 34.3 |
-| Sherborne | Dorset | 0 | 21 | 0.00% | 9.1 |
+| Waterlooville | Hampshire | 0 | 22 | 0.00% | 15.1 |
+| Kenley | Croydon | 0 | 21 | 0.00% | 49.4 |
 | Plumstead | Greenwich | 0 | 21 | 0.00% | 38.7 |
-| Cowes | Isle of Wight | 0 | 21 | 0.00% | 6.2 |
 | North Wembley | Brent | 0 | 20 | 0.00% | 51.4 |
-| Kenley | Croydon | 0 | 20 | 0.00% | 49.5 |
 | Edgware | Harrow | 0 | 20 | 0.00% | 41.0 |
-| Waterlooville | Hampshire | 0 | 19 | 0.00% | 16.1 |
+| Gosport | Hampshire | 0 | 19 | 0.00% | 11.1 |
 | Ascot | Windsor and Maidenhead | 0 | 19 | 0.00% | 14.4 |
 | Chessington | Kingston upon Thames | 0 | 17 | 0.00% | 46.6 |
 | Brighton | West Sussex | 0 | 17 | 0.00% | 20.0 |
-| Gosport | Hampshire | 0 | 16 | 0.00% | 12.3 |
+| Fleet | Hampshire | 0 | 16 | 0.00% | 8.9 |
 | Petersfield | Hampshire | 0 | 16 | 0.00% | 17.2 |
 | Steyning | West Sussex | 0 | 16 | 0.00% | 66.7 |
 | Bordon | Hampshire | 0 | 15 | 0.00% | 18.7 |
+| Romsey | Hampshire | 0 | 15 | 0.00% | 7.7 |
 | West Drayton | Hillingdon | 0 | 15 | 0.00% | 16.7 |
-| Fleet | Hampshire | 0 | 14 | 0.00% | 9.0 |
 | Worcester Park | Sutton | 0 | 14 | 0.00% | 32.9 |
+| Essex | Barking and Dagenham | 0 | 13 | 0.00% | 17.3 |
+| Verwood | Dorset | 0 | 13 | 0.00% | 9.5 |
 | Ringwood | Hampshire | 0 | 13 | 0.00% | 9.5 |
 | Sandown | Isle of Wight | 1 | 13 | 7.69% | 10.2 |
-| Essex | Barking and Dagenham | 0 | 12 | 0.00% | 18.3 |
-| Verwood | Dorset | 0 | 12 | 0.00% | 9.6 |
 | Fordingbridge | Hampshire | 0 | 12 | 0.00% | 28.1 |
 | Havant | Hampshire | 0 | 12 | 0.00% | 29.0 |
-| Romsey | Hampshire | 0 | 12 | 0.00% | 8.0 |
+| Northolt | Hillingdon | 0 | 12 | 0.00% | 27.5 |
 | London | Redbridge | 0 | 12 | 0.00% | 23.8 |
+| Petersfield | West Sussex | 0 | 12 | 0.00% | 37.9 |
 | Willesden | Brent | 0 | 11 | 0.00% | 33.6 |
 | Beaconsfield | Buckinghamshire | 0 | 11 | 0.00% | 8.0 |
 | Edmonton | Enfield | 0 | 11 | 0.00% | 27.3 |
 | Purley | Sutton | 0 | 11 | 0.00% | 20.2 |
-| Petersfield | West Sussex | 0 | 11 | 0.00% | 36.3 |
 | West Sussex | West Sussex | 0 | 11 | 0.00% | 25.6 |
+| Marlow | Buckinghamshire | 0 | 10 | 0.00% | 10.7 |
 | Bridport | Dorset | 0 | 10 | 0.00% | 8.6 |
 | Ferndown | Dorset | 1 | 10 | 10.00% | 11.2 |
 | Fulham | Hammersmith and Fulham | 0 | 10 | 0.00% | 38.4 |
-| Northolt | Hillingdon | 0 | 10 | 0.00% | 29.7 |
+| Ventnor | Isle of Wight | 0 | 10 | 0.00% | 7.9 |
+| Liphook | West Sussex | 0 | 10 | 0.00% | 26.6 |
 | Gerrards Cross | Buckinghamshire | 0 | 9 | 0.00% | 6.7 |
-| Marlow | Buckinghamshire | 0 | 9 | 0.00% | 11.0 |
+| Sturminster Newton | Dorset | 0 | 9 | 0.00% | 15.7 |
+| Hackney | Hackney | 0 | 9 | 0.00% | 29.2 |
 | Botley | Hampshire | 0 | 9 | 0.00% | 9.4 |
 | Hook | Hampshire | 0 | 9 | 0.00% | 20.1 |
 | Whitchurch | Hampshire | 0 | 9 | 0.00% | 10.7 |
-| Ventnor | Isle of Wight | 0 | 9 | 0.00% | 7.7 |
 | Stratford | Newham | 0 | 9 | 0.00% | 50.2 |
+| Petworth | West Sussex | 0 | 9 | 0.00% | 33.0 |
 | Barnet | Enfield | 0 | 8 | 0.00% | 39.5 |
 | Potters Bar | Enfield | 0 | 8 | 0.00% | 39.9 |
 | Greenwich | Greenwich | 0 | 8 | 0.00% | 18.4 |
 | Harefield | Hillingdon | 0 | 8 | 0.00% | 62.4 |
 | Copthorne | West Sussex | 0 | 8 | 0.00% | 45.0 |
-| Petworth | West Sussex | 0 | 8 | 0.00% | 36.1 |
+| Fittleworth | West Sussex | 0 | 8 | 0.00% | 28.0 |
 | Barnehurst | Bexley | 0 | 7 | 0.00% | 23.4 |
-| Sturminster Newton | Dorset | 0 | 7 | 0.00% | 11.4 |
+| Westerham | Bromley | 0 | 7 | 0.00% | 13.1 |
 | Liss | Hampshire | 0 | 7 | 0.00% | 8.6 |
-| Fittleworth | West Sussex | 0 | 7 | 0.00% | 31.1 |
 | Haslemere | West Sussex | 0 | 7 | 0.00% | 54.6 |
 | Slough | Windsor and Maidenhead | 0 | 7 | 0.00% | 7.7 |
-| Westerham | Bromley | 0 | 6 | 0.00% | 13.7 |
 | Dagnall | Buckinghamshire | 0 | 6 | 0.00% | 8.5 |
 | Gillingham | Dorset | 0 | 6 | 0.00% | 22.8 |
-| Hackney | Hackney | 0 | 6 | 0.00% | 15.7 |
 | Alresford | Hampshire | 0 | 6 | 0.00% | 9.5 |
 | Newbury | Hampshire | 0 | 6 | 0.00% | 8.8 |
 | Eastcote | Hillingdon | 0 | 6 | 0.00% | 11.7 |
 | United Kingdom | Islington | 1 | 6 | 16.67% | 12.5 |
 | Epsom | Sutton | 0 | 6 | 0.00% | 27.2 |
-| Liphook | West Sussex | 0 | 6 | 0.00% | 23.8 |
 | Hampstead Garden Suburb | Barnet | 0 | 5 | 0.00% | 64.2 |
+| Abbey Wood | Bexley | 0 | 5 | 0.00% | 9.6 |
 | Sandhurst | Bracknell Forest | 0 | 5 | 0.00% | 5.6 |
 | Wembley, Brent | Brent | 0 | 5 | 0.00% | 12.8 |
 | Burnham | Buckinghamshire | 0 | 5 | 0.00% | 9.8 |
 | Farnham Common | Buckinghamshire | 0 | 5 | 0.00% | 7.2 |
+| Princes Risborough | Buckinghamshire | 0 | 5 | 0.00% | 7.0 |
 | Camden | Camden | 0 | 5 | 0.00% | 36.4 |
 | Old Lodge Lane | Croydon | 0 | 5 | 0.00% | 21.4 |
 | Wareham | Dorset | 0 | 5 | 0.00% | 8.6 |
@@ -397,22 +398,23 @@ School-page rows are grouped by area, town, and school type (phase). Town hubs, 
 | Yateley | Hampshire | 0 | 5 | 0.00% | 7.6 |
 | Middlesex | Hillingdon | 0 | 5 | 0.00% | 9.0 |
 | Chiswick | Hounslow | 0 | 5 | 0.00% | 24.6 |
+| Ryde | Isle of Wight | 1 | 5 | 20.00% | 2.8 |
 | London | Medway | 0 | 5 | 0.00% | 5.8 |
 | UK | Richmond upon Thames | 0 | 5 | 0.00% | 7.8 |
 | Mitcham | Sutton | 0 | 5 | 0.00% | 25.6 |
-| Abbey Wood | Bexley | 0 | 4 | 0.00% | 9.5 |
 | Dartford | Bexley | 0 | 4 | 0.00% | 8.2 |
 | London | Bexley | 0 | 4 | 0.00% | 41.2 |
 | Henley-on-Thames | Buckinghamshire | 0 | 4 | 0.00% | 35.2 |
 | Iver | Buckinghamshire | 0 | 4 | 0.00% | 23.0 |
-| Princes Risborough | Buckinghamshire | 0 | 4 | 0.00% | 6.5 |
 | Bovington | Dorset | 0 | 4 | 0.00% | 6.0 |
 | Dorset | Dorset | 0 | 4 | 0.00% | 8.8 |
 | Poole | Dorset | 0 | 4 | 0.00% | 8.8 |
 | Ringwood | Dorset | 0 | 4 | 0.00% | 9.2 |
+| Emsworth | Hampshire | 0 | 4 | 0.00% | 8.8 |
 | Lyndhurst | Hampshire | 0 | 4 | 0.00% | 9.0 |
 | Harrow-on-the-Hill | Harrow | 0 | 4 | 0.00% | 19.5 |
 | East Cowes | Isle of Wight | 0 | 4 | 0.00% | 6.5 |
+| Hampshire | Southampton | 2 | 4 | 50.00% | 5.0 |
 | Croydon | Sutton | 0 | 4 | 0.00% | 29.5 |
 | Morden | Sutton | 0 | 4 | 0.00% | 53.5 |
 | Select | West Sussex | 0 | 4 | 0.00% | 21.8 |
@@ -423,28 +425,31 @@ School-page rows are grouped by area, town, and school type (phase). Town hubs, 
 | Beaminster | Dorset | 0 | 3 | 0.00% | 18.3 |
 | Thamesmead | Greenwich | 0 | 3 | 0.00% | 74.3 |
 | Camberley | Hampshire | 0 | 3 | 0.00% | 9.3 |
-| Emsworth | Hampshire | 0 | 3 | 0.00% | 8.3 |
 | Sway | Hampshire | 0 | 3 | 0.00% | 15.3 |
 | Middlesex | Harrow | 0 | 3 | 0.00% | 4.3 |
-| Ryde | Isle of Wight | 0 | 3 | 0.00% | 3.3 |
 | Lewisham | Lewisham | 0 | 3 | 0.00% | 27.7 |
 | New Malden | Merton | 0 | 3 | 0.00% | 40.0 |
 | Surrey | Merton | 0 | 3 | 0.00% | 6.0 |
 | Chigwell | Redbridge | 0 | 3 | 0.00% | 10.0 |
 | Colnbrook | Slough | 0 | 3 | 0.00% | 9.7 |
+| Selsey | West Sussex | 0 | 3 | 0.00% | 31.3 |
+| Staines | Windsor and Maidenhead | 0 | 3 | 0.00% | 7.7 |
 | New Barnet | Barnet | 0 | 2 | 0.00% | 9.0 |
 | Bracknell Forest | Bracknell Forest | 0 | 2 | 0.00% | 23.0 |
+| Crowthorne | Bracknell Forest | 0 | 2 | 0.00% | 45.0 |
 | Reading | Bracknell Forest | 0 | 2 | 0.00% | 10.0 |
 | Brondesbury | Brent | 0 | 2 | 0.00% | 48.5 |
 | Keston | Bromley | 0 | 2 | 0.00% | 6.0 |
 | Bourne End | Buckinghamshire | 0 | 2 | 0.00% | 9.0 |
 | Wing | Buckinghamshire | 0 | 2 | 0.00% | 10.5 |
 | Shaftesbury | Dorset | 0 | 2 | 0.00% | 6.0 |
+| Stalbridge | Dorset | 0 | 2 | 0.00% | 6.5 |
 | Swanage | Dorset | 0 | 2 | 0.00% | 10.0 |
 | Winterborne Whitechurch | Dorset | 0 | 2 | 0.00% | 10.0 |
 | West Ealing | Ealing | 0 | 2 | 0.00% | 9.0 |
 | Passfield, Nr Liphook | Hampshire | 0 | 2 | 0.00% | 8.0 |
 | Salisbury | Hampshire | 0 | 2 | 0.00% | 8.5 |
+| Pinner | Hillingdon | 0 | 2 | 0.00% | 32.0 |
 | Hanworth | Hounslow | 0 | 2 | 0.00% | 26.0 |
 | Osterley | Hounslow | 0 | 2 | 0.00% | 9.0 |
 | Swanley | Kensington and Chelsea | 0 | 2 | 0.00% | 29.0 |
@@ -453,13 +458,10 @@ School-page rows are grouped by area, town, and school type (phase). Town hubs, 
 | Worcester Park | Kingston upon Thames | 0 | 2 | 0.00% | 8.5 |
 | Dagenham | Redbridge | 0 | 2 | 0.00% | 11.0 |
 | Chingford | Waltham Forest | 0 | 2 | 0.00% | 10.0 |
-| Selsey | West Sussex | 0 | 2 | 0.00% | 41.5 |
 | Singleton | West Sussex | 0 | 2 | 0.00% | 59.5 |
 | Southwick | West Sussex | 0 | 2 | 0.00% | 8.0 |
-| Staines | Windsor and Maidenhead | 0 | 2 | 0.00% | 6.5 |
 | Crayford | Bexley | 0 | 1 | 0.00% | 10.0 |
 | Ascot | Bracknell Forest | 0 | 1 | 0.00% | 11.0 |
-| Crowthorne | Bracknell Forest | 0 | 1 | 0.00% | 84.0 |
 | Bicester | Buckinghamshire | 0 | 1 | 0.00% | 9.0 |
 | Broughton | Buckinghamshire | 0 | 1 | 0.00% | 41.0 |
 | Maids Moreton | Buckinghamshire | 0 | 1 | 0.00% | 9.0 |
@@ -469,7 +471,7 @@ School-page rows are grouped by area, town, and school type (phase). Town hubs, 
 | Stoke Poges | Buckinghamshire | 0 | 1 | 0.00% | 11.0 |
 | Uxbridge | Buckinghamshire | 0 | 1 | 0.00% | 8.0 |
 | Portland | Dorset | 0 | 1 | 0.00% | 10.0 |
-| Stalbridge | Dorset | 0 | 1 | 0.00% | 9.0 |
+| Acton | Ealing | 0 | 1 | 0.00% | 11.0 |
 | South Harrow | Ealing | 0 | 1 | 0.00% | 9.0 |
 | Wembley | Ealing | 0 | 1 | 0.00% | 76.0 |
 | Brimsdown | Enfield | 0 | 1 | 0.00% | 8.0 |
@@ -483,12 +485,12 @@ School-page rows are grouped by area, town, and school type (phase). Town hubs, 
 | Wood Green | Haringey | 0 | 1 | 0.00% | 9.0 |
 | Rainham. Essex | Havering | 0 | 1 | 0.00% | 40.0 |
 | Hillingdon | Hillingdon | 0 | 1 | 0.00% | 10.0 |
+| Bembridge | Isle of Wight | 0 | 1 | 0.00% | 10.0 |
 | Whippingham | Isle of Wight | 0 | 1 | 0.00% | 9.0 |
 | Clapham | Lambeth | 0 | 1 | 0.00% | 9.0 |
 | Wimbledon | Merton | 0 | 1 | 0.00% | 7.0 |
 | Kingston upon Thames | Richmond upon Thames | 0 | 1 | 0.00% | 4.0 |
 | Langley | Slough | 0 | 1 | 0.00% | 10.0 |
-| Hampshire | Southampton | 1 | 1 | 100.00% | 2.0 |
 | Woodford Green | Waltham Forest | 0 | 1 | 0.00% | 9.0 |
 | Liss | West Sussex | 0 | 1 | 0.00% | 78.0 |
 | Sompting | West Sussex | 0 | 1 | 0.00% | 9.0 |
@@ -499,10 +501,10 @@ School-page rows are grouped by area, town, and school type (phase). Town hubs, 
 
 | School type | Clicks | Impressions | CTR | Position |
 | --- | ---: | ---: | ---: | ---: |
-| Primary | 24 | 9576 | 0.25% | 30.1 |
-| Secondary | 18 | 6449 | 0.28% | 35.9 |
-| All-through | 7 | 2244 | 0.31% | 34.2 |
-| Special | 7 | 1907 | 0.37% | 27.8 |
+| Primary | 27 | 10082 | 0.27% | 29.8 |
+| Secondary | 19 | 6771 | 0.28% | 35.6 |
+| All-through | 7 | 2499 | 0.28% | 32.6 |
+| Special | 7 | 2051 | 0.34% | 27.2 |
 
 ### Top queries (current window)
 
@@ -511,23 +513,23 @@ School-page rows are grouped by area, town, and school type (phase). Town hubs, 
 | alderwood | nonBranded | 0 | 54 | 0.00% | 60.0 |
 | alperton community school | nonBranded | 0 | 20 | 0.00% | 63.8 |
 | american school in london | nonBranded | 0 | 17 | 0.00% | 86.2 |
-| schoolcompass | branded | 1 | 15 | 6.67% | 4.1 |
+| schoolcompass | branded | 1 | 17 | 5.88% | 3.8 |
 | abbs cross | nonBranded | 0 | 14 | 0.00% | 69.2 |
 | annunciation catholic school | nonBranded | 0 | 13 | 0.00% | 34.5 |
+| annunciation school | nonBranded | 0 | 13 | 0.00% | 49.2 |
 | american school | nonBranded | 0 | 12 | 0.00% | 61.9 |
 | amersham school | nonBranded | 0 | 11 | 0.00% | 55.8 |
-| annunciation school | nonBranded | 0 | 11 | 0.00% | 46.5 |
 | "wellineii" school * * | nonBranded | 0 | 9 | 0.00% | 8.8 |
 | abbs cross school | nonBranded | 0 | 9 | 0.00% | 88.6 |
 | "wellineii" school or | nonBranded | 0 | 8 | 0.00% | 6.6 |
 | asl london | nonBranded | 0 | 8 | 0.00% | 92.0 |
 | albion school | nonBranded | 0 | 6 | 0.00% | 7.5 |
 | all saints catholic schools | nonBranded | 0 | 6 | 0.00% | 85.0 |
+| apc crawley | nonBranded | 0 | 6 | 0.00% | 53.8 |
 | abingdon house | nonBranded | 0 | 5 | 0.00% | 57.6 |
 | alder brook primary partnership centre | nonBranded | 0 | 5 | 0.00% | 8.6 |
 | alternative schools london | nonBranded | 0 | 5 | 0.00% | 79.2 |
 | ambler primary school | nonBranded | 0 | 5 | 0.00% | 51.2 |
-| ark elvin academy | nonBranded | 0 | 5 | 0.00% | 73.0 |
 
 _Showing 20 of 200. The JSON digest lists more (capped for size)._
 
@@ -535,46 +537,49 @@ _Showing 20 of 200. The JSON digest lists more (capped for size)._
 
 | Class | Clicks | Impressions | CTR | Position |
 | --- | ---: | ---: | ---: | ---: |
-| Branded queries | 1 | 15 | 6.67% | 4.1 |
-| Non-branded queries | 6 | 477 | 1.26% | 53.1 |
+| Branded queries | 1 | 17 | 5.88% | 3.8 |
+| Non-branded queries | 6 | 488 | 1.23% | 52.9 |
 
 ### Baseline comparison
 
 - Baseline window: **2026-09-07 → 2026-10-06**
-- Totals: current **0.33%** CTR (23189 impr.) vs baseline **0.49%** (5670 impr.)
+- Totals: current **0.32%** CTR (24804 impr.) vs baseline **0.49%** (5670 impr.)
 - CTR delta: **-0.17 pp**
 
 | Query class | Current CTR | Baseline CTR | Δ impr. |
 | --- | ---: | ---: | ---: |
-| Branded queries | 6.67% | 0.00% | +15 |
-| Non-branded queries | 1.26% | 0.00% | +189 |
+| Branded queries | 5.88% | 0.00% | +17 |
+| Non-branded queries | 1.23% | 0.00% | +200 |
 - Baseline is the calendar month before the 7 Oct 2026 meta deploy. Query segments use the query dimension plus page×query rollups; brandClass splits on “school compass” / “schoolcompass” in the query text.
 
 ### Cap, eviction, Wiltshire
 
 - This job does not raise the cap or remove pages. Use London vs South East school CTR and the eviction review list, then change the cap in one reviewed step.
 - School pages in coverage: **4940** / 5000 (60 left). Raise cap: **no**.
-- School pages with at least 50 impressions: **19**.
-- London school pages: **0.26%** CTR, position 33.6, 14763 impressions.
-- South East school pages: **0.33%** CTR, position 28.2, 5413 impressions.
+- School pages with at least 50 impressions: **24**.
+- London school pages: **0.25%** CTR, position 33.3, 15343 impressions.
+- South East school pages: **0.35%** CTR, position 27.6, 6060 impressions.
 - Zero impressions usually means not crawled yet. Town and area hubs are not eviction candidates. A page in positions 1–3 with a weak CTR is a snippet problem, not a removal. Confirm a URL was in the sitemap before 7 Oct 2026 before anyone removes it.
-- Eviction review (not applied): **14** school page(s).
+- Eviction review (not applied): **17** school page(s).
 
 | Page | Area | School type | Impressions | CTR | Position | Why |
 | --- | --- | --- | ---: | ---: | ---: | --- |
-| `/schools/126110/` | West Sussex | All-through | 141 | 0.00% | 12.8 | CTR below the South East school segment; average position outside the top 3; no website evidence |
+| `/schools/126110/` | West Sussex | All-through | 264 | 0.00% | 11.2 | CTR below the South East school segment; average position outside the top 3; no website evidence |
 | `/schools/126170/` | West Sussex | Special | 96 | 0.00% | 60.2 | CTR below the South East school segment; average position outside the top 3; no website evidence |
-| `/schools/152504/` | Croydon | Special | 89 | 0.00% | 46.2 | CTR below the London school segment; average position outside the top 3; no inspection précis |
-| `/schools/126066/` | West Sussex | Secondary | 78 | 0.00% | 31.2 | CTR below the South East school segment; average position outside the top 3; no website evidence |
-| `/schools/102456/` | Hillingdon | Primary | 77 | 0.00% | 51.1 | CTR below the London school segment; average position outside the top 3; no website evidence |
+| `/schools/152504/` | Croydon | Special | 90 | 0.00% | 46.0 | CTR below the London school segment; average position outside the top 3; no inspection précis |
+| `/schools/102456/` | Hillingdon | Primary | 85 | 0.00% | 52.0 | CTR below the London school segment; average position outside the top 3; no website evidence |
+| `/schools/126066/` | West Sussex | Secondary | 80 | 0.00% | 30.8 | CTR below the South East school segment; average position outside the top 3; no website evidence |
 | `/schools/141844/` | Windsor and Maidenhead | Secondary | 75 | 0.00% | 80.2 | CTR below the South East school segment; average position outside the top 3; no website evidence |
-| `/schools/116234/` | Hampshire | All-through | 70 | 0.00% | 53.2 | CTR below the South East school segment; average position outside the top 3; no website evidence |
+| `/schools/116234/` | Hampshire | All-through | 72 | 0.00% | 52.9 | CTR below the South East school segment; average position outside the top 3; no website evidence |
 | `/schools/116327/` | Hampshire | Primary | 63 | 0.00% | 19.6 | CTR below the South East school segment; average position outside the top 3; no website evidence |
 | `/schools/100370/` | Hammersmith and Fulham | All-through | 62 | 0.00% | 46.2 | CTR below the London school segment; average position outside the top 3; no website evidence |
 | `/schools/101168/` | Westminster | All-through | 62 | 0.00% | 74.2 | CTR below the London school segment; average position outside the top 3; no inspection précis |
 | `/schools/135794/` | Ealing | Special | 58 | 0.00% | 75.7 | CTR below the London school segment; average position outside the top 3; no inspection précis |
 | `/schools/149369/` | Southwark | Secondary | 55 | 0.00% | 53.5 | CTR below the London school segment; average position outside the top 3; no website evidence |
-| `/schools/136720/` | Bexley | Secondary | 51 | 0.00% | 14.3 | CTR below the London school segment; average position outside the top 3; no website evidence |
+| `/schools/136720/` | Bexley | Secondary | 54 | 0.00% | 16.8 | CTR below the London school segment; average position outside the top 3; no website evidence |
+| `/schools/142336/` | Westminster | Secondary | 54 | 0.00% | 24.7 | CTR below the London school segment; average position outside the top 3; no inspection précis |
+| `/schools/152757/` | Merton | Secondary | 54 | 0.00% | 15.7 | CTR below the London school segment; average position outside the top 3; no website evidence |
+| `/schools/136800/` | Sutton | Secondary | 50 | 0.00% | 35.0 | CTR below the London school segment; average position outside the top 3; no website evidence |
 | `/schools/147455/` | Merton | All-through | 50 | 0.00% | 48.7 | CTR below the London school segment; average position outside the top 3; no inspection précis |
 
 - Wiltshire SEO: **off** (recommendation **keep-off**). Précis 21.4%.
