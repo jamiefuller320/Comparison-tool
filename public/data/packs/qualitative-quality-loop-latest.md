@@ -1,9 +1,9 @@
-# Qualitative quality loop — 2026-12-08T21:44:02.772980+00:00
+# Qualitative quality loop — 2026-12-10T00:34:24.431188+00:00
 
 - Mode: `skip`
 - Provider: `none`
 - Limit / min-score: `250` / `1.5`
-- Records: `8036`
+- Records: `8039`
 - Suspects before → after: `35` → `35`
 - QA reviewed / changed: `0` / `0`
 - Findings applied: `0`
@@ -24,9 +24,9 @@
 ## Notes
 
 - Rebalanced learned QA phrases: active=900 candidates=2000.
-- Learning fingerprint: {'phraseHash': 'c1cab978c0b2fcec967e', 'phraseCount': 900, 'candidateCount': 2000, 'eventCount': 11843, 'updatedAt': '2026-12-08', 'chromeDenylistCount': 9}
+- Learning fingerprint: {'phraseHash': 'c1cab978c0b2fcec967e', 'phraseCount': 900, 'candidateCount': 2000, 'eventCount': 11845, 'updatedAt': '2026-12-10', 'chromeDenylistCount': 9}
 - Apply decision: learning library unchanged since last apply
 - Corpus sweep decision: phrase fingerprint unchanged
-- Hydrated working sidecar from 8036 published URN shards (prior=0 → 8036).
-- Before: 35 suspects across 8036 records.
+- Hydrated working sidecar from 8039 published URN shards (prior=0 → 8039).
+- Before: 35 suspects across 8039 records.
 - Skipped full apply — learning library unchanged (and within periodic max age). Analyse-only digest.
