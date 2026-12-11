@@ -1,17 +1,19 @@
 {
-  "ranAt": "2026-12-10T02:42:36.458987+00:00",
+  "ranAt": "2026-12-11T05:37:00.953328+00:00",
   "dryRun": false,
-  "seed": 1520870983,
+  "seed": 2365057102,
   "rotatedAnchors": [],
   "activeAnchors": [],
   "requestedSampleSize": 7,
   "sampleSize": 7,
   "maxPages": 3,
   "verdictCounts": {
-    "warn": 7
+    "warn": 5,
+    "fetch_error": 1,
+    "pass": 1
   },
   "failCount": 0,
-  "warnCount": 7,
+  "warnCount": 5,
   "candidatesWritten": 0,
   "autoLearnedCount": 0,
   "gatedCount": 0,
@@ -22,44 +24,14 @@
   "strict": false,
   "schools": [
     {
-      "urn": "145164",
-      "name": "Tram House School",
-      "la": "Wandsworth",
-      "website": "https://www.beyondautismschools.org.uk",
-      "assessedAt": "2026-10-07",
-      "verdict": "warn",
-      "pagesFetched": 2,
-      "offeringsChecked": 9,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "enrichment: swimming",
-            "enrichment: such as swimming",
-            "enrichment: music",
-            "enrichment: where students explored its art",
-            "ethos: respect",
-            "behaviour: Data Protection Officer",
-            "community: Board of Trustees",
-            "community: Chair of Trustees: Angus Johnston"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "100103",
-      "name": "Newhaven Pupil Referral Unit",
-      "la": "Greenwich",
-      "website": "https://www.newhavenschool.co.uk",
-      "assessedAt": "2026-09-28",
+      "urn": "134929",
+      "name": "St John's CofE School",
+      "la": "Harrow",
+      "website": "https://www.stjohns.harrow.sch.uk/",
+      "assessedAt": "2026-10-03",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 35,
+      "offeringsChecked": 20,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -68,81 +40,12 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: abstract art",
-            "curriculum: photography",
-            "curriculum: Institution’s National Museum of African",
-            "enrichment: photography",
-            "enrichment: mathematics",
-            "ethos: Children’s Commissioner for England",
-            "ethos: YOUNG PEOPLE’S ADVICE",
-            "ethos: citizenship",
-            "behaviour: citizenship",
-            "behaviour: mathematics"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "118176",
-      "name": "Binstead Primary School",
-      "la": "Isle of Wight",
-      "website": "https://www.binsteadpri.co.uk",
-      "assessedAt": "2026-09-17",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 41,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: Hungry Caterpillar and Superworm.",
-            "curriculum: Me, Myself and I",
-            "curriculum: Expressive Arts and Design",
-            "send: Staff Summary of Responsibilities"
-          ]
-        },
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "our mission",
-            "our values"
-          ]
-        }
-      ],
-      "notes": [
-        "Merged PDF evidence from 3 document(s)"
-      ]
-    },
-    {
-      "urn": "116337",
-      "name": "Rowledge Church of England Controlled Primary School",
-      "la": "Hampshire",
-      "website": "https://www.rowledgeschool.com/",
-      "assessedAt": "2026-08-23",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 25,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: appreciate the importance of mathematics",
-            "enrichment: cooking etc.)",
-            "enrichment: drama",
-            "enrichment: childcare",
-            "send: NHS Trusts"
+            "curriculum: computing",
+            "curriculum: geography",
+            "enrichment: like art competitions",
+            "ethos: End of School Day Prayer",
+            "ethos: worship",
+            "ethos: faith"
           ]
         },
         {
@@ -155,19 +58,119 @@
           ]
         }
       ],
+      "notes": []
+    },
+    {
+      "urn": "101851",
+      "name": "Bensham Manor School",
+      "la": "Croydon",
+      "website": "https://www.benshammanor.co.uk",
+      "assessedAt": "2026-09-24",
+      "verdict": "fetch_error",
+      "pagesFetched": 0,
+      "offeringsChecked": 38,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "fetch_failed",
+          "severity": "warn",
+          "detail": "Could not fetch live school pages for source comparison"
+        }
+      ],
       "notes": [
-        "Merged PDF evidence from 1 document(s)"
+        "Homepage fetch failed for https://www.benshammanor.co.uk"
       ]
     },
     {
-      "urn": "118973",
-      "name": "Hilden Grange School",
-      "la": "Kent",
-      "website": "https://www.hildengrange.co.uk",
-      "assessedAt": "2026-09-05",
+      "urn": "142314",
+      "name": "Heathside School",
+      "la": "Surrey",
+      "website": "http://www.heathside.surrey.sch.uk",
+      "assessedAt": "2026-09-04",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 34,
+      "offeringsChecked": 23,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: physics 8463",
+            "curriculum: drama",
+            "curriculum: music",
+            "curriculum: mathematics",
+            "curriculum: geography",
+            "enrichment: drama",
+            "enrichment: music",
+            "enrichment: choir",
+            "enrichment: supported by the drama department",
+            "enrichment: mathematics"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "131516",
+      "name": "Burnham Copse Primary School",
+      "la": "Hampshire",
+      "website": "https://www.bcp.hants.sch.uk/",
+      "assessedAt": "2026-08-06",
+      "verdict": "pass",
+      "pagesFetched": 3,
+      "offeringsChecked": 30,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [],
+      "notes": [
+        "Merged PDF evidence from 2 document(s)"
+      ]
+    },
+    {
+      "urn": "113663",
+      "name": "Cheselbourne Village School",
+      "la": "Dorset",
+      "website": "http://www.cheselbourne.dorset.sch.uk/",
+      "assessedAt": "2026-08-25",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 43,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "ethos: Butter and Rainbow Bears",
+            "ethos: Medication and Sun Cream…",
+            "ethos: Permissions",
+            "ethos: Tapestry: Learning Journal…",
+            "send: Call of Duty Grand Theft",
+            "send: Minecraft Roblox Fortnight",
+            "send: Pre-School Admin",
+            "send: Questions",
+            "send: Tapestry",
+            "send: Uniform, Lunches and Milk…"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "123166",
+      "name": "St Nicolas Church of England Primary School, Abingdon",
+      "la": "Oxfordshire",
+      "website": "http://www.stnicolasprimary.co.uk",
+      "assessedAt": "2026-09-12",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 14,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -177,86 +180,62 @@
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
             "curriculum: geography",
-            "enrichment: Senior Recorder Consort"
+            "curriculum: computing",
+            "enrichment: orchestra",
+            "enrichment: choir",
+            "community: School News"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "our ethos"
+          ]
+        }
+      ],
+      "notes": [
+        "Merged PDF evidence from 1 document(s)"
+      ]
+    },
+    {
+      "urn": "114414",
+      "name": "Punnetts Town Community Primary and Nursery School",
+      "la": "East Sussex",
+      "website": "http://www.punnettstown.e-sussex.sch.uk",
+      "assessedAt": "2026-08-27",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 37,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "send: Mindfulness",
+            "send: Pupil Premium Strategy",
+            "send: Jargon and Phrases"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "church of england",
+            "our ethos"
           ]
         }
       ],
       "notes": [
         "Merged PDF evidence from 3 document(s)"
       ]
-    },
-    {
-      "urn": "126060",
-      "name": "St Peter's Catholic Primary School",
-      "la": "West Sussex",
-      "website": "https://www.stpeterseastgrinstead.co.uk/",
-      "assessedAt": "2026-09-13",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 7,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: Early Reading",
-            "curriculum: Supporting Early Reading",
-            "enrichment: music",
-            "enrichment: PE and Sport Premium"
-          ]
-        },
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "catholic"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "131527",
-      "name": "Burnt Oak Primary School",
-      "la": "Medway",
-      "website": "https://www.burntoak.medway.sch.uk/",
-      "assessedAt": "2026-09-12",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 12,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: gymnastics",
-            "curriculum: athletics",
-            "curriculum: swimming",
-            "curriculum: progressive pshe scheme",
-            "curriculum: geography",
-            "enrichment: geography",
-            "enrichment: after school club"
-          ]
-        },
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "inspired to achieve"
-          ]
-        }
-      ],
-      "notes": []
     }
   ],
   "notes": [
