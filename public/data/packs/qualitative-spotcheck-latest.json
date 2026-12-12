@@ -1,19 +1,18 @@
 {
-  "ranAt": "2026-12-11T05:37:00.953328+00:00",
+  "ranAt": "2026-12-12T05:32:25.463353+00:00",
   "dryRun": false,
-  "seed": 2365057102,
+  "seed": 530764555,
   "rotatedAnchors": [],
   "activeAnchors": [],
   "requestedSampleSize": 7,
   "sampleSize": 7,
   "maxPages": 3,
   "verdictCounts": {
-    "warn": 5,
-    "fetch_error": 1,
-    "pass": 1
+    "warn": 6,
+    "fetch_error": 1
   },
   "failCount": 0,
-  "warnCount": 5,
+  "warnCount": 6,
   "candidatesWritten": 0,
   "autoLearnedCount": 0,
   "gatedCount": 0,
@@ -24,14 +23,38 @@
   "strict": false,
   "schools": [
     {
-      "urn": "134929",
-      "name": "St John's CofE School",
-      "la": "Harrow",
-      "website": "https://www.stjohns.harrow.sch.uk/",
+      "urn": "149158",
+      "name": "City Junior School",
+      "la": "Camden",
+      "website": "https://www.cityjuniorschool.org.uk",
+      "assessedAt": "2026-10-01",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 0,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "our values"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "147793",
+      "name": "Ormiston Queensmill Academy",
+      "la": "Hammersmith and Fulham",
+      "website": "https://oqma.co.uk",
       "assessedAt": "2026-10-03",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 20,
+      "offeringsChecked": 27,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -40,159 +63,16 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: computing",
-            "curriculum: geography",
-            "enrichment: like art competitions",
-            "ethos: End of School Day Prayer",
-            "ethos: worship",
-            "ethos: faith"
-          ]
-        },
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "church of england"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "101851",
-      "name": "Bensham Manor School",
-      "la": "Croydon",
-      "website": "https://www.benshammanor.co.uk",
-      "assessedAt": "2026-09-24",
-      "verdict": "fetch_error",
-      "pagesFetched": 0,
-      "offeringsChecked": 38,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "fetch_failed",
-          "severity": "warn",
-          "detail": "Could not fetch live school pages for source comparison"
-        }
-      ],
-      "notes": [
-        "Homepage fetch failed for https://www.benshammanor.co.uk"
-      ]
-    },
-    {
-      "urn": "142314",
-      "name": "Heathside School",
-      "la": "Surrey",
-      "website": "http://www.heathside.surrey.sch.uk",
-      "assessedAt": "2026-09-04",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 23,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: physics 8463",
-            "curriculum: drama",
-            "curriculum: music",
-            "curriculum: mathematics",
-            "curriculum: geography",
-            "enrichment: drama",
-            "enrichment: music",
-            "enrichment: choir",
-            "enrichment: supported by the drama department",
-            "enrichment: mathematics"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "131516",
-      "name": "Burnham Copse Primary School",
-      "la": "Hampshire",
-      "website": "https://www.bcp.hants.sch.uk/",
-      "assessedAt": "2026-08-06",
-      "verdict": "pass",
-      "pagesFetched": 3,
-      "offeringsChecked": 30,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [],
-      "notes": [
-        "Merged PDF evidence from 2 document(s)"
-      ]
-    },
-    {
-      "urn": "113663",
-      "name": "Cheselbourne Village School",
-      "la": "Dorset",
-      "website": "http://www.cheselbourne.dorset.sch.uk/",
-      "assessedAt": "2026-08-25",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 43,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "ethos: Butter and Rainbow Bears",
-            "ethos: Medication and Sun Cream…",
-            "ethos: Permissions",
-            "ethos: Tapestry: Learning Journal…",
-            "send: Call of Duty Grand Theft",
-            "send: Minecraft Roblox Fortnight",
-            "send: Pre-School Admin",
-            "send: Questions",
-            "send: Tapestry",
-            "send: Uniform, Lunches and Milk…"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "123166",
-      "name": "St Nicolas Church of England Primary School, Abingdon",
-      "la": "Oxfordshire",
-      "website": "http://www.stnicolasprimary.co.uk",
-      "assessedAt": "2026-09-12",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 14,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: geography",
-            "curriculum: computing",
-            "enrichment: orchestra",
-            "enrichment: choir",
-            "community: School News"
-          ]
-        },
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "our ethos"
+            "ethos: british values",
+            "ethos: ethos",
+            "ethos: smsc",
+            "send: Attendance Lead Neeta Singh Neeta.singh@oqma.co.uk",
+            "send: Emily Bennet",
+            "send: Jorge Hernando",
+            "send: Lucy Capon",
+            "send: Neeta Singh",
+            "send: Reece Morgan",
+            "send: Robert Armstrong"
           ]
         }
       ],
@@ -201,14 +81,14 @@
       ]
     },
     {
-      "urn": "114414",
-      "name": "Punnetts Town Community Primary and Nursery School",
-      "la": "East Sussex",
-      "website": "http://www.punnettstown.e-sussex.sch.uk",
-      "assessedAt": "2026-08-27",
+      "urn": "126016",
+      "name": "West Park CofE Primary (Controlled) School",
+      "la": "West Sussex",
+      "website": "http://www.westpark.w-sussex.sch.uk/",
+      "assessedAt": "2026-09-19",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 37,
+      "offeringsChecked": 33,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -217,9 +97,11 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "send: Mindfulness",
-            "send: Pupil Premium Strategy",
-            "send: Jargon and Phrases"
+            "enrichment: gymnastics",
+            "enrichment: dance",
+            "enrichment: sequences in gymnastics",
+            "send: Absence and Attendance",
+            "community: Universal Hot Meals"
           ]
         },
         {
@@ -228,14 +110,144 @@
           "area": "ethos",
           "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
           "excerpts": [
-            "church of england",
-            "our ethos"
+            "our vision"
           ]
         }
       ],
       "notes": [
         "Merged PDF evidence from 3 document(s)"
       ]
+    },
+    {
+      "urn": "148112",
+      "name": "Sandwell Learning Centre",
+      "la": "Oxfordshire",
+      "website": "https://www.witherslackgroup.co.uk/our-locations/integrated-therapeutic-provision-learning-centre/sandwell-learning-centre/",
+      "assessedAt": "2026-09-09",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 34,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: citizenship",
+            "curriculum: APPENDICES",
+            "curriculum: ASSOCIATED FORMS",
+            "curriculum: IMPLEMENTATION",
+            "curriculum: REFERENCES",
+            "enrichment: food technology",
+            "enrichment: computing",
+            "enrichment: geography",
+            "enrichment: music",
+            "behaviour: APPENDICES"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "123039",
+      "name": "South Stoke Primary School",
+      "la": "Oxfordshire",
+      "website": "https://www.southstokeschool.org",
+      "assessedAt": "2026-09-09",
+      "verdict": "fetch_error",
+      "pagesFetched": 0,
+      "offeringsChecked": 30,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "fetch_failed",
+          "severity": "warn",
+          "detail": "Could not fetch live school pages for source comparison"
+        },
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: Early Reading & Phonics",
+            "enrichment: geography",
+            "enrichment: after school club",
+            "enrichment: after-school club"
+          ]
+        }
+      ],
+      "notes": [
+        "Homepage fetch failed for https://www.southstokeschool.org",
+        "Merged PDF evidence from 3 document(s)"
+      ]
+    },
+    {
+      "urn": "150216",
+      "name": "Milton-on-Stour Church of England Primary School",
+      "la": "Dorset",
+      "website": "http://www.milton.dorset.sch.uk",
+      "assessedAt": "2026-08-26",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 13,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: geography",
+            "enrichment: music",
+            "send: Autism Society UK",
+            "send: Dorset County Council and SEND",
+            "send: SEND Code of Practice"
+          ]
+        }
+      ],
+      "notes": [
+        "Signal page fetch failed: https://www.milton.dorset.sch.uk/remote-learning"
+      ]
+    },
+    {
+      "urn": "115868",
+      "name": "Burghclere Primary School",
+      "la": "Hampshire",
+      "website": "https://www.burghclere.hants.sch.uk/",
+      "assessedAt": "2026-10-17",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 26,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "enrichment: dance",
+            "enrichment: drama",
+            "ethos: vision",
+            "ethos: inclusive",
+            "ethos: resilience"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "our ethos"
+          ]
+        }
+      ],
+      "notes": []
     }
   ],
   "notes": [
