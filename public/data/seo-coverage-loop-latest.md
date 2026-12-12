@@ -1,6 +1,6 @@
 # SEO coverage loop
 
-- Generated: `2026-12-04T15:42:50Z`
+- Generated: `2026-12-12T00:14:27Z`
 - Dry run: **False**
 - Added areas: **0** (none — budget full or no ready candidates)
 
@@ -36,7 +36,7 @@
 | Tower Hamlets | 109 | 1 | 97.2 | 87.2 |
 | Waltham Forest | 83 | 1 | 100.0 | 96.4 |
 | Newham | 107 | 1 | 98.1 | 92.5 |
-| Lewisham | 95 | 2 | 97.9 | 61.1 |
+| Lewisham | 95 | 2 | 97.9 | 92.6 |
 | Enfield | 107 | 2 | 99.1 | 95.3 |
 | Brent | 102 | 2 | 96.1 | 89.2 |
 | Ealing | 112 | 4 | 99.1 | 88.4 |
@@ -56,7 +56,7 @@
 | Hillingdon | 106 | 5 | 95.3 | 92.5 |
 | Croydon | 153 | 5 | 94.8 | 88.2 |
 | Haringey | 92 | 1 | 96.7 | 89.1 |
-| Merton | 72 | 3 | 90.3 | 75.0 |
+| Merton | 72 | 3 | 95.8 | 88.9 |
 | Hammersmith and Fulham | 77 | 1 | 94.8 | 75.3 |
 | Kingston upon Thames | 63 | 3 | 95.2 | 92.1 |
 | Wandsworth | 111 | 1 | 97.3 | 88.3 |
@@ -70,21 +70,21 @@
 
 ## AEO / GEO readiness
 
-- llms.txt: `/llms.txt` (generated 2026-12-02T02:37:38.204Z)
+- llms.txt: `/llms.txt` (generated 2026-12-08T18:33:27.684Z)
 - School pages with Ofsted Q&A: **71%**
-- School pages with inspection précis: **89%**
+- School pages with inspection précis: **90%**
 - School pages with website evidence (quality-gated): **25%**
 
 ## Candidate packs (not yet in coverage)
 
 | Area | Schools | Towns ≥min | Signal % | Precis % |
 | --- | ---: | ---: | ---: | ---: |
-| Kent | 692 | 24 | 98.1 | 95.5 |
+| Kent | 692 | 24 | 98.3 | 95.5 |
 | Wiltshire | 262 | 11 | 97.3 | 21.4 |
 | West Berkshire | 99 | 4 | 97.0 | 96.0 |
 | Oxfordshire | 359 | 13 | 96.9 | 93.0 |
+| Surrey | 506 | 23 | 96.6 | 93.3 |
 | Wokingham | 84 | 2 | 96.4 | 92.9 |
-| Surrey | 506 | 23 | 96.4 | 93.3 |
 | Reading | 71 | 1 | 95.8 | 93.0 |
 | East Sussex | 216 | 9 | 95.4 | 89.8 |
 | Brighton and Hove | 74 | 2 | 94.6 | 90.5 |
@@ -92,6 +92,7 @@
 | Milton Keynes | 124 | 2 | 94.4 | 91.1 |
 | Gloucestershire | 329 | 9 | 92.7 | 0.0 |
 | Somerset | 301 | 13 | 92.0 | 0.0 |
+
 
 <!-- search-console:start -->
 ## Search Console
