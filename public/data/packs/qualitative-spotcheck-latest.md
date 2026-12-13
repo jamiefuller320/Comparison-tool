@@ -1,8 +1,8 @@
-# Qualitative source spot-check — 2026-12-12T05:32:25.463353+00:00
+# Qualitative source spot-check — 2026-12-13T04:07:39.851901+00:00
 
 - Mode: `spotcheck`
 - Sample size: `7` (requested `7`)
-- Seed: `530764555`
+- Seed: `1762852271`
 - Max pages / school: `3`
 - Verdicts: pass `0` · warn `6` · fail `0` · fetch_error `1` · skip `0`
 - Automated fail bar: chrome / PDF junk in offerings, or overclaim with chrome-heavy cells
@@ -12,23 +12,22 @@
 
 ## Schools
 
-- **City Junior School** (`149158`, Camden) — `warn`
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our values
-- **Ormiston Queensmill Academy** (`147793`, Hammersmith and Fulham) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — ethos: british values, ethos: ethos, ethos: smsc, send: Attendance Lead Neeta Singh Neeta.singh@oqma.co.uk
-- **West Park CofE Primary (Controlled) School** (`126016`, West Sussex) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: gymnastics, enrichment: dance, enrichment: sequences in gymnastics, send: Absence and Attendance
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our vision
-- **Sandwell Learning Centre** (`148112`, Oxfordshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: citizenship, curriculum: APPENDICES, curriculum: ASSOCIATED FORMS, curriculum: IMPLEMENTATION
-- **South Stoke Primary School** (`123039`, Oxfordshire) — `fetch_error`
+- **Goodrich Community Primary School** (`100790`, Southwark) — `fetch_error`
   - `warn` `fetch_failed`: Could not fetch live school pages for source comparison
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Early Reading & Phonics, enrichment: geography, enrichment: after school club, enrichment: after-school club
-- **Milton-on-Stour Church of England Primary School** (`150216`, Dorset) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: geography, enrichment: music, send: Autism Society UK, send: Dorset County Council and SEND
-- **Burghclere Primary School** (`115868`, Hampshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: dance, enrichment: drama, ethos: vision, ethos: inclusive
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our ethos
+- **St Paul With St Luke CofE Primary Federation** (`100958`, Tower Hamlets) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: choir, enrichment: Flat, Scale. Degree., enrichment: Tenor and Bass., enrichment: breakfast club
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — church of england, our mission, our values, our vision
+- **Thames Valley School** (`139728`, Reading) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — behaviour: Sarah Milne
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our vision
+- **King's School, Rochester** (`118948`, Medway) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: mathematics, curriculum: (particularly mathematics, curriculum: chemistry, enrichment: football
+- **St Nicholas' Church of England Infants' School and Nursery Class, Wallingford** (`145650`, Oxfordshire) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Research, enrichment: after-school club, enrichment: music, enrichment: P.E. & Sport Premium
+- **St Peter and St Paul Church Primary School** (`125165`, Surrey) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Curriculum Map, curriculum: Non-Fiction, curriculum: Reading Activities, curriculum: Traditional Tales
+- **Chawton Church of England Primary School** (`116281`, Hampshire) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: music, enrichment: PE and Sport Premium, ethos: ethos, ethos: Late? Absent? Sickness?
 
 ## Notes
 
