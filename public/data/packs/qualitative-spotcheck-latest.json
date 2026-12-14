@@ -1,18 +1,18 @@
 {
-  "ranAt": "2026-12-13T04:07:39.851901+00:00",
+  "ranAt": "2026-12-14T03:33:17.699172+00:00",
   "dryRun": false,
-  "seed": 1762852271,
+  "seed": 1225442877,
   "rotatedAnchors": [],
   "activeAnchors": [],
   "requestedSampleSize": 7,
   "sampleSize": 7,
   "maxPages": 3,
   "verdictCounts": {
-    "fetch_error": 1,
-    "warn": 6
+    "pass": 2,
+    "warn": 5
   },
   "failCount": 0,
-  "warnCount": 6,
+  "warnCount": 5,
   "candidatesWritten": 0,
   "autoLearnedCount": 0,
   "gatedCount": 0,
@@ -23,36 +23,30 @@
   "strict": false,
   "schools": [
     {
-      "urn": "100790",
-      "name": "Goodrich Community Primary School",
-      "la": "Southwark",
-      "website": "https://www.goodrich.org.uk/",
-      "assessedAt": "2026-09-26",
-      "verdict": "fetch_error",
-      "pagesFetched": 0,
-      "offeringsChecked": 0,
+      "urn": "142560",
+      "name": "St Gregory's Catholic Science College",
+      "la": "Brent",
+      "website": "https://www.stgregorys.harrow.sch.uk",
+      "assessedAt": "2026-10-08",
+      "verdict": "pass",
+      "pagesFetched": 3,
+      "offeringsChecked": 50,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "fetch_failed",
-          "severity": "warn",
-          "detail": "Could not fetch live school pages for source comparison"
-        }
-      ],
+      "flags": [],
       "notes": [
-        "Homepage fetch failed for https://www.goodrich.org.uk/"
+        "Merged PDF evidence from 1 document(s)"
       ]
     },
     {
-      "urn": "100958",
-      "name": "St Paul With St Luke CofE Primary Federation",
-      "la": "Tower Hamlets",
-      "website": "https://www.spsl.towerhamlets.sch.uk/",
-      "assessedAt": "2026-09-25",
+      "urn": "134274",
+      "name": "New River College Medical",
+      "la": "Islington",
+      "website": "https://www.newrivercollege.co.uk/nrc-medical/welcome-medical",
+      "assessedAt": "2026-10-05",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 20,
+      "offeringsChecked": 31,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -61,22 +55,76 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "enrichment: choir",
-            "enrichment: Flat, Scale. Degree.",
-            "enrichment: Tenor and Bass.",
-            "enrichment: breakfast club"
+            "enrichment: swimming",
+            "enrichment: music",
+            "enrichment: music therapy",
+            "ethos: PE and Sport Premium",
+            "ethos: Safer Schools Policing.",
+            "ethos: Speech and Language Therapy Service",
+            "ethos: mission",
+            "send: mission"
           ]
-        },
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "109763",
+      "name": "Lea Nursery School",
+      "la": "Slough",
+      "website": "https://www.lea-nursery.slough.sch.uk",
+      "assessedAt": "2026-09-16",
+      "verdict": "pass",
+      "pagesFetched": 3,
+      "offeringsChecked": 0,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [],
+      "notes": []
+    },
+    {
+      "urn": "114656",
+      "name": "Buckswood School",
+      "la": "East Sussex",
+      "website": "http://www.buckswood.co.uk/",
+      "assessedAt": "2026-08-25",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 61,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "enrichment: breakfast club",
+            "send: Passport Copy"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "110215",
+      "name": "Cheddington Combined School",
+      "la": "Buckinghamshire",
+      "website": "https://www.cheddingtonschool.org",
+      "assessedAt": "2026-09-05",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 16,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
         {
           "code": "possible_underclaim",
           "severity": "warn",
           "area": "ethos",
           "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
           "excerpts": [
-            "church of england",
-            "our mission",
-            "our values",
-            "our vision"
+            "our values"
           ]
         }
       ],
@@ -85,14 +133,14 @@
       ]
     },
     {
-      "urn": "139728",
-      "name": "Thames Valley School",
-      "la": "Reading",
-      "website": "https://www.thamesvalleyschool.org.uk",
-      "assessedAt": "2026-09-15",
+      "urn": "125404",
+      "name": "St Johns Beaumont",
+      "la": "Surrey",
+      "website": "http://www.sjbwindsor.uk",
+      "assessedAt": "2026-09-08",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 10,
+      "offeringsChecked": 17,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -101,7 +149,7 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "behaviour: Sarah Milne"
+            "enrichment: coding"
           ]
         },
         {
@@ -110,21 +158,24 @@
           "area": "ethos",
           "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
           "excerpts": [
-            "our vision"
+            "catholic",
+            "our values"
           ]
         }
       ],
-      "notes": []
+      "notes": [
+        "Merged PDF evidence from 2 document(s)"
+      ]
     },
     {
-      "urn": "118948",
-      "name": "King's School, Rochester",
-      "la": "Medway",
-      "website": "https://www.kings-rochester.co.uk",
-      "assessedAt": "2026-09-12",
+      "urn": "135814",
+      "name": "Ingfield Manor School",
+      "la": "West Sussex",
+      "website": "https://www.ingfieldmanorschool.co.uk",
+      "assessedAt": "2026-09-08",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 14,
+      "offeringsChecked": 31,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -133,105 +184,14 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: mathematics",
-            "curriculum: (particularly mathematics",
-            "curriculum: chemistry",
-            "enrichment: football",
-            "enrichment: netball",
-            "enrichment: cricket",
-            "enrichment: from netball",
-            "send: music"
+            "curriculum: coding",
+            "curriculum: computing"
           ]
         }
       ],
-      "notes": []
-    },
-    {
-      "urn": "145650",
-      "name": "St Nicholas' Church of England Infants' School and Nursery Class, Wallingford",
-      "la": "Oxfordshire",
-      "website": "http://www.st-nicholas.co.uk",
-      "assessedAt": "2026-09-12",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 15,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: Research",
-            "enrichment: after-school club",
-            "enrichment: music",
-            "enrichment: P.E. & Sport Premium",
-            "enrichment: breakfast club",
-            "enrichment: after school club",
-            "enrichment: register breakfast club terms",
-            "send: SEND Policy Overview",
-            "send: SENDIASS"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "125165",
-      "name": "St Peter and St Paul Church Primary School",
-      "la": "Surrey",
-      "website": "https://www.stpeter-stpaul.surrey.sch.uk/",
-      "assessedAt": "2026-09-10",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 4,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: Curriculum Map",
-            "curriculum: Non-Fiction",
-            "curriculum: Reading Activities",
-            "curriculum: Traditional Tales"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "116281",
-      "name": "Chawton Church of England Primary School",
-      "la": "Hampshire",
-      "website": "http://www.chawton.hants.sch.uk",
-      "assessedAt": "2026-10-23",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 19,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "enrichment: music",
-            "enrichment: PE and Sport Premium",
-            "ethos: ethos",
-            "ethos: Late? Absent? Sickness?",
-            "ethos: christian",
-            "ethos: worship",
-            "ethos: respect",
-            "ethos: collaboration"
-          ]
-        }
-      ],
-      "notes": []
+      "notes": [
+        "Merged PDF evidence from 3 document(s)"
+      ]
     }
   ],
   "notes": [
