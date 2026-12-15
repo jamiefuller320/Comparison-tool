@@ -1,4 +1,4 @@
-# Qualitative quality loop — 2026-12-14T01:33:39.643681+00:00
+# Qualitative quality loop — 2026-12-15T07:18:10.939775+00:00
 
 - Mode: `skip`
 - Provider: `none`
@@ -24,7 +24,7 @@
 ## Notes
 
 - Rebalanced learned QA phrases: active=900 candidates=2000.
-- Learning fingerprint: {'phraseHash': 'c1cab978c0b2fcec967e', 'phraseCount': 900, 'candidateCount': 2000, 'eventCount': 11860, 'updatedAt': '2026-12-14', 'chromeDenylistCount': 9}
+- Learning fingerprint: {'phraseHash': 'c1cab978c0b2fcec967e', 'phraseCount': 900, 'candidateCount': 2000, 'eventCount': 11860, 'updatedAt': '2026-12-15', 'chromeDenylistCount': 9}
 - Apply decision: learning library unchanged since last apply
 - Corpus sweep decision: phrase fingerprint unchanged
 - Hydrated working sidecar from 8040 published URN shards (prior=0 → 8040).
