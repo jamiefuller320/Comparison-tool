@@ -1,4 +1,4 @@
-# Pack quality loop — 2026-12-09T20:09:07Z
+# Pack quality loop — 2026-12-15T01:02:25Z
 
 - Mode: `polish`
 - Max packs: 6
@@ -13,23 +13,23 @@
 
 | LA | Tier | Missing | Stall | Before indie% | After indie% | Before ISI | After ISI |
 |---|---|---:|---:|---:|---:|---|---|
-| Merton | sitemap | 9 | 0 | 50.0 | 50.0 | 10/16 | 10/16 |
-| Lewisham | sitemap | 7 | 1 | 37.5 | 37.5 | 4/8 | 4/8 |
-| Croydon | sitemap | 18 | 2 | 40.0 | 40.0 | 12/25 | 12/25 |
-| Hounslow | sitemap | 12 | 2 | 25.0 | 25.0 | 4/12 | 4/12 |
-| Newham | sitemap | 8 | 2 | 0.0 | 0.0 | 2/7 | 2/7 |
-| Barking and Dagenham | sitemap | 7 | 1 | 0.0 | 0.0 | 0/5 | 0/5 |
+| Wandsworth | sitemap | 13 | 0 | 58.1 | 61.3 | 21/31 | 21/31 |
+| Barking and Dagenham | sitemap | 7 | 2 | 0.0 | 0.0 | 0/5 | 0/5 |
+| Bromley | sitemap | 7 | 1 | 62.5 | 62.5 | 11/16 | 11/16 |
+| Kingston upon Thames | sitemap | 5 | 2 | 54.5 | 54.5 | 8/11 | 8/11 |
+| Westminster | sitemap | 14 | 2 | 59.4 | 59.4 | 28/32 | 28/32 |
+| Medway | sitemap | 10 | 0 | 85.7 | 85.7 | 4/7 | 4/7 |
 
 ## Top interest signals
 
-- `gloucestershire`: score 2.463 (boost 9.9%)
-- `somerset`: score 2.459 (boost 9.8%)
-- `wiltshire`: score 1.765 (boost 7.1%)
-- `barking-and-dagenham`: score 0.308 (boost 1.2%)
-- `barnet`: score 0.308 (boost 1.2%)
-- `bexley`: score 0.308 (boost 1.2%)
-- `brent`: score 0.308 (boost 1.2%)
-- `bromley`: score 0.308 (boost 1.2%)
+- `gloucestershire`: score 2.273 (boost 9.1%)
+- `somerset`: score 2.27 (boost 9.1%)
+- `wiltshire`: score 1.629 (boost 6.5%)
+- `hillingdon`: score 0.285 (boost 1.1%)
+- `hounslow`: score 0.285 (boost 1.1%)
+- `islington`: score 0.285 (boost 1.1%)
+- `kensington-and-chelsea`: score 0.285 (boost 1.1%)
+- `kingston-upon-thames`: score 0.285 (boost 1.1%)
 
 ## Weakest packs (after)
 
@@ -41,11 +41,10 @@
 
 ## No précis/ISI movement
 
-- Lewisham
-- Croydon
-- Hounslow
-- Newham
 - Barking and Dagenham
+- Bromley
+- Kingston upon Thames
+- Westminster
 
 ## Rotated (no movement for 2 runs)
 
@@ -57,25 +56,26 @@
 
 ## Consecutive runs with no movement
 
+- `barking-and-dagenham`: 2
 - `croydon`: 2
 - `greenwich`: 2
 - `hackney`: 2
 - `harrow`: 2
 - `hounslow`: 2
+- `kingston-upon-thames`: 2
 - `newham`: 2
 - `richmond-upon-thames`: 2
 - `tower-hamlets`: 2
 - `west-sussex`: 2
-- `barking-and-dagenham`: 1
+- `westminster`: 2
 - `bexley`: 1
+- `bromley`: 1
 - `camden`: 1
 - `haringey`: 1
 - `havering`: 1
 - `hillingdon`: 1
 - `islington`: 1
-- `kingston-upon-thames`: 1
 - `lambeth`: 1
 - `lewisham`: 1
 - `redbridge`: 1
 - `waltham-forest`: 1
-- `westminster`: 1
