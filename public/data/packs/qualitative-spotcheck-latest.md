@@ -1,10 +1,10 @@
-# Qualitative source spot-check — 2026-12-14T03:33:17.699172+00:00
+# Qualitative source spot-check — 2026-12-15T09:49:40.179477+00:00
 
 - Mode: `spotcheck`
 - Sample size: `7` (requested `7`)
-- Seed: `1225442877`
+- Seed: `3978048789`
 - Max pages / school: `3`
-- Verdicts: pass `2` · warn `5` · fail `0` · fetch_error `0` · skip `0`
+- Verdicts: pass `1` · warn `6` · fail `0` · fetch_error `0` · skip `0`
 - Automated fail bar: chrome / PDF junk in offerings, or overclaim with chrome-heavy cells
 - Learning candidates written: `0` (auto `0` · gated `0`)
 - Auto-learned into learned store: `False`
@@ -12,19 +12,21 @@
 
 ## Schools
 
-- **St Gregory's Catholic Science College** (`142560`, Brent) — `pass`
-- **New River College Medical** (`134274`, Islington) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: swimming, enrichment: music, enrichment: music therapy, ethos: PE and Sport Premium
-- **Lea Nursery School** (`109763`, Slough) — `pass`
-- **Buckswood School** (`114656`, East Sussex) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: breakfast club, send: Passport Copy
-- **Cheddington Combined School** (`110215`, Buckinghamshire) — `warn`
+- **Charville Academy** (`139609`, Hillingdon) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: breakfast club, enrichment: after school club, enrichment: football, enrichment: football for girls
   - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our values
-- **St Johns Beaumont** (`125404`, Surrey) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: coding
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — catholic, our values
-- **Ingfield Manor School** (`135814`, West Sussex) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: coding, curriculum: computing
+- **Belleville Wix Academy** (`144621`, Wandsworth) — `pass`
+- **Kingsgate School** (`146774`, Hampshire) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: drama, curriculum: photography, curriculum: Matter Chemical Changes Plants &, enrichment: basketball
+- **The Piggott School** (`136891`, Wokingham) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: music, curriculum: Community, curriculum: food technology, curriculum: mathematics
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our vision
+- **Christchurch Infant School** (`150991`, Bournemouth, Christchurch and Poole) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — send: mathematics, send: Attention Autism, send: Educational Psychology, send: Identifying and Assessing SEND
+- **Buriton Primary School** (`115869`, Hampshire) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — behaviour: Angry_Choice_Cards.pdf PDF File, behaviour: Your_Sensory_Self_Care_Toolkit.pdf PDF File
+- **Medina House School** (`118228`, Isle of Wight) — `warn`
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — rights respecting
 
 ## Notes
 
