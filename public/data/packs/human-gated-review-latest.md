@@ -1,8 +1,8 @@
-# Human-gated review digest — 2026-12-08T03:22:28+00:00
+# Human-gated review digest — 2026-12-15T11:11:39+00:00
 
 - Mode: `collate`
-- Open items: **30** (queue total `57` · done `12` · ignored `15`)
-- New / refreshed this run: `4`
+- Open items: **33** (queue total `60` · done `12` · ignored `15`)
+- New / refreshed this run: `3`
 - Auto-closed (already learned): `0`
 - Ethos rows closed (already in the published cell): `0`
 
@@ -19,7 +19,7 @@
 
 ## Open by kind
 
-- `ethos_underclaim`: 20
+- `ethos_underclaim`: 23
 - `unsupported_offerings`: 10
 
 ## Items
@@ -164,6 +164,27 @@
   - review:
     - `npm run enrich:qualitative -- --urn 102106`
     - `npm run review:human-gated -- --mark-done bb12f7dddf6c7020`
+- **ethos_underclaim** `17790eb06f17004e` Charville Academy (URN `139609`)
+  - area `ethos`; flag `possible_underclaim`; source `qualitative-spotcheck-latest`
+  - Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells
+  - excerpts: our values
+  - review:
+    - `npm run enrich:qualitative -- --urn 139609`
+    - `npm run review:human-gated -- --mark-done 17790eb06f17004e`
+- **ethos_underclaim** `216c05da0cb450c3` Medina House School (URN `118228`)
+  - area `ethos`; flag `possible_underclaim`; source `qualitative-spotcheck-latest`
+  - Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells
+  - excerpts: rights respecting
+  - review:
+    - `npm run enrich:qualitative -- --urn 118228`
+    - `npm run review:human-gated -- --mark-done 216c05da0cb450c3`
+- **ethos_underclaim** `9056350d2c31fcc8` The Piggott School (URN `136891`)
+  - area `ethos`; flag `possible_underclaim`; source `qualitative-spotcheck-latest`
+  - Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells
+  - excerpts: our vision
+  - review:
+    - `npm run enrich:qualitative -- --urn 136891`
+    - `npm run review:human-gated -- --mark-done 9056350d2c31fcc8`
 - **unsupported_offerings** `45b485a1d8d12e8d` Platanos College (URN `136450`)
   - flag `unsupported_offerings`; source `qualitative-spotcheck-latest`
   - Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)
