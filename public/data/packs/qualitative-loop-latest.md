@@ -1,6 +1,6 @@
 # Qualitative capture loop
 
-- Ran at: `2026-12-15T03:25:19.955684+00:00`
+- Ran at: `2026-12-16T02:56:46.385108+00:00`
 - Ingest policy / phase: `auto` / `maintenance`
 - Scope: `parallel`
 - LA: `Hampshire, Lambeth, Tower Hamlets`
