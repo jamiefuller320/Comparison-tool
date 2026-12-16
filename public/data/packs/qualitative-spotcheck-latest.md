@@ -1,10 +1,10 @@
-# Qualitative source spot-check — 2026-12-16T05:46:50.048069+00:00
+# Qualitative source spot-check — 2026-12-16T20:55:59.864736+00:00
 
 - Mode: `spotcheck`
 - Sample size: `7` (requested `7`)
 - Seed: `3207571656`
 - Max pages / school: `3`
-- Verdicts: pass `0` · warn `6` · fail `0` · fetch_error `1` · skip `0`
+- Verdicts: pass `0` · warn `7` · fail `0` · fetch_error `0` · skip `0`
 - Automated fail bar: chrome / PDF junk in offerings, or overclaim with chrome-heavy cells
 - Learning candidates written: `0` (auto `0` · gated `0`)
 - Auto-learned into learned store: `False`
@@ -26,8 +26,9 @@
   - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Homework Charter, curriculum: Parents' Area, enrichment: music, enrichment: Extracurricular
 - **Worth Primary School** (`148370`, Kent) — `warn`
   - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: homework club, send: Mainstream Core Standards, send: Needs and Disability, send: Autism, Communication Disorders
-- **St Mary's CofE (Aided) Primary School** (`126029`, West Sussex) — `fetch_error`
-  - `warn` `fetch_failed`: Could not fetch live school pages for source comparison
+- **St Mary's CofE (Aided) Primary School** (`126029`, West Sussex) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: swimming, curriculum: Declarations, curriculum: Reporting primary PE and sport premium
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — church of england
 
 ## Notes
 

@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-16T05:46:50.048069+00:00",
+  "ranAt": "2026-12-16T20:55:59.864736+00:00",
   "dryRun": false,
   "seed": 3207571656,
   "rotatedAnchors": [],
@@ -8,11 +8,10 @@
   "sampleSize": 7,
   "maxPages": 3,
   "verdictCounts": {
-    "warn": 6,
-    "fetch_error": 1
+    "warn": 7
   },
   "failCount": 0,
-  "warnCount": 6,
+  "warnCount": 7,
   "candidatesWritten": 0,
   "autoLearnedCount": 0,
   "gatedCount": 0,
@@ -223,20 +222,34 @@
       "la": "West Sussex",
       "website": "https://www.stmarysschoolhorsham.co.uk/",
       "assessedAt": "2026-09-13",
-      "verdict": "fetch_error",
-      "pagesFetched": 0,
+      "verdict": "warn",
+      "pagesFetched": 3,
       "offeringsChecked": 10,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
         {
-          "code": "fetch_failed",
+          "code": "unsupported_offerings",
           "severity": "warn",
-          "detail": "Could not fetch live school pages for source comparison"
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: swimming",
+            "curriculum: Declarations",
+            "curriculum: Reporting primary PE and sport premium"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "church of england"
+          ]
         }
       ],
       "notes": [
-        "Homepage fetch failed for https://www.stmarysschoolhorsham.co.uk/"
+        "Merged PDF evidence from 1 document(s)"
       ]
     }
   ],
