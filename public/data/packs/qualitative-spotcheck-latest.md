@@ -1,10 +1,10 @@
-# Qualitative source spot-check — 2026-12-15T09:49:40.179477+00:00
+# Qualitative source spot-check — 2026-12-16T05:46:50.048069+00:00
 
 - Mode: `spotcheck`
 - Sample size: `7` (requested `7`)
-- Seed: `3978048789`
+- Seed: `3207571656`
 - Max pages / school: `3`
-- Verdicts: pass `1` · warn `6` · fail `0` · fetch_error `0` · skip `0`
+- Verdicts: pass `0` · warn `6` · fail `0` · fetch_error `1` · skip `0`
 - Automated fail bar: chrome / PDF junk in offerings, or overclaim with chrome-heavy cells
 - Learning candidates written: `0` (auto `0` · gated `0`)
 - Auto-learned into learned store: `False`
@@ -12,21 +12,22 @@
 
 ## Schools
 
-- **Charville Academy** (`139609`, Hillingdon) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: breakfast club, enrichment: after school club, enrichment: football, enrichment: football for girls
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our values
-- **Belleville Wix Academy** (`144621`, Wandsworth) — `pass`
-- **Kingsgate School** (`146774`, Hampshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: drama, curriculum: photography, curriculum: Matter Chemical Changes Plants &, enrichment: basketball
-- **The Piggott School** (`136891`, Wokingham) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: music, curriculum: Community, curriculum: food technology, curriculum: mathematics
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our vision
-- **Christchurch Infant School** (`150991`, Bournemouth, Christchurch and Poole) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — send: mathematics, send: Attention Autism, send: Educational Psychology, send: Identifying and Assessing SEND
-- **Buriton Primary School** (`115869`, Hampshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — behaviour: Angry_Choice_Cards.pdf PDF File, behaviour: Your_Sensory_Self_Care_Toolkit.pdf PDF File
-- **Medina House School** (`118228`, Isle of Wight) — `warn`
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — rights respecting
+- **Harrow High School** (`137177`, Harrow) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — ethos: School Governors, behaviour: Calm Harm, behaviour: NHS111 Online
+- **Jamiatul Ummah School** (`131388`, Tower Hamlets) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Sex, Sexuality and
+- **St Georges CofE (Aided) Primary School** (`142372`, Kent) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: breakfast club, enrichment: football, enrichment: swale football finals
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — church of england
+- **Holy Trinity CofE Secondary School, Crawley** (`126098`, West Sussex) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: tennis, curriculum: Abstraction, curriculum: Algorithms, curriculum: Decomposition
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — church of england, our ethos, our mission, our vision
+- **Weald of Kent Grammar School** (`136455`, Kent) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Homework Charter, curriculum: Parents' Area, enrichment: music, enrichment: Extracurricular
+- **Worth Primary School** (`148370`, Kent) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: homework club, send: Mainstream Core Standards, send: Needs and Disability, send: Autism, Communication Disorders
+- **St Mary's CofE (Aided) Primary School** (`126029`, West Sussex) — `fetch_error`
+  - `warn` `fetch_failed`: Could not fetch live school pages for source comparison
 
 ## Notes
 
