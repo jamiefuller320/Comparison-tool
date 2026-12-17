@@ -1,17 +1,19 @@
 {
-  "ranAt": "2026-12-16T20:55:59.864736+00:00",
+  "ranAt": "2026-12-17T17:49:15.852994+00:00",
   "dryRun": false,
-  "seed": 3207571656,
+  "seed": 877159782,
   "rotatedAnchors": [],
   "activeAnchors": [],
   "requestedSampleSize": 7,
   "sampleSize": 7,
   "maxPages": 3,
   "verdictCounts": {
-    "warn": 7
+    "warn": 5,
+    "pass": 1,
+    "fetch_error": 1
   },
   "failCount": 0,
-  "warnCount": 7,
+  "warnCount": 5,
   "candidatesWritten": 0,
   "autoLearnedCount": 0,
   "gatedCount": 0,
@@ -22,14 +24,14 @@
   "strict": false,
   "schools": [
     {
-      "urn": "137177",
-      "name": "Harrow High School",
-      "la": "Harrow",
-      "website": "http://www.harrowhigh.com",
-      "assessedAt": "2026-10-03",
+      "urn": "136228",
+      "name": "TLC The Learning Centre",
+      "la": "Bromley",
+      "website": "https://tlcthelearningcentre.co.uk/",
+      "assessedAt": "2026-10-06",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 14,
+      "offeringsChecked": 29,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -38,34 +40,15 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "ethos: School Governors",
-            "behaviour: Calm Harm",
-            "behaviour: NHS111 Online"
-          ]
-        }
-      ],
-      "notes": [
-        "Merged PDF evidence from 1 document(s)"
-      ]
-    },
-    {
-      "urn": "131388",
-      "name": "Jamiatul Ummah School",
-      "la": "Tower Hamlets",
-      "website": "https://jamiatulummah.org.uk",
-      "assessedAt": "2026-09-24",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 26,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: Sex, Sexuality and"
+            "curriculum: mathematics",
+            "curriculum: computing",
+            "curriculum: of mathematics",
+            "curriculum: core subjects of mathematics",
+            "curriculum: citizenship",
+            "enrichment: music",
+            "ethos: ethos",
+            "ethos: mission",
+            "behaviour: LADO@surreycc.gov.uk"
           ]
         }
       ],
@@ -74,14 +57,64 @@
       ]
     },
     {
-      "urn": "142372",
-      "name": "St Georges CofE (Aided) Primary School",
+      "urn": "101064",
+      "name": "Ibstock Place School",
+      "la": "Wandsworth",
+      "website": "https://www.ibstockplaceschool.co.uk",
+      "assessedAt": "2026-09-27",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 27,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "enrichment: Cambiata",
+            "enrichment: Songwriting Club",
+            "enrichment: Sutherland Sextet",
+            "ethos: excellence",
+            "ethos: honesty"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "our values"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "118785",
+      "name": "Dartford Science & Technology College",
       "la": "Kent",
-      "website": "http://www.st-georges-sheppey.kent.sch.uk/",
-      "assessedAt": "2026-09-10",
+      "website": "http://www.dstc.kent.sch.uk",
+      "assessedAt": "2026-09-03",
+      "verdict": "pass",
+      "pagesFetched": 3,
+      "offeringsChecked": 19,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [],
+      "notes": []
+    },
+    {
+      "urn": "148229",
+      "name": "Holne Chase Primary School",
+      "la": "Milton Keynes",
+      "website": "https://holnechase.com/",
+      "assessedAt": "2026-09-11",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 32,
+      "offeringsChecked": 51,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -90,34 +123,32 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "enrichment: breakfast club",
-            "enrichment: football",
-            "enrichment: swale football finals"
-          ]
-        },
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "church of england"
+            "enrichment: piece of music (intro",
+            "enrichment: dance",
+            "send: Arbor App",
+            "send: DoJo Rewards",
+            "send: Emotional and Social",
+            "send: Essential Letters and Sounds",
+            "send: Everyone’s A Hero",
+            "send: Expressive Arts and Design",
+            "send: Family Support Worker:Miss Sarah McConnell",
+            "send: Library Books"
           ]
         }
       ],
       "notes": [
-        "Merged PDF evidence from 3 document(s)"
+        "Merged PDF evidence from 2 document(s)"
       ]
     },
     {
-      "urn": "126098",
-      "name": "Holy Trinity CofE Secondary School, Crawley",
-      "la": "West Sussex",
-      "website": "https://www.holytrinitycrawley.org.uk/",
-      "assessedAt": "2026-09-06",
+      "urn": "113848",
+      "name": "St Joseph's Catholic Primary School, Christchurch",
+      "la": "Bournemouth, Christchurch and Poole",
+      "website": "https://www.stjosephs.dorset.sch.uk/",
+      "assessedAt": "2026-09-17",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 53,
+      "offeringsChecked": 48,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -126,15 +157,16 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: tennis",
-            "curriculum: Abstraction",
-            "curriculum: Algorithms",
-            "curriculum: Decomposition",
-            "curriculum: Mindmaps and Moodboards.",
-            "curriculum: Validation &",
-            "curriculum: Characterisation",
-            "curriculum: Facial Expressions",
-            "curriculum: Physicality"
+            "curriculum: computing",
+            "curriculum: in computing lessons",
+            "curriculum: music",
+            "curriculum: geography",
+            "enrichment: music",
+            "enrichment: Jazz and Blues",
+            "enrichment: football",
+            "enrichment: netball",
+            "enrichment: tennis",
+            "enrichment: rugby"
           ]
         },
         {
@@ -143,9 +175,7 @@
           "area": "ethos",
           "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
           "excerpts": [
-            "church of england",
-            "our ethos",
-            "our mission",
+            "catholic",
             "our vision"
           ]
         }
@@ -155,76 +185,36 @@
       ]
     },
     {
-      "urn": "136455",
-      "name": "Weald of Kent Grammar School",
-      "la": "Kent",
-      "website": "http://www.wealdgs.org",
-      "assessedAt": "2026-09-13",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 34,
+      "urn": "139668",
+      "name": "Chichester Free School",
+      "la": "West Sussex",
+      "website": "https://www.chichesterfreeschool.org.uk",
+      "assessedAt": "2026-09-03",
+      "verdict": "fetch_error",
+      "pagesFetched": 0,
+      "offeringsChecked": 28,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
         {
-          "code": "unsupported_offerings",
+          "code": "fetch_failed",
           "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: Homework Charter",
-            "curriculum: Parents' Area",
-            "enrichment: music",
-            "enrichment: Extracurricular",
-            "enrichment: orchestra",
-            "enrichment: choir",
-            "enrichment: flute choir",
-            "ethos: Equality, Diversity and Inclusion",
-            "ethos: Extracurricular",
-            "send: Open Evening Presentations"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "148370",
-      "name": "Worth Primary School",
-      "la": "Kent",
-      "website": "http://www.worthprimary.co.uk",
-      "assessedAt": "2026-09-19",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 32,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "enrichment: homework club",
-            "send: Mainstream Core Standards",
-            "send: Needs and Disability",
-            "send: Autism, Communication Disorders",
-            "send: Chief Nursing Officer",
-            "send: Young People Mental"
-          ]
+          "detail": "Could not fetch live school pages for source comparison"
         }
       ],
       "notes": [
-        "Merged PDF evidence from 3 document(s)"
+        "Homepage fetch failed for https://www.chichesterfreeschool.org.uk"
       ]
     },
     {
-      "urn": "126029",
-      "name": "St Mary's CofE (Aided) Primary School",
-      "la": "West Sussex",
-      "website": "https://www.stmarysschoolhorsham.co.uk/",
-      "assessedAt": "2026-09-13",
+      "urn": "152573",
+      "name": "Portfields Primary School",
+      "la": "Milton Keynes",
+      "website": "http://www.portfieldsprimaryschool.org",
+      "assessedAt": "2026-11-12",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 10,
+      "offeringsChecked": 15,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -233,23 +223,18 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: swimming",
-            "curriculum: Declarations",
-            "curriculum: Reporting primary PE and sport premium"
-          ]
-        },
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "church of england"
+            "curriculum: Performance Data",
+            "enrichment: Trips & Visits",
+            "ethos: british values",
+            "ethos: Strengthen",
+            "ethos: respect",
+            "ethos: ethos",
+            "community: School Governors"
           ]
         }
       ],
       "notes": [
-        "Merged PDF evidence from 1 document(s)"
+        "Signal page fetch failed: https://www.portfieldsprimaryschool.org/key-information/our-curriculum/performance-data"
       ]
     }
   ],
