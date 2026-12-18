@@ -1,6 +1,6 @@
 # SEO coverage loop
 
-- Generated: `2026-12-12T00:14:27Z`
+- Generated: `2026-12-18T13:41:19Z`
 - Dry run: **False**
 - Added areas: **0** (none — budget full or no ready candidates)
 
@@ -23,13 +23,13 @@
 
 | Area | Schools | Towns ≥min | Signal % | Precis % |
 | --- | ---: | ---: | ---: | ---: |
-| Hampshire | 599 | 21 | 94.7 | 87.1 |
+| Hampshire | 599 | 21 | 94.7 | 87.8 |
 | Isle of Wight | 50 | 2 | 100.0 | 98.0 |
 | Portsmouth | 65 | 2 | 100.0 | 96.9 |
 | Dorset | 179 | 7 | 99.4 | 95.5 |
 | Slough | 59 | 1 | 96.6 | 94.9 |
 | Windsor and Maidenhead | 83 | 3 | 97.6 | 96.4 |
-| Medway | 113 | 3 | 97.3 | 91.2 |
+| Medway | 113 | 3 | 97.3 | 94.7 |
 | Buckinghamshire | 269 | 8 | 97.0 | 93.7 |
 | Bracknell Forest | 46 | 1 | 95.7 | 91.3 |
 | Lambeth | 95 | 1 | 95.8 | 92.6 |
@@ -57,9 +57,9 @@
 | Croydon | 153 | 5 | 94.8 | 88.2 |
 | Haringey | 92 | 1 | 96.7 | 89.1 |
 | Merton | 72 | 3 | 95.8 | 88.9 |
-| Hammersmith and Fulham | 77 | 1 | 94.8 | 75.3 |
+| Hammersmith and Fulham | 77 | 1 | 94.8 | 88.3 |
 | Kingston upon Thames | 63 | 3 | 95.2 | 92.1 |
-| Wandsworth | 111 | 1 | 97.3 | 88.3 |
+| Wandsworth | 111 | 1 | 98.2 | 89.2 |
 | Richmond upon Thames | 84 | 4 | 95.2 | 86.9 |
 | Camden | 89 | 1 | 91.0 | 85.4 |
 | Westminster | 83 | 1 | 89.2 | 83.1 |
@@ -70,7 +70,7 @@
 
 ## AEO / GEO readiness
 
-- llms.txt: `/llms.txt` (generated 2026-12-08T18:33:27.684Z)
+- llms.txt: `/llms.txt` (generated 2026-12-16T02:24:14.671Z)
 - School pages with Ofsted Q&A: **71%**
 - School pages with inspection précis: **90%**
 - School pages with website evidence (quality-gated): **25%**
@@ -92,6 +92,7 @@
 | Milton Keynes | 124 | 2 | 94.4 | 91.1 |
 | Gloucestershire | 329 | 9 | 92.7 | 0.0 |
 | Somerset | 301 | 13 | 92.0 | 0.0 |
+
 
 <!-- search-console:start -->
 ## Search Console
