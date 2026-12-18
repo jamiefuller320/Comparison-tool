@@ -1,10 +1,10 @@
-# Qualitative source spot-check — 2026-12-17T17:49:15.852994+00:00
+# Qualitative source spot-check — 2026-12-18T17:33:39.954818+00:00
 
 - Mode: `spotcheck`
 - Sample size: `7` (requested `7`)
-- Seed: `877159782`
+- Seed: `2502571577`
 - Max pages / school: `3`
-- Verdicts: pass `1` · warn `5` · fail `0` · fetch_error `1` · skip `0`
+- Verdicts: pass `2` · warn `5` · fail `0` · fetch_error `0` · skip `0`
 - Automated fail bar: chrome / PDF junk in offerings, or overclaim with chrome-heavy cells
 - Learning candidates written: `0` (auto `0` · gated `0`)
 - Auto-learned into learned store: `False`
@@ -12,21 +12,20 @@
 
 ## Schools
 
-- **TLC The Learning Centre** (`136228`, Bromley) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: mathematics, curriculum: computing, curriculum: of mathematics, curriculum: core subjects of mathematics
-- **Ibstock Place School** (`101064`, Wandsworth) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: Cambiata, enrichment: Songwriting Club, enrichment: Sutherland Sextet, ethos: excellence
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our values
-- **Dartford Science & Technology College** (`118785`, Kent) — `pass`
-- **Holne Chase Primary School** (`148229`, Milton Keynes) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: piece of music (intro, enrichment: dance, send: Arbor App, send: DoJo Rewards
-- **St Joseph's Catholic Primary School, Christchurch** (`113848`, Bournemouth, Christchurch and Poole) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: computing, curriculum: in computing lessons, curriculum: music, curriculum: geography
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — catholic, our vision
-- **Chichester Free School** (`139668`, West Sussex) — `fetch_error`
-  - `warn` `fetch_failed`: Could not fetch live school pages for source comparison
-- **Portfields Primary School** (`152573`, Milton Keynes) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Performance Data, enrichment: Trips & Visits, ethos: british values, ethos: Strengthen
+- **Thornhill Primary School** (`100425`, Islington) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: music, enrichment: breakfast club, enrichment: Extended Schools, enrichment: music
+- **Harris Academy Tottenham** (`140935`, Haringey) — `pass`
+- **Ewhurst CofE Aided Infant School** (`125181`, Surrey) — `warn`
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our values, our vision
+- **Thornhill Primary School** (`145222`, Southampton) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: football, curriculum: swimming, curriculum: rugby, curriculum: dance
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — inspired to achieve, our vision
+- **Dorset House School** (`126109`, West Sussex) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: geography, ethos: School Film, ethos: Venue Hire, ethos: Bursaries
+- **Burnham Copse Primary School** (`131516`, Hampshire) — `pass`
+- **Linwood School** (`113961`, Bournemouth, Christchurch and Poole) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Daily Routines, curriculum: dance, curriculum: geography, curriculum: music
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our mission, our values, our vision
 
 ## Notes
 
