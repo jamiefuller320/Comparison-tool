@@ -1,8 +1,8 @@
 # Qualitative QA loop
 
-- Ran at: `2026-12-18T16:06:49.017136+00:00`
+- Ran at: `2026-12-19T13:03:50.453689+00:00`
 - Provider: `none`
-- Reviewed: `35`
+- Reviewed: `16`
 - Schools changed: `0`
 - Findings applied: `0`
 - New learned phrases: `0`
@@ -10,7 +10,7 @@
 
 ## Notes
 
-- Reviewed top 35 suspect(s); provider=none.
+- Reviewed top 16 suspect(s); provider=none.
 
 ## Suspects
 
@@ -30,7 +30,3 @@
 - `151930` St Peter's Catholic Primary School, Waterlooville — score 5.0 flags=cms_chrome
 - `116383` St Swithun Wells Catholic Primary School, Chandlers Ford — score 5.0 flags=cms_chrome
 - `109748` Blagdon Nursery School — score 3.0 flags=admissions
-- `101251` Brookhill Nursery School — score 3.0 flags=admissions
-- `101252` Hampden Way Nursery School — score 3.0 flags=admissions
-- `110428` Lee Common Church of England School — score 3.0 flags=admissions
-- `142356` Mytchett Primary & Nursery Academy — score 3.0 flags=admissions
