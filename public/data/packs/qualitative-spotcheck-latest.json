@@ -1,18 +1,19 @@
 {
-  "ranAt": "2026-12-18T17:33:39.954818+00:00",
+  "ranAt": "2026-12-19T16:46:40.116511+00:00",
   "dryRun": false,
-  "seed": 2502571577,
+  "seed": 3472391041,
   "rotatedAnchors": [],
   "activeAnchors": [],
   "requestedSampleSize": 7,
   "sampleSize": 7,
   "maxPages": 3,
   "verdictCounts": {
-    "warn": 5,
+    "fetch_error": 1,
+    "warn": 4,
     "pass": 2
   },
   "failCount": 0,
-  "warnCount": 5,
+  "warnCount": 4,
   "candidatesWritten": 0,
   "autoLearnedCount": 0,
   "gatedCount": 0,
@@ -23,14 +24,36 @@
   "strict": false,
   "schools": [
     {
-      "urn": "100425",
-      "name": "Thornhill Primary School",
-      "la": "Islington",
-      "website": "https://www.thornhill.islington.sch.uk",
-      "assessedAt": "2026-10-15",
+      "urn": "141309",
+      "name": "Leigh Stationers' Academy",
+      "la": "Greenwich",
+      "website": "https://www.scwa.org.uk",
+      "assessedAt": "2026-09-28",
+      "verdict": "fetch_error",
+      "pagesFetched": 0,
+      "offeringsChecked": 0,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "fetch_failed",
+          "severity": "warn",
+          "detail": "Could not fetch live school pages for source comparison"
+        }
+      ],
+      "notes": [
+        "Homepage fetch failed for https://www.scwa.org.uk"
+      ]
+    },
+    {
+      "urn": "102849",
+      "name": "Caterham High School",
+      "la": "Redbridge",
+      "website": "http://www.ecaterham.net/",
+      "assessedAt": "2026-10-01",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 30,
+      "offeringsChecked": 87,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -39,29 +62,55 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: music",
-            "enrichment: breakfast club",
-            "enrichment: Extended Schools",
-            "enrichment: music",
-            "enrichment: Pupil Premium & Sport Premium",
-            "ethos: british values",
+            "curriculum: Alcohol and Drugs",
+            "curriculum: Announcements",
+            "curriculum: Bereavement",
+            "curriculum: Counselling",
+            "curriculum: Counter-terrorism, Prevent and Channel",
+            "curriculum: Crime and Criminality",
             "ethos: ethos",
-            "community: Attendance",
-            "community: Extended Schools",
-            "community: School Lunches"
+            "ethos: Alcohol and Drugs",
+            "ethos: Announcements",
+            "ethos: Bereavement"
           ]
         }
       ],
       "notes": []
     },
     {
-      "urn": "140935",
-      "name": "Harris Academy Tottenham",
-      "la": "Haringey",
-      "website": "https://www.harristottenham.org.uk",
-      "assessedAt": "2026-09-29",
-      "verdict": "pass",
+      "urn": "148123",
+      "name": "Fordway Centre",
+      "la": "Surrey",
+      "website": "http://fordway-centre.co.uk",
+      "assessedAt": "2026-09-04",
+      "verdict": "warn",
       "pagesFetched": 3,
+      "offeringsChecked": 7,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: geography",
+            "curriculum: including geography",
+            "ethos: Democracy",
+            "send: Late/Absence Procedures"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "135198",
+      "name": "The Annex School House",
+      "la": "Kent",
+      "website": "https://www.theannexschool.co.uk",
+      "assessedAt": "2026-09-11",
+      "verdict": "pass",
+      "pagesFetched": 2,
       "offeringsChecked": 0,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
@@ -69,39 +118,62 @@
       "notes": []
     },
     {
-      "urn": "125181",
-      "name": "Ewhurst CofE Aided Infant School",
+      "urn": "140350",
+      "name": "Springfield Primary School",
       "la": "Surrey",
-      "website": "https://www.ewhurst.surrey.sch.uk/",
-      "assessedAt": "2026-09-03",
+      "website": "https://www.springfieldsch.org/",
+      "assessedAt": "2026-09-08",
+      "verdict": "pass",
+      "pagesFetched": 3,
+      "offeringsChecked": 58,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [],
+      "notes": [
+        "Signal page fetch failed: https://www.springfieldsch.org/324/oscahs-before-and-after-school-provision"
+      ]
+    },
+    {
+      "urn": "118779",
+      "name": "St Augustine of Canterbury Catholic Primary School",
+      "la": "Medway",
+      "website": "https://www.staccp.org.uk/",
+      "assessedAt": "2026-09-17",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 1,
+      "offeringsChecked": 93,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
         {
-          "code": "possible_underclaim",
+          "code": "unsupported_offerings",
           "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "our values",
-            "our vision"
+            "curriculum: music",
+            "curriculum: draw to music",
+            "curriculum: music in 3-time",
+            "curriculum: computing",
+            "curriculum: geography",
+            "curriculum: wrap around care",
+            "curriculum: Acceptable Use",
+            "curriculum: Big Walk and Wheel",
+            "curriculum: Catholic Life",
+            "curriculum: Catholic Life+"
           ]
         }
       ],
       "notes": []
     },
     {
-      "urn": "145222",
-      "name": "Thornhill Primary School",
-      "la": "Southampton",
-      "website": "http://www.thornhillsch.net",
-      "assessedAt": "2026-09-20",
+      "urn": "110518",
+      "name": "Brookmead School",
+      "la": "Buckinghamshire",
+      "website": "https://www.brookmeadschool.co.uk",
+      "assessedAt": "2026-09-05",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 24,
+      "offeringsChecked": 44,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -110,16 +182,7 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: football",
-            "curriculum: swimming",
-            "curriculum: rugby",
-            "curriculum: dance",
-            "curriculum: computer science",
-            "curriculum: geography",
-            "enrichment: football",
-            "enrichment: swimming",
-            "enrichment: rugby",
-            "enrichment: dance"
+            "curriculum: mathematics"
           ]
         },
         {
@@ -128,97 +191,7 @@
           "area": "ethos",
           "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
           "excerpts": [
-            "inspired to achieve",
-            "our vision"
-          ]
-        }
-      ],
-      "notes": [
-        "Signal page fetch failed: https://www.thornhillsch.net/teaching-and-learning/curriculum/curriculum-statements/physical-education-pe"
-      ]
-    },
-    {
-      "urn": "126109",
-      "name": "Dorset House School",
-      "la": "West Sussex",
-      "website": "https://www.dorsethouseschool.com",
-      "assessedAt": "2026-09-06",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 26,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: geography",
-            "ethos: School Film",
-            "ethos: Venue Hire",
-            "ethos: Bursaries",
-            "ethos: Joining Us"
-          ]
-        }
-      ],
-      "notes": [
-        "Merged PDF evidence from 1 document(s)"
-      ]
-    },
-    {
-      "urn": "131516",
-      "name": "Burnham Copse Primary School",
-      "la": "Hampshire",
-      "website": "https://www.bcp.hants.sch.uk/",
-      "assessedAt": "2026-08-06",
-      "verdict": "pass",
-      "pagesFetched": 3,
-      "offeringsChecked": 30,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [],
-      "notes": [
-        "Merged PDF evidence from 2 document(s)"
-      ]
-    },
-    {
-      "urn": "113961",
-      "name": "Linwood School",
-      "la": "Bournemouth, Christchurch and Poole",
-      "website": "http://www.linwood.bournemouth.sch.uk/",
-      "assessedAt": "2026-09-11",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 24,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: Daily Routines",
-            "curriculum: dance",
-            "curriculum: geography",
-            "curriculum: music",
-            "curriculum: swimming",
-            "curriculum: coding",
-            "curriculum: Orientation, Movement and Mobility",
-            "curriculum: Sensory Responses",
-            "send: Medication Consent Form"
-          ]
-        },
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "our mission",
-            "our values",
-            "our vision"
+            "jewish"
           ]
         }
       ],
