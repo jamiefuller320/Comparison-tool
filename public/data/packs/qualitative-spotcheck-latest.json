@@ -1,19 +1,19 @@
 {
-  "ranAt": "2026-12-19T16:46:40.116511+00:00",
+  "ranAt": "2026-12-20T17:04:01.048804+00:00",
   "dryRun": false,
-  "seed": 3472391041,
+  "seed": 2034781616,
   "rotatedAnchors": [],
   "activeAnchors": [],
   "requestedSampleSize": 7,
   "sampleSize": 7,
   "maxPages": 3,
   "verdictCounts": {
+    "warn": 5,
     "fetch_error": 1,
-    "warn": 4,
-    "pass": 2
+    "pass": 1
   },
   "failCount": 0,
-  "warnCount": 4,
+  "warnCount": 5,
   "candidatesWritten": 0,
   "autoLearnedCount": 0,
   "gatedCount": 0,
@@ -24,11 +24,44 @@
   "strict": false,
   "schools": [
     {
-      "urn": "141309",
-      "name": "Leigh Stationers' Academy",
-      "la": "Greenwich",
-      "website": "https://www.scwa.org.uk",
-      "assessedAt": "2026-09-28",
+      "urn": "100084",
+      "name": "Hampstead Fine Arts College",
+      "la": "Camden",
+      "website": "https://www.hampsteadfinearts.com",
+      "assessedAt": "2026-10-01",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 8,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: chemistry",
+            "curriculum: geography"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "our ethos"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "131625",
+      "name": "Cranbrook Primary School",
+      "la": "Redbridge",
+      "website": "https://www.cranbrookprimary.redbridge.sch.uk/",
+      "assessedAt": "2026-10-01",
       "verdict": "fetch_error",
       "pagesFetched": 0,
       "offeringsChecked": 0,
@@ -42,18 +75,18 @@
         }
       ],
       "notes": [
-        "Homepage fetch failed for https://www.scwa.org.uk"
+        "Homepage fetch failed for https://www.cranbrookprimary.redbridge.sch.uk/"
       ]
     },
     {
-      "urn": "102849",
-      "name": "Caterham High School",
-      "la": "Redbridge",
-      "website": "http://www.ecaterham.net/",
-      "assessedAt": "2026-10-01",
+      "urn": "126027",
+      "name": "St John the Baptist CofE Primary School",
+      "la": "West Sussex",
+      "website": "https://www.stjbps.co.uk",
+      "assessedAt": "2026-09-10",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 87,
+      "offeringsChecked": 5,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -62,30 +95,22 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: Alcohol and Drugs",
-            "curriculum: Announcements",
-            "curriculum: Bereavement",
-            "curriculum: Counselling",
-            "curriculum: Counter-terrorism, Prevent and Channel",
-            "curriculum: Crime and Criminality",
-            "ethos: ethos",
-            "ethos: Alcohol and Drugs",
-            "ethos: Announcements",
-            "ethos: Bereavement"
+            "enrichment: gardening",
+            "enrichment: football"
           ]
         }
       ],
       "notes": []
     },
     {
-      "urn": "148123",
-      "name": "Fordway Centre",
-      "la": "Surrey",
-      "website": "http://fordway-centre.co.uk",
-      "assessedAt": "2026-09-04",
+      "urn": "136866",
+      "name": "Southwater Infant Academy",
+      "la": "West Sussex",
+      "website": "http://www.southwaterinfantacademy.co.uk",
+      "assessedAt": "2026-09-10",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 7,
+      "offeringsChecked": 8,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -94,95 +119,11 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: geography",
-            "curriculum: including geography",
-            "ethos: Democracy",
-            "send: Late/Absence Procedures"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "135198",
-      "name": "The Annex School House",
-      "la": "Kent",
-      "website": "https://www.theannexschool.co.uk",
-      "assessedAt": "2026-09-11",
-      "verdict": "pass",
-      "pagesFetched": 2,
-      "offeringsChecked": 0,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [],
-      "notes": []
-    },
-    {
-      "urn": "140350",
-      "name": "Springfield Primary School",
-      "la": "Surrey",
-      "website": "https://www.springfieldsch.org/",
-      "assessedAt": "2026-09-08",
-      "verdict": "pass",
-      "pagesFetched": 3,
-      "offeringsChecked": 58,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [],
-      "notes": [
-        "Signal page fetch failed: https://www.springfieldsch.org/324/oscahs-before-and-after-school-provision"
-      ]
-    },
-    {
-      "urn": "118779",
-      "name": "St Augustine of Canterbury Catholic Primary School",
-      "la": "Medway",
-      "website": "https://www.staccp.org.uk/",
-      "assessedAt": "2026-09-17",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 93,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: music",
-            "curriculum: draw to music",
-            "curriculum: music in 3-time",
-            "curriculum: computing",
-            "curriculum: geography",
-            "curriculum: wrap around care",
-            "curriculum: Acceptable Use",
-            "curriculum: Big Walk and Wheel",
-            "curriculum: Catholic Life",
-            "curriculum: Catholic Life+"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "110518",
-      "name": "Brookmead School",
-      "la": "Buckinghamshire",
-      "website": "https://www.brookmeadschool.co.uk",
-      "assessedAt": "2026-09-05",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 44,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: mathematics"
+            "enrichment: music",
+            "enrichment: Pupil and Sports Premium",
+            "enrichment: breakfast club",
+            "enrichment: breakfast clubs to name a few",
+            "send: Attendance & Absences"
           ]
         },
         {
@@ -191,13 +132,85 @@
           "area": "ethos",
           "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
           "excerpts": [
-            "jewish"
+            "our vision"
           ]
         }
       ],
-      "notes": [
-        "Merged PDF evidence from 3 document(s)"
-      ]
+      "notes": []
+    },
+    {
+      "urn": "114424",
+      "name": "Wivelsfield Primary School",
+      "la": "East Sussex",
+      "website": "https://www.wivelsfieldschool.org",
+      "assessedAt": "2026-08-28",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 6,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: mathematics",
+            "curriculum: music",
+            "enrichment: breakfast club",
+            "enrichment: music",
+            "enrichment: links with local music hubs",
+            "enrichment: music intent by offering high‑quality"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "150066",
+      "name": "Glebe Primary School",
+      "la": "West Sussex",
+      "website": "http://www.glebeprimary.co.uk/",
+      "assessedAt": "2026-09-06",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 13,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: dance",
+            "curriculum: music",
+            "curriculum: El Anatsui & Romuald",
+            "curriculum: Examples of Mayan",
+            "curriculum: LINK Gunta Stolzi",
+            "curriculum: LINK Henri Rousseau",
+            "curriculum: Lower KS2 and",
+            "curriculum: MOVING ON UP!",
+            "curriculum: Nature Sculptures",
+            "enrichment: Questions Validation Normalising"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "137474",
+      "name": "Barton Court Grammar School",
+      "la": "Kent",
+      "website": "http://www.bartoncourt.org",
+      "assessedAt": "2026-09-02",
+      "verdict": "pass",
+      "pagesFetched": 3,
+      "offeringsChecked": 1,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [],
+      "notes": []
     }
   ],
   "notes": [
