@@ -1,19 +1,18 @@
 {
-  "ranAt": "2026-12-20T17:04:01.048804+00:00",
+  "ranAt": "2026-12-21T20:57:42.829120+00:00",
   "dryRun": false,
-  "seed": 2034781616,
+  "seed": 3471228062,
   "rotatedAnchors": [],
   "activeAnchors": [],
   "requestedSampleSize": 7,
   "sampleSize": 7,
   "maxPages": 3,
   "verdictCounts": {
-    "warn": 5,
-    "fetch_error": 1,
-    "pass": 1
+    "warn": 6,
+    "fetch_error": 1
   },
   "failCount": 0,
-  "warnCount": 5,
+  "warnCount": 6,
   "candidatesWritten": 0,
   "autoLearnedCount": 0,
   "gatedCount": 0,
@@ -24,14 +23,14 @@
   "strict": false,
   "schools": [
     {
-      "urn": "100084",
-      "name": "Hampstead Fine Arts College",
-      "la": "Camden",
-      "website": "https://www.hampsteadfinearts.com",
-      "assessedAt": "2026-10-01",
+      "urn": "144941",
+      "name": "All Saints Carshalton Church of England Primary School",
+      "la": "Sutton",
+      "website": "https://www.allsaintscarshalton.sutton.sch.uk/",
+      "assessedAt": "2026-10-04",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 8,
+      "offeringsChecked": 28,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -40,31 +39,86 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: chemistry",
-            "curriculum: geography"
-          ]
-        },
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "our ethos"
+            "enrichment: Elm Mrs Springate",
+            "enrichment: breakfast club",
+            "ethos: Assessment/Supplementary Forms",
+            "ethos: Secondary School Open Evenings",
+            "ethos: faith"
           ]
         }
       ],
-      "notes": []
+      "notes": [
+        "Merged PDF evidence from 3 document(s)"
+      ]
     },
     {
-      "urn": "131625",
-      "name": "Cranbrook Primary School",
-      "la": "Redbridge",
-      "website": "https://www.cranbrookprimary.redbridge.sch.uk/",
-      "assessedAt": "2026-10-01",
+      "urn": "101524",
+      "name": "Mitchell Brook Primary School",
+      "la": "Brent",
+      "website": "http://www.mbrook.brent.sch.uk",
+      "assessedAt": "2026-09-28",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 19,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "enrichment: athletics",
+            "enrichment: football",
+            "enrichment: cricket",
+            "enrichment: tennis",
+            "enrichment: chess",
+            "enrichment: drama",
+            "enrichment: cricket academic",
+            "enrichment: languages: art",
+            "enrichment: breakfast club",
+            "ethos: responsibility"
+          ]
+        }
+      ],
+      "notes": [
+        "Merged PDF evidence from 1 document(s)"
+      ]
+    },
+    {
+      "urn": "152590",
+      "name": "Horsted Junior School",
+      "la": "Medway",
+      "website": "https://www.horstedschool.co.uk",
+      "assessedAt": "2026-11-10",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 14,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "ethos: smsc"
+          ]
+        }
+      ],
+      "notes": [
+        "Merged PDF evidence from 1 document(s)"
+      ]
+    },
+    {
+      "urn": "149337",
+      "name": "Oxford International College, Brighton",
+      "la": "Brighton and Hove",
+      "website": "https://www.oicbrighton.com",
+      "assessedAt": "2026-09-15",
       "verdict": "fetch_error",
       "pagesFetched": 0,
-      "offeringsChecked": 0,
+      "offeringsChecked": 50,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -75,15 +129,50 @@
         }
       ],
       "notes": [
-        "Homepage fetch failed for https://www.cranbrookprimary.redbridge.sch.uk/"
+        "Homepage fetch failed for https://www.oicbrighton.com"
       ]
     },
     {
-      "urn": "126027",
-      "name": "St John the Baptist CofE Primary School",
-      "la": "West Sussex",
-      "website": "https://www.stjbps.co.uk",
-      "assessedAt": "2026-09-10",
+      "urn": "147467",
+      "name": "Avonbourne Boys' Academy",
+      "la": "Bournemouth, Christchurch and Poole",
+      "website": "https://www.avonbourneboysacademy.org.uk/",
+      "assessedAt": "2026-09-11",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 46,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "send: Avonbourne Business Breakfast",
+            "send: Charlie Larrington-Vandy Hilary Pether"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "our values"
+          ]
+        }
+      ],
+      "notes": [
+        "Merged PDF evidence from 3 document(s)"
+      ]
+    },
+    {
+      "urn": "143430",
+      "name": "UTC Portsmouth",
+      "la": "Portsmouth",
+      "website": "https://www.utcportsmouth.org",
+      "assessedAt": "2026-09-16",
       "verdict": "warn",
       "pagesFetched": 3,
       "offeringsChecked": 5,
@@ -95,22 +184,22 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "enrichment: gardening",
-            "enrichment: football"
+            "curriculum: geography",
+            "enrichment: duke of edinburgh"
           ]
         }
       ],
       "notes": []
     },
     {
-      "urn": "136866",
-      "name": "Southwater Infant Academy",
+      "urn": "125940",
+      "name": "The Gattons Infant School",
       "la": "West Sussex",
-      "website": "http://www.southwaterinfantacademy.co.uk",
-      "assessedAt": "2026-09-10",
+      "website": "http://www.thegattons.co.uk",
+      "assessedAt": "2026-09-13",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 8,
+      "offeringsChecked": 4,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -119,97 +208,10 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "enrichment: music",
-            "enrichment: Pupil and Sports Premium",
-            "enrichment: breakfast club",
-            "enrichment: breakfast clubs to name a few",
-            "send: Attendance & Absences"
-          ]
-        },
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "our vision"
+            "community: geography"
           ]
         }
       ],
-      "notes": []
-    },
-    {
-      "urn": "114424",
-      "name": "Wivelsfield Primary School",
-      "la": "East Sussex",
-      "website": "https://www.wivelsfieldschool.org",
-      "assessedAt": "2026-08-28",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 6,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: mathematics",
-            "curriculum: music",
-            "enrichment: breakfast club",
-            "enrichment: music",
-            "enrichment: links with local music hubs",
-            "enrichment: music intent by offering high‑quality"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "150066",
-      "name": "Glebe Primary School",
-      "la": "West Sussex",
-      "website": "http://www.glebeprimary.co.uk/",
-      "assessedAt": "2026-09-06",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 13,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: dance",
-            "curriculum: music",
-            "curriculum: El Anatsui & Romuald",
-            "curriculum: Examples of Mayan",
-            "curriculum: LINK Gunta Stolzi",
-            "curriculum: LINK Henri Rousseau",
-            "curriculum: Lower KS2 and",
-            "curriculum: MOVING ON UP!",
-            "curriculum: Nature Sculptures",
-            "enrichment: Questions Validation Normalising"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "137474",
-      "name": "Barton Court Grammar School",
-      "la": "Kent",
-      "website": "http://www.bartoncourt.org",
-      "assessedAt": "2026-09-02",
-      "verdict": "pass",
-      "pagesFetched": 3,
-      "offeringsChecked": 1,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [],
       "notes": []
     }
   ],
