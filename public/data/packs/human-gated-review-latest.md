@@ -1,8 +1,8 @@
-# Human-gated review digest — 2026-12-15T11:11:39+00:00
+# Human-gated review digest — 2026-12-21T21:57:38+00:00
 
 - Mode: `collate`
-- Open items: **33** (queue total `60` · done `12` · ignored `15`)
-- New / refreshed this run: `3`
+- Open items: **34** (queue total `61` · done `12` · ignored `15`)
+- New / refreshed this run: `1`
 - Auto-closed (already learned): `0`
 - Ethos rows closed (already in the published cell): `0`
 
@@ -19,7 +19,7 @@
 
 ## Open by kind
 
-- `ethos_underclaim`: 23
+- `ethos_underclaim`: 24
 - `unsupported_offerings`: 10
 
 ## Items
@@ -185,6 +185,13 @@
   - review:
     - `npm run enrich:qualitative -- --urn 136891`
     - `npm run review:human-gated -- --mark-done 9056350d2c31fcc8`
+- **ethos_underclaim** `e576b6533eab604a` Avonbourne Boys' Academy (URN `147467`)
+  - area `ethos`; flag `possible_underclaim`; source `qualitative-spotcheck-latest`
+  - Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells
+  - excerpts: our values
+  - review:
+    - `npm run enrich:qualitative -- --urn 147467`
+    - `npm run review:human-gated -- --mark-done e576b6533eab604a`
 - **unsupported_offerings** `45b485a1d8d12e8d` Platanos College (URN `136450`)
   - flag `unsupported_offerings`; source `qualitative-spotcheck-latest`
   - Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)
