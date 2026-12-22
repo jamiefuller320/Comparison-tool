@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-21T20:57:42.829120+00:00",
+  "ranAt": "2026-12-22T18:59:22.158987+00:00",
   "dryRun": false,
-  "seed": 3471228062,
+  "seed": 454396166,
   "rotatedAnchors": [],
   "activeAnchors": [],
   "requestedSampleSize": 7,
@@ -23,14 +23,14 @@
   "strict": false,
   "schools": [
     {
-      "urn": "144941",
-      "name": "All Saints Carshalton Church of England Primary School",
-      "la": "Sutton",
-      "website": "https://www.allsaintscarshalton.sutton.sch.uk/",
+      "urn": "102687",
+      "name": "Donhead Preparatory School",
+      "la": "Merton",
+      "website": "https://www.donhead.org.uk",
       "assessedAt": "2026-10-04",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 28,
+      "offeringsChecked": 41,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -39,11 +39,21 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "enrichment: Elm Mrs Springate",
-            "enrichment: breakfast club",
-            "ethos: Assessment/Supplementary Forms",
-            "ethos: Secondary School Open Evenings",
-            "ethos: faith"
+            "curriculum: football",
+            "enrichment: Name of Person Collecting",
+            "enrichment: mathematics",
+            "ethos: Democracy",
+            "ethos: smsc",
+            "behaviour: kindness"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "catholic"
           ]
         }
       ],
@@ -52,11 +62,125 @@
       ]
     },
     {
-      "urn": "101524",
-      "name": "Mitchell Brook Primary School",
+      "urn": "101564",
+      "name": "Newman Catholic College",
       "la": "Brent",
-      "website": "http://www.mbrook.brent.sch.uk",
+      "website": "https://www.ncc.brent.sch.uk",
       "assessedAt": "2026-09-28",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 49,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: Bromcom MIS",
+            "curriculum: ParentView",
+            "curriculum: Remote Access",
+            "curriculum: citizenship",
+            "curriculum: music",
+            "enrichment: drama",
+            "enrichment: music",
+            "enrichment: Bromcom MIS",
+            "enrichment: ParentView",
+            "enrichment: Remote Access"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "143606",
+      "name": "Minster in Sheppey Primary School",
+      "la": "Kent",
+      "website": "http://www.minster-sheppey.kent.sch.uk",
+      "assessedAt": "2026-09-07",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 36,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "enrichment: music",
+            "enrichment: Afterschool Clubs",
+            "enrichment: Premium Funding",
+            "enrichment: Sports Premium",
+            "enrichment: extra-curricular music",
+            "enrichment: enrichment music experiences",
+            "behaviour: Mental Health and Wellbeing",
+            "send: Senior Leadership Team",
+            "community: LPPA Verification Report",
+            "community: Inclusion"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "133292",
+      "name": "Micheldever CofE Primary School",
+      "la": "Hampshire",
+      "website": "http://www.micheldever.hants.sch.uk",
+      "assessedAt": "2026-08-19",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 24,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "church of england",
+            "our mission",
+            "our values"
+          ]
+        }
+      ],
+      "notes": [
+        "Merged PDF evidence from 3 document(s)"
+      ]
+    },
+    {
+      "urn": "137287",
+      "name": "Slough and Eton Church of England Business and Enterprise College",
+      "la": "Slough",
+      "website": "http://www.slougheton.com/",
+      "assessedAt": "2026-09-16",
+      "verdict": "fetch_error",
+      "pagesFetched": 0,
+      "offeringsChecked": 32,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "fetch_failed",
+          "severity": "warn",
+          "detail": "Could not fetch live school pages for source comparison"
+        }
+      ],
+      "notes": [
+        "Homepage fetch failed for http://www.slougheton.com/"
+      ]
+    },
+    {
+      "urn": "116232",
+      "name": "Fairfields Primary School",
+      "la": "Hampshire",
+      "website": "http://www.fairfields.hants.sch.uk",
+      "assessedAt": "2026-10-23",
       "verdict": "warn",
       "pagesFetched": 3,
       "offeringsChecked": 19,
@@ -68,32 +192,27 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "enrichment: athletics",
             "enrichment: football",
+            "enrichment: gardening",
+            "enrichment: topic link: pshe",
+            "enrichment: orchestra",
             "enrichment: cricket",
-            "enrichment: tennis",
-            "enrichment: chess",
-            "enrichment: drama",
-            "enrichment: cricket academic",
-            "enrichment: languages: art",
-            "enrichment: breakfast club",
-            "ethos: responsibility"
+            "enrichment: rugby",
+            "community: faiths"
           ]
         }
       ],
-      "notes": [
-        "Merged PDF evidence from 1 document(s)"
-      ]
+      "notes": []
     },
     {
-      "urn": "152590",
-      "name": "Horsted Junior School",
-      "la": "Medway",
-      "website": "https://www.horstedschool.co.uk",
-      "assessedAt": "2026-11-10",
+      "urn": "140167",
+      "name": "Tymberwood Academy",
+      "la": "Kent",
+      "website": "https://www.tymberwoodacademy.co.uk/",
+      "assessedAt": "2026-09-13",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 14,
+      "offeringsChecked": 10,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -102,55 +221,9 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "ethos: smsc"
-          ]
-        }
-      ],
-      "notes": [
-        "Merged PDF evidence from 1 document(s)"
-      ]
-    },
-    {
-      "urn": "149337",
-      "name": "Oxford International College, Brighton",
-      "la": "Brighton and Hove",
-      "website": "https://www.oicbrighton.com",
-      "assessedAt": "2026-09-15",
-      "verdict": "fetch_error",
-      "pagesFetched": 0,
-      "offeringsChecked": 50,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "fetch_failed",
-          "severity": "warn",
-          "detail": "Could not fetch live school pages for source comparison"
-        }
-      ],
-      "notes": [
-        "Homepage fetch failed for https://www.oicbrighton.com"
-      ]
-    },
-    {
-      "urn": "147467",
-      "name": "Avonbourne Boys' Academy",
-      "la": "Bournemouth, Christchurch and Poole",
-      "website": "https://www.avonbourneboysacademy.org.uk/",
-      "assessedAt": "2026-09-11",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 46,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "send: Avonbourne Business Breakfast",
-            "send: Charlie Larrington-Vandy Hilary Pether"
+            "enrichment: music",
+            "enrichment: childcare",
+            "community: citizenship"
           ]
         },
         {
@@ -159,56 +232,7 @@
           "area": "ethos",
           "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
           "excerpts": [
-            "our values"
-          ]
-        }
-      ],
-      "notes": [
-        "Merged PDF evidence from 3 document(s)"
-      ]
-    },
-    {
-      "urn": "143430",
-      "name": "UTC Portsmouth",
-      "la": "Portsmouth",
-      "website": "https://www.utcportsmouth.org",
-      "assessedAt": "2026-09-16",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 5,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: geography",
-            "enrichment: duke of edinburgh"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "125940",
-      "name": "The Gattons Infant School",
-      "la": "West Sussex",
-      "website": "http://www.thegattons.co.uk",
-      "assessedAt": "2026-09-13",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 4,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "community: geography"
+            "our vision"
           ]
         }
       ],
