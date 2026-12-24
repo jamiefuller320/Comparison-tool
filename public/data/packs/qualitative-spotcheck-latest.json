@@ -1,19 +1,18 @@
 {
-  "ranAt": "2026-12-23T18:51:23.550502+00:00",
+  "ranAt": "2026-12-24T18:31:03.600351+00:00",
   "dryRun": false,
-  "seed": 652371243,
+  "seed": 4029431062,
   "rotatedAnchors": [],
   "activeAnchors": [],
   "requestedSampleSize": 7,
   "sampleSize": 7,
   "maxPages": 3,
   "verdictCounts": {
-    "warn": 4,
-    "pass": 2,
-    "fetch_error": 1
+    "warn": 6,
+    "pass": 1
   },
   "failCount": 0,
-  "warnCount": 4,
+  "warnCount": 6,
   "candidatesWritten": 0,
   "autoLearnedCount": 0,
   "gatedCount": 0,
@@ -24,14 +23,14 @@
   "strict": false,
   "schools": [
     {
-      "urn": "131577",
-      "name": "Pinner Wood School",
-      "la": "Harrow",
-      "website": "https://www.pinnerwood.harrow.sch.uk",
-      "assessedAt": "2026-10-03",
+      "urn": "138613",
+      "name": "Cranford Park Academy",
+      "la": "Hillingdon",
+      "website": "https://www.cranfordpark.academy",
+      "assessedAt": "2026-09-28",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 19,
+      "offeringsChecked": 27,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -40,67 +39,15 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "ethos: Democracy",
-            "ethos: faith"
-          ]
-        },
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "our values"
-          ]
-        }
-      ],
-      "notes": [
-        "Merged PDF evidence from 3 document(s)"
-      ]
-    },
-    {
-      "urn": "101211",
-      "name": "Marsh Green Primary School",
-      "la": "Barking and Dagenham",
-      "website": "http://www.marshgreenprimary.com",
-      "assessedAt": "2026-10-05",
-      "verdict": "pass",
-      "pagesFetched": 3,
-      "offeringsChecked": 0,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [],
-      "notes": []
-    },
-    {
-      "urn": "116258",
-      "name": "Portsdown Primary School",
-      "la": "Portsmouth",
-      "website": "http://www.portsdownprimary.co.uk/",
-      "assessedAt": "2026-09-16",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 14,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: chess",
-            "curriculum: Fractions and Decimals",
-            "curriculum: Graphs and Data"
-          ]
-        },
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "our vision"
+            "enrichment: swimming",
+            "enrichment: PE and Sport Premium",
+            "enrichment: PE and Sports Grant Expenditure 2025-26pdf",
+            "enrichment: Sports Grant Statementpdf",
+            "ethos: CPA Ethospdf",
+            "ethos: Cultural Capitalpdf",
+            "ethos: Michelle Grenada-Bryan",
+            "ethos: excellence",
+            "community: Stronger Families Flyerpdf"
           ]
         }
       ],
@@ -109,76 +56,14 @@
       ]
     },
     {
-      "urn": "113923",
-      "name": "Dumpton School",
-      "la": "Dorset",
-      "website": "http://www.dumpton.com",
-      "assessedAt": "2026-08-25",
-      "verdict": "pass",
-      "pagesFetched": 3,
-      "offeringsChecked": 7,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [],
-      "notes": [
-        "Merged PDF evidence from 2 document(s)"
-      ]
-    },
-    {
-      "urn": "139747",
-      "name": "Harefield Primary School",
-      "la": "Southampton",
-      "website": "https://www.harefieldprimaryschool.net",
-      "assessedAt": "2026-09-14",
+      "urn": "149113",
+      "name": "The Minster Junior School",
+      "la": "Croydon",
+      "website": "https://minsterjunior.co.uk/",
+      "assessedAt": "2026-10-10",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 0,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "our vision"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "147280",
-      "name": "Leigh Academy Horsmonden",
-      "la": "Kent",
-      "website": "https://leighacademyhorsmonden.org.uk/",
-      "assessedAt": "2026-09-06",
-      "verdict": "fetch_error",
-      "pagesFetched": 0,
-      "offeringsChecked": 0,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "fetch_failed",
-          "severity": "warn",
-          "detail": "Could not fetch live school pages for source comparison"
-        }
-      ],
-      "notes": [
-        "Homepage fetch failed for https://leighacademyhorsmonden.org.uk/"
-      ]
-    },
-    {
-      "urn": "147156",
-      "name": "Elmhurst School",
-      "la": "Buckinghamshire",
-      "website": "https://www.elmhurstschool.co.uk",
-      "assessedAt": "2026-09-07",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 13,
+      "offeringsChecked": 22,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -187,8 +72,152 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "enrichment: childcare",
-            "enrichment: ourspace childcare"
+            "enrichment: celebrated further in pshe"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "church of england"
+          ]
+        }
+      ],
+      "notes": [
+        "Merged PDF evidence from 3 document(s)"
+      ]
+    },
+    {
+      "urn": "139312",
+      "name": "The Iffley Academy",
+      "la": "Oxfordshire",
+      "website": "https://www.iffleyacademy.co.uk",
+      "assessedAt": "2026-09-12",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 7,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "enrichment: after school club",
+            "enrichment: music",
+            "enrichment: bespoke services such as art therapy",
+            "enrichment: music therapy",
+            "send: music",
+            "send: led by the music therapist"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "125174",
+      "name": "Thorpe CofE Aided Primary School",
+      "la": "Surrey",
+      "website": "http://www.thorpe.surrey.sch.uk",
+      "assessedAt": "2026-09-14",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 15,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: St Ann’s Heath Junior School",
+            "curriculum: Trumps Green Infant School",
+            "enrichment: swimming",
+            "enrichment: supporting swimming activities",
+            "enrichment: after-school club",
+            "enrichment: at after-school clubs",
+            "enrichment: after school club",
+            "ethos: Thorpe Parish Boundary Map"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "118183",
+      "name": "Carisbrooke Church of England Controlled Primary School",
+      "la": "Isle of Wight",
+      "website": "https://www.carisbrookecepri.iow.sch.uk",
+      "assessedAt": "2026-09-17",
+      "verdict": "pass",
+      "pagesFetched": 3,
+      "offeringsChecked": 0,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [],
+      "notes": []
+    },
+    {
+      "urn": "110426",
+      "name": "Coleshill Church of England Infant School",
+      "la": "Buckinghamshire",
+      "website": "https://www.coleshillvillageschool.co.uk",
+      "assessedAt": "2026-09-05",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 29,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: National Curriculum Assessment Results",
+            "enrichment: holiday club",
+            "enrichment: tennis",
+            "enrichment: tennis club",
+            "send: tennis",
+            "send: tennis club",
+            "community: Forest School",
+            "community: Hot School Meals",
+            "community: Ordering School Uniform"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "145496",
+      "name": "Bayside Academy",
+      "la": "Bournemouth, Christchurch and Poole",
+      "website": "https://www.bayside-academy.co.uk",
+      "assessedAt": "2026-09-11",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 26,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: computing",
+            "curriculum: coding",
+            "curriculum: mathematics",
+            "behaviour: citizenship",
+            "send: photography",
+            "send: Bikeability Cycle Training Consent Form",
+            "send: Cycle and Kit Check",
+            "send: Cycling Ability and Frequency",
+            "send: SEND and Medical Information"
           ]
         }
       ],
