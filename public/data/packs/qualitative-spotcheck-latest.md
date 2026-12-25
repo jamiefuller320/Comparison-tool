@@ -1,10 +1,10 @@
-# Qualitative source spot-check — 2026-12-24T18:31:03.600351+00:00
+# Qualitative source spot-check — 2026-12-25T18:32:22.346632+00:00
 
 - Mode: `spotcheck`
 - Sample size: `7` (requested `7`)
-- Seed: `4029431062`
+- Seed: `3451255367`
 - Max pages / school: `3`
-- Verdicts: pass `1` · warn `6` · fail `0` · fetch_error `0` · skip `0`
+- Verdicts: pass `0` · warn `6` · fail `0` · fetch_error `1` · skip `0`
 - Automated fail bar: chrome / PDF junk in offerings, or overclaim with chrome-heavy cells
 - Learning candidates written: `0` (auto `0` · gated `0`)
 - Auto-learned into learned store: `False`
@@ -12,20 +12,24 @@
 
 ## Schools
 
-- **Cranford Park Academy** (`138613`, Hillingdon) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: swimming, enrichment: PE and Sport Premium, enrichment: PE and Sports Grant Expenditure 2025-26pdf, enrichment: Sports Grant Statementpdf
-- **The Minster Junior School** (`149113`, Croydon) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: celebrated further in pshe
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — church of england
-- **The Iffley Academy** (`139312`, Oxfordshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: after school club, enrichment: music, enrichment: bespoke services such as art therapy, enrichment: music therapy
-- **Thorpe CofE Aided Primary School** (`125174`, Surrey) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: St Ann’s Heath Junior School, curriculum: Trumps Green Infant School, enrichment: swimming, enrichment: supporting swimming activities
-- **Carisbrooke Church of England Controlled Primary School** (`118183`, Isle of Wight) — `pass`
-- **Coleshill Church of England Infant School** (`110426`, Buckinghamshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: National Curriculum Assessment Results, enrichment: holiday club, enrichment: tennis, enrichment: tennis club
-- **Bayside Academy** (`145496`, Bournemouth, Christchurch and Poole) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: computing, curriculum: coding, curriculum: mathematics, behaviour: citizenship
+- **North Harringay Primary School** (`134681`, Haringey) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Phonics Key Words and Definitions, enrichment: after school club, enrichment: breakfast club, ethos: Fruit and Milk
+- **St Joseph's Catholic Primary School** (`101337`, Barnet) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Subitise
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — catholic
+- **Leigh Academy Cherry Orchard** (`142517`, Kent) — `fetch_error`
+  - `warn` `fetch_failed`: Could not fetch live school pages for source comparison
+- **Queenborough School and Nursery** (`147749`, Kent) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: their most famous piece of music, send: Mainstream Core Standards
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our vision
+- **Petersgate Infant School** (`116065`, Hampshire) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — send: Saturday & SundayClosed
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our values, our vision
+- **Dartford Bridge Community Primary School** (`147454`, Kent) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: breakfast club, enrichment: breakfast club lead: mrs woolley, send: football, send: Cosmic Kids Yoga
+- **Copperfield Academy** (`139685`, Kent) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: computing, curriculum: geography, curriculum: music, curriculum: Applying For Reception Places
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our ethos, our mission, our values, our vision
 
 ## Notes
 
