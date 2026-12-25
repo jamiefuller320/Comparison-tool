@@ -1,6 +1,6 @@
 # SEO coverage loop
 
-- Generated: `2026-12-18T13:41:19Z`
+- Generated: `2026-12-25T14:34:01Z`
 - Dry run: **False**
 - Added areas: **0** (none — budget full or no ready candidates)
 
@@ -27,10 +27,10 @@
 | Isle of Wight | 50 | 2 | 100.0 | 98.0 |
 | Portsmouth | 65 | 2 | 100.0 | 96.9 |
 | Dorset | 179 | 7 | 99.4 | 95.5 |
-| Slough | 59 | 1 | 96.6 | 94.9 |
+| Slough | 59 | 1 | 100.0 | 100.0 |
 | Windsor and Maidenhead | 83 | 3 | 97.6 | 96.4 |
 | Medway | 113 | 3 | 97.3 | 94.7 |
-| Buckinghamshire | 269 | 8 | 97.0 | 93.7 |
+| Buckinghamshire | 269 | 8 | 97.0 | 94.8 |
 | Bracknell Forest | 46 | 1 | 95.7 | 91.3 |
 | Lambeth | 95 | 1 | 95.8 | 92.6 |
 | Tower Hamlets | 109 | 1 | 97.2 | 87.2 |
@@ -63,16 +63,16 @@
 | Richmond upon Thames | 84 | 4 | 95.2 | 86.9 |
 | Camden | 89 | 1 | 91.0 | 85.4 |
 | Westminster | 83 | 1 | 89.2 | 83.1 |
-| Kensington and Chelsea | 69 | 1 | 95.7 | 78.3 |
+| Kensington and Chelsea | 69 | 1 | 95.7 | 85.5 |
 | West Sussex | 332 | 12 | 98.5 | 94.9 |
 | City of London | 6 | 1 | 100.0 | 100.0 |
 | Southampton | 83 | 1 | 97.6 | 96.4 |
 
 ## AEO / GEO readiness
 
-- llms.txt: `/llms.txt` (generated 2026-12-16T02:24:14.671Z)
+- llms.txt: `/llms.txt` (generated 2026-12-22T14:07:23.714Z)
 - School pages with Ofsted Q&A: **71%**
-- School pages with inspection précis: **90%**
+- School pages with inspection précis: **91%**
 - School pages with website evidence (quality-gated): **25%**
 
 ## Candidate packs (not yet in coverage)
@@ -92,6 +92,7 @@
 | Milton Keynes | 124 | 2 | 94.4 | 91.1 |
 | Gloucestershire | 329 | 9 | 92.7 | 0.0 |
 | Somerset | 301 | 13 | 92.0 | 0.0 |
+
 
 <!-- search-console:start -->
 ## Search Console
