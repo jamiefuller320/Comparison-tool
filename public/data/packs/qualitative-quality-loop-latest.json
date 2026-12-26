@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-25T17:05:30.921700+00:00",
+  "ranAt": "2026-12-26T16:01:41.110518+00:00",
   "dryRun": false,
-  "mode": "apply",
+  "mode": "skip",
   "limit": 250,
   "minScore": 1.5,
   "provider": "none",
@@ -222,11 +222,10 @@
     ]
   },
   "qa": {
-    "reviewed": 35,
+    "reviewed": 0,
     "changedSchools": 0,
     "findingsApplied": 0,
-    "learningAdded": 0,
-    "provider": "none"
+    "learningAdded": 0
   },
   "merged": false,
   "corpusSweep": {
@@ -234,9 +233,17 @@
     "reason": "phrase fingerprint unchanged"
   },
   "trigger": {
-    "shouldApply": true,
-    "reason": "periodic ceiling: last full apply 7.0d ago (>= 7d)",
-    "fingerprintBefore": {
+    "shouldApply": false,
+    "reason": "learning library unchanged since last apply",
+    "fingerprint": {
+      "phraseHash": "c1cab978c0b2fcec967e",
+      "phraseCount": 900,
+      "candidateCount": 2000,
+      "eventCount": 11860,
+      "updatedAt": "2026-12-26",
+      "chromeDenylistCount": 9
+    },
+    "prior": {
       "phraseHash": "c1cab978c0b2fcec967e",
       "phraseCount": 900,
       "candidateCount": 2000,
@@ -244,25 +251,15 @@
       "updatedAt": "2026-12-25",
       "chromeDenylistCount": 9
     },
-    "fingerprintAfter": {
-      "phraseHash": "c1cab978c0b2fcec967e",
-      "phraseCount": 900,
-      "candidateCount": 2000,
-      "eventCount": 11860,
-      "updatedAt": "2026-12-25",
-      "chromeDenylistCount": 9
-    }
+    "priorAppliedAt": "2026-12-25T17:05:30.921146+00:00"
   },
   "notes": [
     "Rebalanced learned QA phrases: active=900 candidates=2000.",
-    "Learning fingerprint: {'phraseHash': 'c1cab978c0b2fcec967e', 'phraseCount': 900, 'candidateCount': 2000, 'eventCount': 11860, 'updatedAt': '2026-12-25', 'chromeDenylistCount': 9}",
-    "Apply decision: periodic ceiling: last full apply 7.0d ago (>= 7d)",
+    "Learning fingerprint: {'phraseHash': 'c1cab978c0b2fcec967e', 'phraseCount': 900, 'candidateCount': 2000, 'eventCount': 11860, 'updatedAt': '2026-12-26', 'chromeDenylistCount': 9}",
+    "Apply decision: learning library unchanged since last apply",
     "Corpus sweep decision: phrase fingerprint unchanged",
     "Hydrated working sidecar from 8040 published URN shards (prior=0 → 8040).",
     "Before: 35 suspects across 8040 records.",
-    "Reviewed top 35 suspect(s); provider=none.",
-    "No schools changed — merge skipped.",
-    "After: 35 suspects across 8040 records.",
-    "Updated output/learned-qa-apply-state.json"
+    "Skipped full apply — learning library unchanged (and within periodic max age). Analyse-only digest."
   ]
 }

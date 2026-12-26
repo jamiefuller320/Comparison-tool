@@ -1,15 +1,15 @@
-# Qualitative quality loop — 2026-12-25T17:05:30.921700+00:00
+# Qualitative quality loop — 2026-12-26T16:01:41.110518+00:00
 
-- Mode: `apply`
+- Mode: `skip`
 - Provider: `none`
 - Limit / min-score: `250` / `1.5`
 - Records: `8040`
 - Suspects before → after: `35` → `35`
-- QA reviewed / changed: `35` / `0`
+- QA reviewed / changed: `0` / `0`
 - Findings applied: `0`
 - Learned phrases added: `0`
 - Merged to index: `False`
-- Apply trigger: `periodic ceiling: last full apply 7.0d ago (>= 7d)`
+- Apply trigger: `learning library unchanged since last apply`
 
 - Corpus sweep: `phrase fingerprint unchanged`
 - Chrome offerings removed: `0` across `0` schools (0 shards scanned)
@@ -24,12 +24,9 @@
 ## Notes
 
 - Rebalanced learned QA phrases: active=900 candidates=2000.
-- Learning fingerprint: {'phraseHash': 'c1cab978c0b2fcec967e', 'phraseCount': 900, 'candidateCount': 2000, 'eventCount': 11860, 'updatedAt': '2026-12-25', 'chromeDenylistCount': 9}
-- Apply decision: periodic ceiling: last full apply 7.0d ago (>= 7d)
+- Learning fingerprint: {'phraseHash': 'c1cab978c0b2fcec967e', 'phraseCount': 900, 'candidateCount': 2000, 'eventCount': 11860, 'updatedAt': '2026-12-26', 'chromeDenylistCount': 9}
+- Apply decision: learning library unchanged since last apply
 - Corpus sweep decision: phrase fingerprint unchanged
 - Hydrated working sidecar from 8040 published URN shards (prior=0 → 8040).
 - Before: 35 suspects across 8040 records.
-- Reviewed top 35 suspect(s); provider=none.
-- No schools changed — merge skipped.
-- After: 35 suspects across 8040 records.
-- Updated output/learned-qa-apply-state.json
+- Skipped full apply — learning library unchanged (and within periodic max age). Analyse-only digest.
