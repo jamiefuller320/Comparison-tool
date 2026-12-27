@@ -1,10 +1,10 @@
-# Qualitative source spot-check — 2026-12-26T17:31:37.702135+00:00
+# Qualitative source spot-check — 2026-12-27T17:55:35.128556+00:00
 
 - Mode: `spotcheck`
 - Sample size: `7` (requested `7`)
-- Seed: `1774457959`
+- Seed: `900368144`
 - Max pages / school: `3`
-- Verdicts: pass `0` · warn `6` · fail `0` · fetch_error `1` · skip `0`
+- Verdicts: pass `0` · warn `7` · fail `0` · fetch_error `0` · skip `0`
 - Automated fail bar: chrome / PDF junk in offerings, or overclaim with chrome-heavy cells
 - Learning candidates written: `0` (auto `0` · gated `0`)
 - Auto-learned into learned store: `False`
@@ -12,22 +12,21 @@
 
 ## Schools
 
-- **Riverston School** (`100200`, Greenwich) — `fetch_error`
-  - `warn` `fetch_failed`: Could not fetch live school pages for source comparison
-- **Earlsfield Primary School** (`101005`, Wandsworth) — `warn`
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our values, our vision, rights respecting
-- **Little Chalfont Primary School** (`150336`, Buckinghamshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: PE Evidencing-the-Impact-of-Primary-2019._.pdf PDF File
-- **Hungerford Primary School** (`109816`, West Berkshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: geography, curriculum: NCETM Mastery PD Materials., curriculum: Countries and Global Solar Energy, curriculum: Maps and Globes
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our values, our vision
-- **Thurnham Church of England Infant School** (`118629`, Kent) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: PE and Sport Premium, enrichment: PE Funding Action Plan 22-23 pdf, enrichment: PE Funding Action Plan 23-24 pdf, enrichment: PE Funding Action Plan 24-25 pdf
+- **Fidelis College** (`140356`, Croydon) — `warn`
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — catholic, our ethos, our vision
+- **Richard Alibon Primary School with ARP for Cognitive and Learning Difficulties : SEN Base** (`130357`, Barking and Dagenham) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Clarifying, curriculum: Evaluating, curriculum: Inferring, curriculum: Predicting
+- **Grovelands Primary School** (`125056`, Surrey) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: mathematics, ethos: Monday Boys School, ethos: Tuesday Draw & Chat, ethos: Champion Pro Soccer
+- **Sir Henry Fermor Church of England Primary School** (`142611`, East Sussex) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: mathematics, curriculum: Communication and Language, curriculum: Expressive Arts and Design, curriculum: Literacy
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — church of england, our ethos
+- **Clapham and Patching CofE Primary School** (`148170`, West Sussex) — `warn`
   - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — church of england
-- **Kempshott Junior School** (`116016`, Hampshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: PE and Sports Funding»
-- **Bure Park Primary School** (`132057`, Oxfordshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: music, enrichment: music, enrichment: choir
+- **Kitebrook Preparatory School** (`132013`, Oxfordshire) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Batsford Arboretum, curriculum: Oxford Castle & Prison, enrichment: Senior Ski Trip: Italy, enrichment: cricket
+- **Matthew Arnold School** (`142104`, Oxfordshire) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: geography, curriculum: Arts & Design, curriculum: Business Studies, curriculum: Economics
 
 ## Notes
 
