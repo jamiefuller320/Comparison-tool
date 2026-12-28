@@ -1,8 +1,8 @@
-# Human-gated review digest — 2026-12-21T21:57:38+00:00
+# Human-gated review digest — 2026-12-28T23:40:34+00:00
 
 - Mode: `collate`
-- Open items: **34** (queue total `61` · done `12` · ignored `15`)
-- New / refreshed this run: `1`
+- Open items: **36** (queue total `63` · done `12` · ignored `15`)
+- New / refreshed this run: `2`
 - Auto-closed (already learned): `0`
 - Ethos rows closed (already in the published cell): `0`
 
@@ -19,7 +19,7 @@
 
 ## Open by kind
 
-- `ethos_underclaim`: 24
+- `ethos_underclaim`: 26
 - `unsupported_offerings`: 10
 
 ## Items
@@ -192,6 +192,20 @@
   - review:
     - `npm run enrich:qualitative -- --urn 147467`
     - `npm run review:human-gated -- --mark-done e576b6533eab604a`
+- **ethos_underclaim** `e39e3b52b2d136fb` Sandcross Primary School (URN `144938`)
+  - area `ethos`; flag `possible_underclaim`; source `qualitative-spotcheck-latest`
+  - Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells
+  - excerpts: our ethos
+  - review:
+    - `npm run enrich:qualitative -- --urn 144938`
+    - `npm run review:human-gated -- --mark-done e39e3b52b2d136fb`
+- **ethos_underclaim** `f50675b802cf8810` Sutton Courtenay Church of England Primary School (URN `146941`)
+  - area `ethos`; flag `possible_underclaim`; source `qualitative-spotcheck-latest`
+  - Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells
+  - excerpts: our ethos, our vision
+  - review:
+    - `npm run enrich:qualitative -- --urn 146941`
+    - `npm run review:human-gated -- --mark-done f50675b802cf8810`
 - **unsupported_offerings** `45b485a1d8d12e8d` Platanos College (URN `136450`)
   - flag `unsupported_offerings`; source `qualitative-spotcheck-latest`
   - Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)
