@@ -1,16 +1,16 @@
 # GIAS lifecycle sync
 
-- Generated: 2026-12-22T14:07:21Z
-- Edubase stamp: `20261222`
+- Generated: 2026-12-29T15:05:06Z
+- Edubase stamp: `20261229`
 - Schedule: `15 6 * * 2 (Tuesday 06:15 UTC)`
 - Dry run: false
 - Closed marked (removed from open listings): **0**
 - Sitemap landings removed: **0**
 - Successor redirect pages: **96** (95 to an on-site successor)
 - New schools added: **0**
-- Address placeholder fixes: **3**
+- Address placeholder fixes: **0**
 - Contact-address placeholder fixes: **0**
-- School pages: 4940 → **4940** / 5000
+- School pages: 4941 → **4941** / 5000
 - Slots freed under the cap: **0**
 - Town pages: 140 → 140
 
