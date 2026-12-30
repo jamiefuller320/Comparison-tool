@@ -1,4 +1,4 @@
-# Pack quality loop — 2026-12-28T17:55:15Z
+# Pack quality loop — 2026-12-30T15:39:54Z
 
 - Mode: `polish`
 - Max packs: 6
@@ -13,23 +13,23 @@
 
 | LA | Tier | Missing | Stall | Before indie% | After indie% | Before ISI | After ISI |
 |---|---|---:|---:|---:|---:|---|---|
-| Buckinghamshire | sitemap | 14 | 1 | 74.3 | 74.3 | 26/35 | 26/35 |
-| Kensington and Chelsea | sitemap | 10 | 1 | 66.7 | 66.7 | 24/30 | 24/30 |
-| Enfield | sitemap | 5 | 2 | 50.0 | 50.0 | 6/10 | 6/10 |
-| Lambeth | sitemap | 7 | 2 | 37.5 | 37.5 | 5/8 | 5/8 |
-| Camden | sitemap | 13 | 2 | 61.3 | 61.3 | 22/31 | 22/31 |
-| Southwark | sitemap | 7 | 1 | 57.1 | 57.1 | 8/14 | 8/14 |
+| Buckinghamshire | sitemap | 14 | 2 | 74.3 | 74.3 | 26/35 | 26/35 |
+| Kensington and Chelsea | sitemap | 10 | 2 | 66.7 | 66.7 | 24/30 | 24/30 |
+| Southwark | sitemap | 7 | 2 | 57.1 | 57.1 | 8/14 | 8/14 |
+| Lewisham | sitemap | 7 | 2 | 37.5 | 37.5 | 4/8 | 4/8 |
+| Waltham Forest | sitemap | 3 | 2 | 40.0 | 40.0 | 2/5 | 2/5 |
+| Hammersmith and Fulham | sitemap | 9 | 0 | 55.0 | 55.0 | 13/20 | 14/20 |
 
 ## Top interest signals
 
-- `gloucestershire`: score 1.843 (boost 7.4%)
-- `somerset`: score 1.841 (boost 7.4%)
-- `wiltshire`: score 1.321 (boost 5.3%)
-- `barking-and-dagenham`: score 0.231 (boost 0.9%)
-- `barnet`: score 0.231 (boost 0.9%)
-- `bexley`: score 0.231 (boost 0.9%)
-- `brent`: score 0.231 (boost 0.9%)
-- `bromley`: score 0.231 (boost 0.9%)
+- `gloucestershire`: score 1.789 (boost 7.2%)
+- `somerset`: score 1.787 (boost 7.1%)
+- `wiltshire`: score 1.283 (boost 5.1%)
+- `barking-and-dagenham`: score 0.224 (boost 0.9%)
+- `barnet`: score 0.224 (boost 0.9%)
+- `bexley`: score 0.224 (boost 0.9%)
+- `brent`: score 0.224 (boost 0.9%)
+- `bromley`: score 0.224 (boost 0.9%)
 
 ## Weakest packs (after)
 
@@ -43,10 +43,9 @@
 
 - Buckinghamshire
 - Kensington and Chelsea
-- Enfield
-- Lambeth
-- Camden
 - Southwark
+- Lewisham
+- Waltham Forest
 
 ## Rotated (no movement for 2 runs)
 
@@ -63,6 +62,7 @@
 - `barnet`: 2
 - `brent`: 2
 - `bromley`: 2
+- `buckinghamshire`: 2
 - `camden`: 2
 - `croydon`: 2
 - `enfield`: 2
@@ -70,24 +70,23 @@
 - `hackney`: 2
 - `harrow`: 2
 - `hounslow`: 2
+- `kensington-and-chelsea`: 2
 - `kingston-upon-thames`: 2
 - `lambeth`: 2
+- `lewisham`: 2
 - `medway`: 2
 - `merton`: 2
 - `newham`: 2
 - `richmond-upon-thames`: 2
+- `southwark`: 2
 - `tower-hamlets`: 2
+- `waltham-forest`: 2
 - `wandsworth`: 2
 - `west-sussex`: 2
 - `westminster`: 2
 - `bexley`: 1
-- `buckinghamshire`: 1
 - `haringey`: 1
 - `havering`: 1
 - `hillingdon`: 1
 - `islington`: 1
-- `kensington-and-chelsea`: 1
-- `lewisham`: 1
 - `redbridge`: 1
-- `southwark`: 1
-- `waltham-forest`: 1
