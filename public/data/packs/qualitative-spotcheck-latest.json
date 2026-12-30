@@ -1,18 +1,18 @@
 {
-  "ranAt": "2026-12-29T19:47:11.102605+00:00",
+  "ranAt": "2026-12-30T19:15:39.146430+00:00",
   "dryRun": false,
-  "seed": 3864060782,
+  "seed": 4227642421,
   "rotatedAnchors": [],
   "activeAnchors": [],
   "requestedSampleSize": 7,
   "sampleSize": 7,
   "maxPages": 3,
   "verdictCounts": {
-    "warn": 6,
-    "fetch_error": 1
+    "warn": 5,
+    "pass": 2
   },
   "failCount": 0,
-  "warnCount": 6,
+  "warnCount": 5,
   "candidatesWritten": 0,
   "autoLearnedCount": 0,
   "gatedCount": 0,
@@ -23,11 +23,139 @@
   "strict": false,
   "schools": [
     {
-      "urn": "140710",
-      "name": "Days Lane Primary School",
-      "la": "Bexley",
-      "website": "https://www.dayslaneprimary.co.uk",
-      "assessedAt": "2026-09-29",
+      "urn": "102887",
+      "name": "Hampton Junior School",
+      "la": "Richmond upon Thames",
+      "website": "https://www.hpp.school",
+      "assessedAt": "2026-10-02",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 15,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "enrichment: breakfast club",
+            "enrichment: regarding breakfast clubs",
+            "ethos: respect",
+            "ethos: faith"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "be the best you can be"
+          ]
+        }
+      ],
+      "notes": [
+        "Merged PDF evidence from 3 document(s)"
+      ]
+    },
+    {
+      "urn": "100114",
+      "name": "Morden Mount Primary School",
+      "la": "Greenwich",
+      "website": "https://www.mordenmount.greenwich.sch.uk/",
+      "assessedAt": "2026-09-28",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 38,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "enrichment: badminton",
+            "enrichment: breakfast club",
+            "send: breakfast club"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "our values"
+          ]
+        }
+      ],
+      "notes": [
+        "Merged PDF evidence from 3 document(s)"
+      ]
+    },
+    {
+      "urn": "116068",
+      "name": "Fordingbridge Junior School",
+      "la": "Hampshire",
+      "website": "http://fordingbridgefed.co.uk/",
+      "assessedAt": "2026-08-10",
+      "verdict": "pass",
+      "pagesFetched": 3,
+      "offeringsChecked": 7,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [],
+      "notes": []
+    },
+    {
+      "urn": "145033",
+      "name": "Chesham Bois Church of England School",
+      "la": "Buckinghamshire",
+      "website": "https://www.cheshamboisschool.co.uk",
+      "assessedAt": "2026-09-05",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 28,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: geography",
+            "curriculum: An Oxford Diocesan School",
+            "curriculum: Sustainability",
+            "enrichment: An Oxford Diocesan School",
+            "enrichment: jewellery during pe",
+            "enrichment: jewellery must be removed for pe",
+            "enrichment: breakfast club",
+            "ethos: Admissions & Appeals",
+            "send: Inclusion and SEND",
+            "send: An Oxford Diocesan School"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "church of england"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "123276",
+      "name": "Rupert House School",
+      "la": "Oxfordshire",
+      "website": "https://www.ruperthouse.org",
+      "assessedAt": "2026-09-09",
       "verdict": "warn",
       "pagesFetched": 3,
       "offeringsChecked": 22,
@@ -39,91 +167,34 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: resilient",
-            "enrichment: coding",
-            "enrichment: drama",
-            "enrichment: after school club",
-            "enrichment: wrap around care",
-            "enrichment: netball",
-            "ethos: responsibility",
-            "ethos: Colin & Cara Compassion",
-            "ethos: Core Values",
-            "ethos: excellence"
-          ]
-        }
-      ],
-      "notes": [
-        "Merged PDF evidence from 2 document(s)"
-      ]
-    },
-    {
-      "urn": "100357",
-      "name": "St Thomas of Canterbury Catholic Primary School",
-      "la": "Hammersmith and Fulham",
-      "website": "https://www.stthomasrc.lbhf.sch.uk",
-      "assessedAt": "2026-10-13",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 8,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "enrichment: drama"
-          ]
-        }
-      ],
-      "notes": [
-        "Merged PDF evidence from 1 document(s)"
-      ]
-    },
-    {
-      "urn": "140777",
-      "name": "St Mary's Catholic Primary School, Poole",
-      "la": "Bournemouth, Christchurch and Poole",
-      "website": "https://www.st-marys.poole.sch.uk",
-      "assessedAt": "2026-09-17",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 0,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "catholic"
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "114488",
-      "name": "Barcombe Church of England Primary School",
-      "la": "East Sussex",
-      "website": "http://www.barcombe.e-sussex.sch.uk",
-      "assessedAt": "2026-11-08",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 6,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
             "enrichment: choir"
           ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "urn": "115931",
+      "name": "Newtown Soberton Infant School",
+      "la": "Hampshire",
+      "website": "https://www.meonvalleyfederation.hants.sch.uk",
+      "assessedAt": "2026-08-21",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 10,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: physical education",
+            "curriculum: geography",
+            "ethos: geography",
+            "community: music"
+          ]
         },
         {
           "code": "possible_underclaim",
@@ -138,89 +209,18 @@
       "notes": []
     },
     {
-      "urn": "140117",
-      "name": "Tomlinscote School",
-      "la": "Surrey",
-      "website": "http://www.tomlinscoteschool.com",
-      "assessedAt": "2026-09-14",
-      "verdict": "warn",
+      "urn": "114394",
+      "name": "Hamsey Community Primary School",
+      "la": "East Sussex",
+      "website": "https://www.hamsey.e-sussex.sch.uk/",
+      "assessedAt": "2026-12-28",
+      "verdict": "pass",
       "pagesFetched": 3,
-      "offeringsChecked": 16,
+      "offeringsChecked": 3,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: english literature",
-            "enrichment: drama",
-            "enrichment: debate club",
-            "enrichment: football",
-            "community: Latest News"
-          ]
-        }
-      ],
+      "flags": [],
       "notes": []
-    },
-    {
-      "urn": "139615",
-      "name": "Leigh Academy Hartley",
-      "la": "Kent",
-      "website": "https://www.leighacademyhartley.org.uk",
-      "assessedAt": "2026-09-06",
-      "verdict": "fetch_error",
-      "pagesFetched": 0,
-      "offeringsChecked": 0,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "fetch_failed",
-          "severity": "warn",
-          "detail": "Could not fetch live school pages for source comparison"
-        }
-      ],
-      "notes": [
-        "Homepage fetch failed for https://www.leighacademyhartley.org.uk"
-      ]
-    },
-    {
-      "urn": "138659",
-      "name": "Castleview Primary School",
-      "la": "Slough",
-      "website": "https://www.castleview.slough.sch.uk/",
-      "assessedAt": "2026-09-16",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 25,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: mathematics",
-            "curriculum: respond to art in meaningful ways",
-            "community: mathematics"
-          ]
-        },
-        {
-          "code": "possible_underclaim",
-          "severity": "warn",
-          "area": "ethos",
-          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
-          "excerpts": [
-            "our vision"
-          ]
-        }
-      ],
-      "notes": [
-        "Merged PDF evidence from 2 document(s)"
-      ]
     }
   ],
   "notes": [
