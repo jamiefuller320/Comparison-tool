@@ -1,6 +1,6 @@
 # Qualitative capture loop
 
-- Ran at: `2026-12-29T15:46:06.228035+00:00`
+- Ran at: `2026-12-30T15:00:17.349665+00:00`
 - Ingest policy / phase: `auto` / `maintenance`
 - Scope: `parallel`
 - LA: `Hampshire, Lambeth, Tower Hamlets`
@@ -36,7 +36,7 @@
 - Stream LA=Tower Hamlets index=public/data/packs/tower-hamlets/schools-index.json remainingWithWebsite=0.
 - Running 3 capture streams in parallel (limit 15 each).
 - Merged 3 partial sidecar(s) → 8041 records (union size 8041).
-- Captured batch (sidecar 8041 → 8041); learned terms now 502.
+- Captured batch (sidecar 8041 → 8041); learned terms now 501.
 - No new captures — website pools exhausted for selected streams (allow-empty no-op); still running synth/QA/refresh budget.
 - Merged sidecar into 3 schools-index file(s).
 - Selective synth provider=none; learned terms after citation merge=500.
