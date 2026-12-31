@@ -1,10 +1,10 @@
-# Qualitative source spot-check — 2026-12-30T19:15:39.146430+00:00
+# Qualitative source spot-check — 2026-12-31T19:41:40.944284+00:00
 
 - Mode: `spotcheck`
 - Sample size: `7` (requested `7`)
-- Seed: `4227642421`
+- Seed: `3676455036`
 - Max pages / school: `3`
-- Verdicts: pass `2` · warn `5` · fail `0` · fetch_error `0` · skip `0`
+- Verdicts: pass `0` · warn `7` · fail `0` · fetch_error `0` · skip `0`
 - Automated fail bar: chrome / PDF junk in offerings, or overclaim with chrome-heavy cells
 - Learning candidates written: `0` (auto `0` · gated `0`)
 - Auto-learned into learned store: `False`
@@ -12,22 +12,24 @@
 
 ## Schools
 
-- **Hampton Junior School** (`102887`, Richmond upon Thames) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: breakfast club, enrichment: regarding breakfast clubs, ethos: respect, ethos: faith
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — be the best you can be
-- **Morden Mount Primary School** (`100114`, Greenwich) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: badminton, enrichment: breakfast club, send: breakfast club
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our values
-- **Fordingbridge Junior School** (`116068`, Hampshire) — `pass`
-- **Chesham Bois Church of England School** (`145033`, Buckinghamshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: geography, curriculum: An Oxford Diocesan School, curriculum: Sustainability, enrichment: An Oxford Diocesan School
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — church of england
-- **Rupert House School** (`123276`, Oxfordshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: choir
-- **Newtown Soberton Infant School** (`115931`, Hampshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: physical education, curriculum: geography, ethos: geography, community: music
+- **St Michael at Bowes CofE Junior School** (`102026`, Enfield) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Anglo Saxon Cross, curriculum: Clay Sculptures-Myan Artifacts, curriculum: Drawing and Clay Sculptures, curriculum: Drawing, Painting & Collage
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our values, rights respecting, rights respecting
+- **Brentside High School** (`101939`, Ealing) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: geography, curriculum: geography independent thinking, curriculum: citizenship, curriculum: mathematics
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our mission, our values
+- **Denham Green E-ACT Primary Academy** (`139679`, Buckinghamshire) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: A Great Big, curriculum: All Creatures Great, curriculum: And Tango Makes Three, curriculum: Billy’s Bucket
+- **Mayville High School** (`116573`, Portsmouth) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: geography, curriculum: chemistry, curriculum: Statistics, curriculum: Organised
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our mission
+- **Langford Village Community Primary School** (`130962`, Oxfordshire) — `warn`
   - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our vision
-- **Hamsey Community Primary School** (`114394`, East Sussex) — `pass`
+- **The Crescent Primary School** (`115886`, Hampshire) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: computing, curriculum: geography, curriculum: music, curriculum: religious education
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — inspired to achieve, our values
+- **Halsford Park Primary School** (`141265`, West Sussex) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: breakfast club
 
 ## Notes
 
