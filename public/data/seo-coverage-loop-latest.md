@@ -1,6 +1,6 @@
 # SEO coverage loop
 
-- Generated: `2026-12-25T14:34:01Z`
+- Generated: `2027-01-01T15:39:04Z`
 - Dry run: **False**
 - Added areas: **0** (none — budget full or no ready candidates)
 
@@ -8,13 +8,13 @@
 
 | Metric | Before | After | Budget |
 | --- | ---: | ---: | ---: |
-| School pages | 4941 | 4941 | 5000 |
+| School pages | 4942 | 4942 | 5000 |
 | Town pages | 140 | 140 | 160 |
 | Town hubs | 44 | 44 | — |
 
 # SEO coverage report
 
-- School pages: **4941** / 5000 (98.8% · 59 remaining)
+- School pages: **4942** / 5000 (98.8% · 58 remaining)
 - Town pages: **140** / 160 (20 remaining)
 - Town hubs: **44**
 - Town min schools: 8
@@ -27,7 +27,7 @@
 | Isle of Wight | 50 | 2 | 100.0 | 98.0 |
 | Portsmouth | 65 | 2 | 100.0 | 96.9 |
 | Dorset | 179 | 7 | 99.4 | 95.5 |
-| Slough | 59 | 1 | 100.0 | 100.0 |
+| Slough | 60 | 1 | 98.3 | 98.3 |
 | Windsor and Maidenhead | 83 | 3 | 97.6 | 96.4 |
 | Medway | 113 | 3 | 97.3 | 94.7 |
 | Buckinghamshire | 269 | 8 | 97.0 | 94.8 |
@@ -70,7 +70,7 @@
 
 ## AEO / GEO readiness
 
-- llms.txt: `/llms.txt` (generated 2026-12-22T14:07:23.714Z)
+- llms.txt: `/llms.txt` (generated 2026-12-29T15:05:08.507Z)
 - School pages with Ofsted Q&A: **71%**
 - School pages with inspection précis: **91%**
 - School pages with website evidence (quality-gated): **25%**
@@ -92,6 +92,7 @@
 | Milton Keynes | 124 | 2 | 94.4 | 91.1 |
 | Gloucestershire | 329 | 9 | 92.7 | 0.0 |
 | Somerset | 301 | 13 | 92.0 | 0.0 |
+
 
 <!-- search-console:start -->
 ## Search Console
