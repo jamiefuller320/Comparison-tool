@@ -1,8 +1,8 @@
-# Qualitative source spot-check — 2026-12-31T19:41:40.944284+00:00
+# Qualitative source spot-check — 2027-01-01T19:38:35.054123+00:00
 
 - Mode: `spotcheck`
 - Sample size: `7` (requested `7`)
-- Seed: `3676455036`
+- Seed: `1455128571`
 - Max pages / school: `3`
 - Verdicts: pass `0` · warn `7` · fail `0` · fetch_error `0` · skip `0`
 - Automated fail bar: chrome / PDF junk in offerings, or overclaim with chrome-heavy cells
@@ -12,24 +12,21 @@
 
 ## Schools
 
-- **St Michael at Bowes CofE Junior School** (`102026`, Enfield) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Anglo Saxon Cross, curriculum: Clay Sculptures-Myan Artifacts, curriculum: Drawing and Clay Sculptures, curriculum: Drawing, Painting & Collage
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our values, rights respecting, rights respecting
-- **Brentside High School** (`101939`, Ealing) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: geography, curriculum: geography independent thinking, curriculum: citizenship, curriculum: mathematics
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our mission, our values
-- **Denham Green E-ACT Primary Academy** (`139679`, Buckinghamshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: A Great Big, curriculum: All Creatures Great, curriculum: And Tango Makes Three, curriculum: Billy’s Bucket
-- **Mayville High School** (`116573`, Portsmouth) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: geography, curriculum: chemistry, curriculum: Statistics, curriculum: Organised
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our mission
-- **Langford Village Community Primary School** (`130962`, Oxfordshire) — `warn`
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — our vision
-- **The Crescent Primary School** (`115886`, Hampshire) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: computing, curriculum: geography, curriculum: music, curriculum: religious education
-  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — inspired to achieve, our values
-- **Halsford Park Primary School** (`141265`, West Sussex) — `warn`
-  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: breakfast club
+- **Brookways School** (`144774`, Sutton) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — ethos: mission
+- **Southmead Primary School** (`101027`, Wandsworth) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — enrichment: orchestra, enrichment: choir, enrichment: reading off notation sheet music, enrichment: dance
+- **Ashmead Combined School** (`151367`, Buckinghamshire) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — ethos: Monkeys and Little Talkers., ethos: Autism Toolbox, ethos: Differentiation, ethos: Sentence Starters
+- **Greatstone Primary School** (`118864`, Kent) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: dance, curriculum: orchestra, curriculum: wrap around care, curriculum: Attendance
+- **Michael Hall School** (`114625`, East Sussex) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: chemistry, curriculum: geography, curriculum: Design and Invention, curriculum: Further Education and Career
+  - `warn` `possible_underclaim` [ethos]: Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells — jewish, our mission, our vision
+- **Hamble Primary School** (`115901`, Hampshire) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: Autism Hampshire and No Limits, curriculum: Fight/Flight/Freeze, curriculum: Triggers., curriculum: Arithmetic
+- **Cobham Free School** (`138226`, Surrey) — `warn`
+  - `warn` `unsupported_offerings`: Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check) — curriculum: chemistry, curriculum: nutrition humanities - geography, curriculum: drama, curriculum: duke of edinburgh
 
 ## Notes
 
