@@ -1,17 +1,19 @@
 {
-  "ranAt": "2027-01-01T19:38:35.054123+00:00",
+  "ranAt": "2027-01-02T18:02:48.473123+00:00",
   "dryRun": false,
-  "seed": 1455128571,
+  "seed": 255303563,
   "rotatedAnchors": [],
   "activeAnchors": [],
   "requestedSampleSize": 7,
   "sampleSize": 7,
   "maxPages": 3,
   "verdictCounts": {
-    "warn": 7
+    "warn": 5,
+    "fetch_error": 1,
+    "pass": 1
   },
   "failCount": 0,
-  "warnCount": 7,
+  "warnCount": 5,
   "candidatesWritten": 0,
   "autoLearnedCount": 0,
   "gatedCount": 0,
@@ -22,11 +24,97 @@
   "strict": false,
   "schools": [
     {
-      "urn": "144774",
-      "name": "Brookways School",
-      "la": "Sutton",
-      "website": "https://www.kedlestongroup.com/schools/brookways/",
-      "assessedAt": "2026-10-04",
+      "urn": "103085",
+      "name": "St Mary's Catholic Primary School",
+      "la": "Waltham Forest",
+      "website": "https://www.stmaryschingford.com",
+      "assessedAt": "2026-10-12",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 8,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "inspired to achieve"
+          ]
+        }
+      ],
+      "notes": [
+        "Merged PDF evidence from 2 document(s)"
+      ]
+    },
+    {
+      "urn": "143202",
+      "name": "Brimsdown Primary School",
+      "la": "Enfield",
+      "website": "https://www.brimsdown.enfield.sch.uk/",
+      "assessedAt": "2026-09-27",
+      "verdict": "fetch_error",
+      "pagesFetched": 0,
+      "offeringsChecked": 0,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "fetch_failed",
+          "severity": "warn",
+          "detail": "Could not fetch live school pages for source comparison"
+        }
+      ],
+      "notes": [
+        "Homepage fetch failed for https://www.brimsdown.enfield.sch.uk/"
+      ]
+    },
+    {
+      "urn": "137979",
+      "name": "Chepping View Primary Academy",
+      "la": "Buckinghamshire",
+      "website": "https://www.cheppingviewprimaryacademy.org",
+      "assessedAt": "2026-09-05",
+      "verdict": "warn",
+      "pagesFetched": 3,
+      "offeringsChecked": 27,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [
+        {
+          "code": "unsupported_offerings",
+          "severity": "warn",
+          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
+          "excerpts": [
+            "curriculum: Cams and Gears",
+            "curriculum: Wheels and Axles",
+            "curriculum: Mountains and Volcanoes",
+            "curriculum: Time Zones and Global Context",
+            "curriculum: Glockenspiels Singing: Call and"
+          ]
+        },
+        {
+          "code": "possible_underclaim",
+          "severity": "warn",
+          "area": "ethos",
+          "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
+          "excerpts": [
+            "our values"
+          ]
+        }
+      ],
+      "notes": [
+        "Merged PDF evidence from 2 document(s)"
+      ]
+    },
+    {
+      "urn": "144134",
+      "name": "The Rowans",
+      "la": "Medway",
+      "website": "https://www.therowans.org",
+      "assessedAt": "2026-09-17",
       "verdict": "warn",
       "pagesFetched": 3,
       "offeringsChecked": 14,
@@ -38,21 +126,25 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "ethos: mission"
+            "enrichment: PE and Sports Premium",
+            "enrichment: swimming",
+            "community: Community",
+            "community: Attendance Advisory Services",
+            "community: Violence Reduction Unit"
           ]
         }
       ],
       "notes": []
     },
     {
-      "urn": "101027",
-      "name": "Southmead Primary School",
-      "la": "Wandsworth",
-      "website": "https://www.southmeadschool.co.uk/",
-      "assessedAt": "2026-10-07",
+      "urn": "109954",
+      "name": "Brimpton C.E. Primary School",
+      "la": "West Berkshire",
+      "website": "https://www.brimpton.w-berks.sch.uk/",
+      "assessedAt": "2026-09-12",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 49,
+      "offeringsChecked": 3,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -61,112 +153,7 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "enrichment: orchestra",
-            "enrichment: choir",
-            "enrichment: reading off notation sheet music",
-            "enrichment: dance",
-            "ethos: rights respecting",
-            "ethos: Democracy",
-            "ethos: Home School Agreement",
-            "ethos: Travel Plan",
-            "ethos: citizenship",
-            "ethos: respect"
-          ]
-        }
-      ],
-      "notes": [
-        "Merged PDF evidence from 1 document(s)"
-      ]
-    },
-    {
-      "urn": "151367",
-      "name": "Ashmead Combined School",
-      "la": "Buckinghamshire",
-      "website": "http://www.ashmeadschool.org.uk",
-      "assessedAt": "2026-09-05",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 31,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "ethos: Monkeys and Little Talkers.",
-            "ethos: Autism Toolbox",
-            "ethos: Differentiation",
-            "ethos: Sentence Starters",
-            "ethos: Surgeries",
-            "community: Spelling"
-          ]
-        }
-      ],
-      "notes": [
-        "Merged PDF evidence from 3 document(s)"
-      ]
-    },
-    {
-      "urn": "118864",
-      "name": "Greatstone Primary School",
-      "la": "Kent",
-      "website": "https://www.greatstone.kent.sch.uk",
-      "assessedAt": "2026-09-04",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 50,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: dance",
-            "curriculum: orchestra",
-            "curriculum: wrap around care",
-            "curriculum: Attendance",
-            "curriculum: Building Foundations for Early Learning",
-            "curriculum: Inclusion",
-            "curriculum: Lightyear Federation",
-            "curriculum: Literacy Resources",
-            "curriculum: Ketchens & Louisiana Philharmonic",
-            "curriculum: Richardson and Peter Parnell."
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
-      "urn": "114625",
-      "name": "Michael Hall School",
-      "la": "East Sussex",
-      "website": "http://www.michaelhall.co.uk/",
-      "assessedAt": "2026-08-26",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 28,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: chemistry",
-            "curriculum: geography",
-            "curriculum: Design and Invention",
-            "curriculum: Further Education and Career",
-            "curriculum: Gym & Games",
-            "curriculum: Gym and Games",
-            "curriculum: Black and White Drawing",
-            "curriculum: Catacombs and Mosaics.",
-            "curriculum: biology - energy",
-            "enrichment: Afterschool Clubs"
+            "curriculum: physical education"
           ]
         },
         {
@@ -175,25 +162,37 @@
           "area": "ethos",
           "detail": "Live pages show distinctive ethos/mission language weakly reflected in product ethos/behaviour cells",
           "excerpts": [
-            "jewish",
-            "our mission",
-            "our vision"
+            "church of england"
           ]
         }
       ],
+      "notes": []
+    },
+    {
+      "urn": "136286",
+      "name": "Westlands School",
+      "la": "Kent",
+      "website": "http://www.westlands.org.uk/",
+      "assessedAt": "2026-09-19",
+      "verdict": "pass",
+      "pagesFetched": 3,
+      "offeringsChecked": 4,
+      "chromeOfferings": [],
+      "pdfJunkOfferings": [],
+      "flags": [],
       "notes": [
-        "Signal page fetch failed: https://www.michaelhall.co.uk/parents/after-school-clubs/afternoon-club-booking-form"
+        "Merged PDF evidence from 1 document(s)"
       ]
     },
     {
-      "urn": "115901",
-      "name": "Hamble Primary School",
-      "la": "Hampshire",
-      "website": "https://www.hamble-pri.hants.sch.uk/",
-      "assessedAt": "2026-08-16",
+      "urn": "134857",
+      "name": "Greenfields Community Primary School",
+      "la": "Kent",
+      "website": "http://www.greenfieldscps.kent.sch.uk",
+      "assessedAt": "2026-09-04",
       "verdict": "warn",
       "pagesFetched": 3,
-      "offeringsChecked": 16,
+      "offeringsChecked": 20,
       "chromeOfferings": [],
       "pdfJunkOfferings": [],
       "flags": [
@@ -202,40 +201,14 @@
           "severity": "warn",
           "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
           "excerpts": [
-            "curriculum: Autism Hampshire and No Limits",
-            "curriculum: Fight/Flight/Freeze",
-            "curriculum: Triggers.",
-            "curriculum: Arithmetic",
-            "curriculum: Numbots and TTRS"
-          ]
-        }
-      ],
-      "notes": [
-        "Merged PDF evidence from 2 document(s)"
-      ]
-    },
-    {
-      "urn": "138226",
-      "name": "Cobham Free School",
-      "la": "Surrey",
-      "website": "https://www.cobhamfreeschool.org.uk",
-      "assessedAt": "2026-09-03",
-      "verdict": "warn",
-      "pagesFetched": 3,
-      "offeringsChecked": 41,
-      "chromeOfferings": [],
-      "pdfJunkOfferings": [],
-      "flags": [
-        {
-          "code": "unsupported_offerings",
-          "severity": "warn",
-          "detail": "Offerings not clearly supported by fetched live page text (may be PDF-only evidence — human check)",
-          "excerpts": [
-            "curriculum: chemistry",
-            "curriculum: nutrition humanities - geography",
-            "curriculum: drama",
-            "curriculum: duke of edinburgh",
-            "enrichment: drama"
+            "curriculum: computer science",
+            "curriculum: computing",
+            "enrichment: after school club",
+            "enrichment: breakfast club",
+            "community: computing",
+            "community: geography",
+            "community: Cycle A",
+            "community: Cycle B"
           ]
         }
       ],
